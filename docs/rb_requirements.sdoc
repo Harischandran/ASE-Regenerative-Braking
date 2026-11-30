@@ -1,0 +1,99 @@
+[DOCUMENT]
+TITLE: Regenerative Braking System Requirements
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+  - TITLE: VERIFICATION
+    TYPE: SingleChoice(Test, Analysis, Inspection, Demonstration)
+    REQUIRED: True
+  RELATIONS:
+  - TYPE: Parent
+
+[[SECTION]]
+TITLE: Stakeholder Needs
+
+[REQUIREMENT]
+UID: RB-STK-001
+TITLE: Kinetic Energy Recovery and Deceleration
+STATEMENT: >>>
+The vehicle shall recover kinetic energy during deceleration while providing predictable, smooth braking feel to the driver.
+<<<
+VERIFICATION: Demonstration
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Functional System Requirements
+
+[REQUIREMENT]
+UID: RB-SYS-001
+TITLE: Accelerator Lift-Off Deceleration
+STATEMENT: >>>
+When the accelerator pedal position drops below 5 %, the Regen Braking System shall command regenerative braking torque within 100 ms.
+<<<
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: RB-STK-001
+
+[REQUIREMENT]
+UID: RB-SYS-002
+TITLE: Blended Brake Pedal Deceleration
+STATEMENT: >>>
+When the brake pedal is pressed, the Regen Braking System shall prioritize regenerative torque up to 150 Nm before requesting friction braking.
+<<<
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: RB-STK-001
+
+[REQUIREMENT]
+UID: RB-SYS-003
+TITLE: High State-of-Charge Torque Limiting
+STATEMENT: >>>
+If the battery State of Charge (SOC) exceeds 95 %, then the Regen Braking System shall reduce target regenerative torque to 0 Nm within 200 ms.
+<<<
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: RB-STK-001
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Software Requirements
+
+[REQUIREMENT]
+UID: RB-SW-001
+TITLE: Target Regen Torque Calculation
+STATEMENT: >>>
+When new accelerator or brake pedal sensor values are received, the Brake Control Unit software shall compute targetRegenTorque within 10 ms.
+<<<
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: RB-SYS-001
+
+[REQUIREMENT]
+UID: RB-SW-002
+TITLE: Torque Derating Logic
+STATEMENT: >>>
+If the battery State of Charge (SOC) exceeds 95 %, then the Brake Control Unit software shall clamp targetRegenTorque to 0 Nm within 20 ms.
+<<<
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: RB-SYS-003
+
+[[/SECTION]]
