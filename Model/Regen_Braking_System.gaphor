@@ -22,6 +22,7 @@ controlflow {
 <ref refid="c59db3f7-e757-11f1-aeff-70cf4930fbc8"/>
 <ref refid="ca51a6ff-e75f-11f1-8769-70cf4930fbc8"/>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
 </reflist>
 </nestedPackage>
 <ownedType>
@@ -36,11 +37,12 @@ controlflow {
 <reflist>
 <ref refid="c59db3f7-e757-11f1-aeff-70cf4930fbc8"/>
 <ref refid="ca51a6ff-e75f-11f1-8769-70cf4930fbc8"/>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
 <ref refid="fbf964ab-e75e-11f1-a005-70cf4930fbc8"/>
 <ref refid="0ae6c528-e75f-11f1-922d-70cf4930fbc8"/>
 <ref refid="0e13478c-e75f-11f1-a7f5-70cf4930fbc8"/>
 <ref refid="111c654c-e75f-11f1-9416-70cf4930fbc8"/>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </reflist>
 </packagedElement>
 <presentation>
@@ -2628,10 +2630,15 @@ controlflow {
 <ref refid="e6dcabfc-ec4f-11f1-9962-70cf4930fbc8"/>
 <ref refid="fe6e1994-ec4f-11f1-be7c-70cf4930fbc8"/>
 <ref refid="53b3cdbc-ec50-11f1-b470-70cf4930fbc8"/>
+<ref refid="0ea58c5e-f25c-11f1-bbab-70cf4930fbc8"/>
+<ref refid="2abb3fae-f25c-11f1-8d0e-70cf4930fbc8"/>
+<ref refid="3b5120b5-f25c-11f1-a1ef-70cf4930fbc8"/>
+<ref refid="4ff312d8-f25c-11f1-b1e5-70cf4930fbc8"/>
+<ref refid="5f9f85ea-f25c-11f1-b3db-70cf4930fbc8"/>
 <ref refid="40f3d0b4-ec4f-11f1-a61c-70cf4930fbc8"/>
 <ref refid="5c0f7e64-ec4f-11f1-8ad1-70cf4930fbc8"/>
-<ref refid="76f810cb-ec4f-11f1-bac8-70cf4930fbc8"/>
 <ref refid="609e2372-ec4f-11f1-9683-70cf4930fbc8"/>
+<ref refid="76f810cb-ec4f-11f1-bac8-70cf4930fbc8"/>
 <ref refid="7e812166-ec4f-11f1-be6d-70cf4930fbc8"/>
 <ref refid="dbc248d6-ec4f-11f1-bb83-70cf4930fbc8"/>
 <ref refid="ea3a8444-ec4f-11f1-9c3a-70cf4930fbc8"/>
@@ -2640,6 +2647,13 @@ controlflow {
 <ref refid="5c96d981-ec50-11f1-a7f7-70cf4930fbc8"/>
 <ref refid="61530c16-ec50-11f1-bb71-70cf4930fbc8"/>
 <ref refid="6510bc05-ec50-11f1-ad0c-70cf4930fbc8"/>
+<ref refid="1a5e8779-f25c-11f1-8d7e-70cf4930fbc8"/>
+<ref refid="20722779-f25c-11f1-9187-70cf4930fbc8"/>
+<ref refid="316a673f-f25c-11f1-8a80-70cf4930fbc8"/>
+<ref refid="351985d0-f25c-11f1-ba16-70cf4930fbc8"/>
+<ref refid="416928e5-f25c-11f1-bd93-70cf4930fbc8"/>
+<ref refid="55dd1042-f25c-11f1-919a-70cf4930fbc8"/>
+<ref refid="65984327-f25c-11f1-a3a3-70cf4930fbc8"/>
 </reflist>
 </ownedPresentation>
 </SysML:RequirementDiagram>
@@ -2648,13 +2662,13 @@ controlflow {
 <val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
 </matrix>
 <top-left>
-<val>(0.0, 0.0)</val>
+<val>(-142.1783424299943, 0.0)</val>
 </top-left>
 <width>
-<val>1467.0</val>
+<val>1609.1783424299942</val>
 </width>
 <height>
-<val>1059.0</val>
+<val>1077.2103592908754</val>
 </height>
 <children>
 <reflist>
@@ -2673,6 +2687,11 @@ controlflow {
 <ref refid="e6dcabfc-ec4f-11f1-9962-70cf4930fbc8"/>
 <ref refid="fe6e1994-ec4f-11f1-be7c-70cf4930fbc8"/>
 <ref refid="53b3cdbc-ec50-11f1-b470-70cf4930fbc8"/>
+<ref refid="0ea58c5e-f25c-11f1-bbab-70cf4930fbc8"/>
+<ref refid="2abb3fae-f25c-11f1-8d0e-70cf4930fbc8"/>
+<ref refid="3b5120b5-f25c-11f1-a1ef-70cf4930fbc8"/>
+<ref refid="4ff312d8-f25c-11f1-b1e5-70cf4930fbc8"/>
+<ref refid="5f9f85ea-f25c-11f1-b3db-70cf4930fbc8"/>
 </reflist>
 </children>
 <diagram>
@@ -2811,7 +2830,7 @@ controlflow {
 <val>171.5</val>
 </width>
 <height>
-<val>104.0</val>
+<val>86.0</val>
 </height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -3532,6 +3551,1724 @@ controlflow {
 </sourceContext>
 <targetContext>
 <ref refid="a73ad4e0-e75e-11f1-a464-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<UML:Package id="bb2fef84-f24d-11f1-b005-70cf4930fbc8">
+<name>
+<val>03_Structure</val>
+</name>
+<nestingPackage>
+<ref refid="9be2a7fa-e757-11f1-851f-70cf4930fbc8"/>
+</nestingPackage>
+<ownedDiagram>
+<reflist>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</reflist>
+</ownedDiagram>
+<ownedType>
+<reflist>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+<ref refid="0310c75b-f24f-11f1-a1f7-70cf4930fbc8"/>
+<ref refid="0665ee58-f24f-11f1-be56-70cf4930fbc8"/>
+<ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
+<ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
+<ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+</reflist>
+</ownedType>
+<owningPackage>
+<ref refid="9be2a7fa-e757-11f1-851f-70cf4930fbc8"/>
+</owningPackage>
+<packagedElement>
+<reflist>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+<ref refid="0310c75b-f24f-11f1-a1f7-70cf4930fbc8"/>
+<ref refid="0665ee58-f24f-11f1-be56-70cf4930fbc8"/>
+<ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
+<ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
+<ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+</reflist>
+</packagedElement>
+<presentation>
+<reflist>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Package>
+<SysML:BlockDefinitionDiagram id="e8abfd85-f24d-11f1-8192-70cf4930fbc8">
+<element>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</element>
+<name>
+<val>Logical block diagram</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+<ref refid="399d9875-f24e-11f1-84d4-70cf4930fbc8"/>
+<ref refid="5a49934c-f24e-11f1-be97-70cf4930fbc8"/>
+<ref refid="69dfb8c1-f24e-11f1-b6d2-70cf4930fbc8"/>
+<ref refid="6aca72e2-f24e-11f1-9f58-70cf4930fbc8"/>
+<ref refid="8a0ab1ae-f24e-11f1-8f8f-70cf4930fbc8"/>
+<ref refid="0218f16d-f24f-11f1-8e2e-70cf4930fbc8"/>
+<ref refid="05accefe-f24f-11f1-94d8-70cf4930fbc8"/>
+<ref refid="088e237d-f24f-11f1-b4cd-70cf4930fbc8"/>
+<ref refid="0c8b812a-f24f-11f1-96c9-70cf4930fbc8"/>
+<ref refid="0f14bbd7-f24f-11f1-b40b-70cf4930fbc8"/>
+</reflist>
+</ownedPresentation>
+</SysML:BlockDefinitionDiagram>
+<SysML:DiagramFrameItem id="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>1023.0</val>
+</width>
+<height>
+<val>692.0</val>
+</height>
+<children>
+<reflist>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+<ref refid="399d9875-f24e-11f1-84d4-70cf4930fbc8"/>
+<ref refid="5a49934c-f24e-11f1-be97-70cf4930fbc8"/>
+<ref refid="69dfb8c1-f24e-11f1-b6d2-70cf4930fbc8"/>
+<ref refid="6aca72e2-f24e-11f1-9f58-70cf4930fbc8"/>
+<ref refid="8a0ab1ae-f24e-11f1-8f8f-70cf4930fbc8"/>
+</reflist>
+</children>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<subject>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</subject>
+</SysML:DiagramFrameItem>
+<SysML:Block id="287beef7-f24e-11f1-9b47-70cf4930fbc8">
+<name>
+<val>Regenerative Braking Logical</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="0311052d-f24f-11f1-b1ef-70cf4930fbc8"/>
+<ref refid="066652f3-f24f-11f1-a0ff-70cf4930fbc8"/>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+<ref refid="1087b16c-f24f-11f1-a3f9-70cf4930fbc8"/>
+</reflist>
+</ownedAttribute>
+<ownedConnector>
+<reflist>
+<ref refid="20c3922e-f251-11f1-8c6c-70cf4930fbc8"/>
+<ref refid="8dfed5ee-f259-11f1-8931-70cf4930fbc8"/>
+<ref refid="abdf72b8-f259-11f1-b27b-70cf4930fbc8"/>
+<ref refid="c675beda-f259-11f1-9030-70cf4930fbc8"/>
+<ref refid="cf00a4f5-f259-11f1-b820-70cf4930fbc8"/>
+</reflist>
+</ownedConnector>
+<ownedDiagram>
+<reflist>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</reflist>
+</ownedDiagram>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="287c3434-f24e-11f1-b05a-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 70.0, 105.0)</val>
+</matrix>
+<top-left>
+<val>(-54.0, 0.0)</val>
+</top-left>
+<width>
+<val>863.0</val>
+</width>
+<height>
+<val>119.0</val>
+</height>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="399cf695-f24e-11f1-86d0-70cf4930fbc8">
+<name>
+<val>InterpretPedals</val>
+</name>
+<note>
+<val>Reads driver pedal inputs and determines the requested deceleration demand.</val>
+</note>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="399d9875-f24e-11f1-84d4-70cf4930fbc8"/>
+<ref refid="0ea58c5e-f25c-11f1-bbab-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="1c0f392b-f25c-11f1-9986-70cf4930fbc8"/>
+<ref refid="220c2cc3-f25c-11f1-b604-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+</SysML:Block>
+<SysML:BlockItem id="399d9875-f24e-11f1-84d4-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 22.0, 333.5)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>124.0</val>
+</width>
+<height>
+<val>69.0</val>
+</height>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="5a49533f-f24e-11f1-ba34-70cf4930fbc8">
+<name>
+<val>EstimateBatteryLimits</val>
+</name>
+<note>
+<val>Evaluates battery state of charge and determines the maximum allowable charging torque.</val>
+</note>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="5a49934c-f24e-11f1-be97-70cf4930fbc8"/>
+<ref refid="2abb3fae-f25c-11f1-8d0e-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="32823b60-f25c-11f1-8189-70cf4930fbc8"/>
+<ref refid="36a9a459-f25c-11f1-a2ef-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+</SysML:Block>
+<SysML:BlockItem id="5a49934c-f24e-11f1-be97-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 158.0, 333.5)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>163.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="69df7a69-f24e-11f1-a1fa-70cf4930fbc8">
+<name>
+<val>BlendwithFrictionBrake</val>
+</name>
+<note>
+<val>Splits the total deceleration demand between regenerative torque and mechanical friction braking.</val>
+</note>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="69dfb8c1-f24e-11f1-b6d2-70cf4930fbc8"/>
+<ref refid="4ff312d8-f25c-11f1-b1e5-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="578c5c98-f25c-11f1-bb87-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+</SysML:Block>
+<SysML:BlockItem id="69dfb8c1-f24e-11f1-b6d2-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 339.5, 333.5)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>172.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="6aca1aa9-f24e-11f1-8563-70cf4930fbc8">
+<name>
+<val>ComputeRegenTorque</val>
+</name>
+<note>
+<val>Calculates the target regenerative braking torque based on driver demand and battery limits.</val>
+</note>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="6aca72e2-f24e-11f1-9f58-70cf4930fbc8"/>
+<ref refid="3b5120b5-f25c-11f1-a1ef-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="42c2c9d0-f25c-11f1-9313-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+</SysML:Block>
+<SysML:BlockItem id="6aca72e2-f24e-11f1-9f58-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 532.0, 333.5)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>165.0</val>
+</width>
+<height>
+<val>76.5</val>
+</height>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="8a0a711e-f24e-11f1-85bc-70cf4930fbc8">
+<name>
+<val>RequestMotorTorque</val>
+</name>
+<note>
+<val>Commands the electric powertrain to apply the final regenerative braking torque.</val>
+</note>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="8a0ab1ae-f24e-11f1-8f8f-70cf4930fbc8"/>
+<ref refid="5f9f85ea-f25c-11f1-b3db-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="674f6eb6-f25c-11f1-b1a0-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+</SysML:Block>
+<SysML:BlockItem id="8a0ab1ae-f24e-11f1-8f8f-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 715.0, 333.5)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>158.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="e8ae2b3c-f24d-11f1-a639-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<UML:AssociationItem id="0218f16d-f24f-11f1-8e2e-70cf4930fbc8">
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<head_subject>
+<ref refid="03110018-f24f-11f1-bd17-70cf4930fbc8"/>
+</head_subject>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0310c75b-f24f-11f1-a1f7-70cf4930fbc8"/>
+</subject>
+<tail_subject>
+<ref refid="0311052d-f24f-11f1-b1ef-70cf4930fbc8"/>
+</tail_subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 84.0, 221.0)</val>
+</matrix>
+<points>
+<val>[(0.0, 3.0), (-1.0, 112.5)]</val>
+</points>
+<head-connection>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="399d9875-f24e-11f1-84d4-70cf4930fbc8"/>
+</tail-connection>
+</UML:AssociationItem>
+<UML:Association id="0310c75b-f24f-11f1-a1f7-70cf4930fbc8">
+<memberEnd>
+<reflist>
+<ref refid="03110018-f24f-11f1-bd17-70cf4930fbc8"/>
+<ref refid="0311052d-f24f-11f1-b1ef-70cf4930fbc8"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="03110018-f24f-11f1-bd17-70cf4930fbc8"/>
+</reflist>
+</ownedEnd>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="0218f16d-f24f-11f1-8e2e-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="03110018-f24f-11f1-bd17-70cf4930fbc8">
+<association>
+<ref refid="0310c75b-f24f-11f1-a1f7-70cf4930fbc8"/>
+</association>
+<owningAssociation>
+<ref refid="0310c75b-f24f-11f1-a1f7-70cf4930fbc8"/>
+</owningAssociation>
+<type>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:Property id="0311052d-f24f-11f1-b1ef-70cf4930fbc8">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="0310c75b-f24f-11f1-a1f7-70cf4930fbc8"/>
+</association>
+<end>
+<reflist>
+<ref refid="20c3e947-f251-11f1-a6ee-70cf4930fbc8"/>
+<ref refid="8dff3c9a-f259-11f1-82b1-70cf4930fbc8"/>
+</reflist>
+</end>
+<name>
+<val></val>
+</name>
+<presentation>
+<reflist>
+<ref refid="47d8590e-f24f-11f1-969f-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+<type>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="05accefe-f24f-11f1-94d8-70cf4930fbc8">
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<head_subject>
+<ref refid="06664b00-f24f-11f1-9163-70cf4930fbc8"/>
+</head_subject>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0665ee58-f24f-11f1-be56-70cf4930fbc8"/>
+</subject>
+<tail_subject>
+<ref refid="066652f3-f24f-11f1-a0ff-70cf4930fbc8"/>
+</tail_subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 245.0, 220.0)</val>
+</matrix>
+<points>
+<val>[(0.0, 4.0), (0.0, 113.5)]</val>
+</points>
+<head-connection>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="5a49934c-f24e-11f1-be97-70cf4930fbc8"/>
+</tail-connection>
+</UML:AssociationItem>
+<UML:Association id="0665ee58-f24f-11f1-be56-70cf4930fbc8">
+<memberEnd>
+<reflist>
+<ref refid="06664b00-f24f-11f1-9163-70cf4930fbc8"/>
+<ref refid="066652f3-f24f-11f1-a0ff-70cf4930fbc8"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="06664b00-f24f-11f1-9163-70cf4930fbc8"/>
+</reflist>
+</ownedEnd>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="05accefe-f24f-11f1-94d8-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="06664b00-f24f-11f1-9163-70cf4930fbc8">
+<association>
+<ref refid="0665ee58-f24f-11f1-be56-70cf4930fbc8"/>
+</association>
+<owningAssociation>
+<ref refid="0665ee58-f24f-11f1-be56-70cf4930fbc8"/>
+</owningAssociation>
+<type>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:Property id="066652f3-f24f-11f1-a0ff-70cf4930fbc8">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="0665ee58-f24f-11f1-be56-70cf4930fbc8"/>
+</association>
+<end>
+<reflist>
+<ref refid="abdfd4f9-f259-11f1-a5f7-70cf4930fbc8"/>
+</reflist>
+</end>
+<presentation>
+<reflist>
+<ref refid="4716e64f-f24f-11f1-aaf3-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+<type>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="088e237d-f24f-11f1-b4cd-70cf4930fbc8">
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<head_subject>
+<ref refid="0aa4c836-f24f-11f1-94dd-70cf4930fbc8"/>
+</head_subject>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
+</subject>
+<tail_subject>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+</tail_subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 424.0, 222.0)</val>
+</matrix>
+<points>
+<val>[(0.0, 2.0), (0.0, 111.5)]</val>
+</points>
+<head-connection>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="69dfb8c1-f24e-11f1-b6d2-70cf4930fbc8"/>
+</tail-connection>
+</UML:AssociationItem>
+<UML:Association id="0aa490cf-f24f-11f1-837b-70cf4930fbc8">
+<memberEnd>
+<reflist>
+<ref refid="0aa4c836-f24f-11f1-94dd-70cf4930fbc8"/>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="0aa4c836-f24f-11f1-94dd-70cf4930fbc8"/>
+</reflist>
+</ownedEnd>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="088e237d-f24f-11f1-b4cd-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="0aa4c836-f24f-11f1-94dd-70cf4930fbc8">
+<association>
+<ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
+</association>
+<owningAssociation>
+<ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
+</owningAssociation>
+<type>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:Property id="0aa4cd01-f24f-11f1-808b-70cf4930fbc8">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
+</association>
+<end>
+<reflist>
+<ref refid="8dff4359-f259-11f1-82a6-70cf4930fbc8"/>
+<ref refid="c676294c-f259-11f1-94ba-70cf4930fbc8"/>
+<ref refid="cf00e374-f259-11f1-a947-70cf4930fbc8"/>
+</reflist>
+</end>
+<presentation>
+<reflist>
+<ref refid="453d8a46-f24f-11f1-89f0-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+<type>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="0c8b812a-f24f-11f1-96c9-70cf4930fbc8">
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<head_subject>
+<ref refid="0d46d47c-f24f-11f1-b505-70cf4930fbc8"/>
+</head_subject>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
+</subject>
+<tail_subject>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+</tail_subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 610.0, 221.0)</val>
+</matrix>
+<points>
+<val>[(0.0, 3.0), (0.0, 112.5)]</val>
+</points>
+<head-connection>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="6aca72e2-f24e-11f1-9f58-70cf4930fbc8"/>
+</tail-connection>
+</UML:AssociationItem>
+<UML:Association id="0d46951e-f24f-11f1-a632-70cf4930fbc8">
+<memberEnd>
+<reflist>
+<ref refid="0d46d47c-f24f-11f1-b505-70cf4930fbc8"/>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="0d46d47c-f24f-11f1-b505-70cf4930fbc8"/>
+</reflist>
+</ownedEnd>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="0c8b812a-f24f-11f1-96c9-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="0d46d47c-f24f-11f1-b505-70cf4930fbc8">
+<association>
+<ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
+</association>
+<owningAssociation>
+<ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
+</owningAssociation>
+<type>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:Property id="0d46d9d2-f24f-11f1-9785-70cf4930fbc8">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
+</association>
+<end>
+<reflist>
+<ref refid="20c3ee2c-f251-11f1-b873-70cf4930fbc8"/>
+<ref refid="abdfdb33-f259-11f1-9594-70cf4930fbc8"/>
+<ref refid="c6762236-f259-11f1-92f8-70cf4930fbc8"/>
+</reflist>
+</end>
+<presentation>
+<reflist>
+<ref refid="197f72ed-f251-11f1-94c8-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+<type>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="0f14bbd7-f24f-11f1-b40b-70cf4930fbc8">
+<diagram>
+<ref refid="e8abfd85-f24d-11f1-8192-70cf4930fbc8"/>
+</diagram>
+<head_subject>
+<ref refid="1087a938-f24f-11f1-a7f0-70cf4930fbc8"/>
+</head_subject>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+</subject>
+<tail_subject>
+<ref refid="1087b16c-f24f-11f1-a3f9-70cf4930fbc8"/>
+</tail_subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 791.0, 220.0)</val>
+</matrix>
+<points>
+<val>[(0.0, 4.0), (0.0, 113.5)]</val>
+</points>
+<head-connection>
+<ref refid="287c3434-f24e-11f1-b05a-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="8a0ab1ae-f24e-11f1-8f8f-70cf4930fbc8"/>
+</tail-connection>
+</UML:AssociationItem>
+<UML:Association id="10874b0b-f24f-11f1-8aaf-70cf4930fbc8">
+<memberEnd>
+<reflist>
+<ref refid="1087a938-f24f-11f1-a7f0-70cf4930fbc8"/>
+<ref refid="1087b16c-f24f-11f1-a3f9-70cf4930fbc8"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="1087a938-f24f-11f1-a7f0-70cf4930fbc8"/>
+</reflist>
+</ownedEnd>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="0f14bbd7-f24f-11f1-b40b-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="1087a938-f24f-11f1-a7f0-70cf4930fbc8">
+<association>
+<ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+</association>
+<owningAssociation>
+<ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+</owningAssociation>
+<type>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<UML:Property id="1087b16c-f24f-11f1-a3f9-70cf4930fbc8">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+</association>
+<end>
+<reflist>
+<ref refid="cf00e74e-f259-11f1-a773-70cf4930fbc8"/>
+</reflist>
+</end>
+<presentation>
+<reflist>
+<ref refid="48e1d121-f24f-11f1-af9f-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+<type>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+</type>
+</UML:Property>
+<SysML:InternalBlockDiagram id="2e27f1df-f24f-11f1-b767-70cf4930fbc8">
+<element>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</element>
+<name>
+<val>Internal Logical diagram</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+<ref refid="453d8a46-f24f-11f1-89f0-70cf4930fbc8"/>
+<ref refid="4716e64f-f24f-11f1-aaf3-70cf4930fbc8"/>
+<ref refid="47d8590e-f24f-11f1-969f-70cf4930fbc8"/>
+<ref refid="48e1d121-f24f-11f1-af9f-70cf4930fbc8"/>
+<ref refid="197f72ed-f251-11f1-94c8-70cf4930fbc8"/>
+<ref refid="1f3bc50e-f251-11f1-a887-70cf4930fbc8"/>
+<ref refid="8cd50465-f259-11f1-a1be-70cf4930fbc8"/>
+<ref refid="aab7f610-f259-11f1-aded-70cf4930fbc8"/>
+<ref refid="c47cc878-f259-11f1-a857-70cf4930fbc8"/>
+<ref refid="cdc8c175-f259-11f1-b9c2-70cf4930fbc8"/>
+</reflist>
+</ownedPresentation>
+</SysML:InternalBlockDiagram>
+<SysML:DiagramFrameItem id="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>1104.0</val>
+</width>
+<height>
+<val>611.2662269705133</val>
+</height>
+<children>
+<reflist>
+<ref refid="453d8a46-f24f-11f1-89f0-70cf4930fbc8"/>
+<ref refid="4716e64f-f24f-11f1-aaf3-70cf4930fbc8"/>
+<ref refid="47d8590e-f24f-11f1-969f-70cf4930fbc8"/>
+<ref refid="48e1d121-f24f-11f1-af9f-70cf4930fbc8"/>
+<ref refid="197f72ed-f251-11f1-94c8-70cf4930fbc8"/>
+</reflist>
+</children>
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<subject>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</subject>
+</SysML:DiagramFrameItem>
+<SysML:PropertyItem id="453d8a46-f24f-11f1-89f0-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 350.5, 380.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>172.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+</subject>
+</SysML:PropertyItem>
+<SysML:PropertyItem id="4716e64f-f24f-11f1-aaf3-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 353.5, 57.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>163.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="066652f3-f24f-11f1-a0ff-70cf4930fbc8"/>
+</subject>
+</SysML:PropertyItem>
+<SysML:PropertyItem id="47d8590e-f24f-11f1-969f-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 37.5, 219.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>135.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="0311052d-f24f-11f1-b1ef-70cf4930fbc8"/>
+</subject>
+</SysML:PropertyItem>
+<SysML:PropertyItem id="48e1d121-f24f-11f1-af9f-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 763.0, 380.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>158.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="1087b16c-f24f-11f1-a3f9-70cf4930fbc8"/>
+</subject>
+</SysML:PropertyItem>
+<SysML:PropertyItem id="197f72ed-f251-11f1-94c8-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 353.5, 222.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>165.0</val>
+</width>
+<height>
+<val>60.0</val>
+</height>
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="2e2a5fc0-f24f-11f1-81d4-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+</subject>
+</SysML:PropertyItem>
+<UML:ConnectorItem id="1f3bc50e-f251-11f1-a887-70cf4930fbc8">
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="20c3922e-f251-11f1-8c6c-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 192.0, 127.0)</val>
+</matrix>
+<points>
+<val>[(-19.5, 122.0), (161.5, 122.0)]</val>
+</points>
+<head-connection>
+<ref refid="47d8590e-f24f-11f1-969f-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="197f72ed-f251-11f1-94c8-70cf4930fbc8"/>
+</tail-connection>
+</UML:ConnectorItem>
+<UML:Connector id="20c3922e-f251-11f1-8c6c-70cf4930fbc8">
+<end>
+<reflist>
+<ref refid="20c3e947-f251-11f1-a6ee-70cf4930fbc8"/>
+<ref refid="20c3ee2c-f251-11f1-b873-70cf4930fbc8"/>
+</reflist>
+</end>
+<name>
+<val>decelDemand</val>
+</name>
+<note>
+<val>Requested deceleration torque (Nm) and pedal state (%)</val>
+</note>
+<presentation>
+<reflist>
+<ref refid="1f3bc50e-f251-11f1-a887-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+</UML:Connector>
+<UML:ConnectorEnd id="20c3e947-f251-11f1-a6ee-70cf4930fbc8">
+<role>
+<ref refid="0311052d-f24f-11f1-b1ef-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorEnd id="20c3ee2c-f251-11f1-b873-70cf4930fbc8">
+<role>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorItem id="8cd50465-f259-11f1-a1be-70cf4930fbc8">
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="8dfed5ee-f259-11f1-8931-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 75.0, 158.0)</val>
+</matrix>
+<points>
+<val>[(27.5, 121.0), (275.5, 252.0)]</val>
+</points>
+<head-connection>
+<ref refid="47d8590e-f24f-11f1-969f-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="453d8a46-f24f-11f1-89f0-70cf4930fbc8"/>
+</tail-connection>
+</UML:ConnectorItem>
+<UML:Connector id="8dfed5ee-f259-11f1-8931-70cf4930fbc8">
+<end>
+<reflist>
+<ref refid="8dff3c9a-f259-11f1-82b1-70cf4930fbc8"/>
+<ref refid="8dff4359-f259-11f1-82a6-70cf4930fbc8"/>
+</reflist>
+</end>
+<name>
+<val>totalBrakeDemand</val>
+</name>
+<note>
+<val>Total driver braking torque request (Nm)</val>
+</note>
+<presentation>
+<reflist>
+<ref refid="8cd50465-f259-11f1-a1be-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+</UML:Connector>
+<UML:ConnectorEnd id="8dff3c9a-f259-11f1-82b1-70cf4930fbc8">
+<role>
+<ref refid="0311052d-f24f-11f1-b1ef-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorEnd id="8dff4359-f259-11f1-82a6-70cf4930fbc8">
+<role>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorItem id="aab7f610-f259-11f1-aded-70cf4930fbc8">
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="abdf72b8-f259-11f1-b27b-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 312.0, 103.26622697051332)</val>
+</matrix>
+<points>
+<val>[(122.5, 13.733773029486684), (123.0, 118.73377302948668)]</val>
+</points>
+<head-connection>
+<ref refid="4716e64f-f24f-11f1-aaf3-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="197f72ed-f251-11f1-94c8-70cf4930fbc8"/>
+</tail-connection>
+</UML:ConnectorItem>
+<UML:Connector id="abdf72b8-f259-11f1-b27b-70cf4930fbc8">
+<end>
+<reflist>
+<ref refid="abdfd4f9-f259-11f1-a5f7-70cf4930fbc8"/>
+<ref refid="abdfdb33-f259-11f1-9594-70cf4930fbc8"/>
+</reflist>
+</end>
+<name>
+<val>maxChargeTorque</val>
+</name>
+<note>
+<val>Maximum allowable regenerative torque based on SOC (Nm)</val>
+</note>
+<presentation>
+<reflist>
+<ref refid="aab7f610-f259-11f1-aded-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+</UML:Connector>
+<UML:ConnectorEnd id="abdfd4f9-f259-11f1-a5f7-70cf4930fbc8">
+<role>
+<ref refid="066652f3-f24f-11f1-a0ff-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorEnd id="abdfdb33-f259-11f1-9594-70cf4930fbc8">
+<role>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorItem id="c47cc878-f259-11f1-a857-70cf4930fbc8">
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="c675beda-f259-11f1-9030-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 314.0, 277.26622697051334)</val>
+</matrix>
+<points>
+<val>[(122.5, 4.733773029486656), (123.0, 102.73377302948666)]</val>
+</points>
+<head-connection>
+<ref refid="197f72ed-f251-11f1-94c8-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="453d8a46-f24f-11f1-89f0-70cf4930fbc8"/>
+</tail-connection>
+</UML:ConnectorItem>
+<UML:Connector id="c675beda-f259-11f1-9030-70cf4930fbc8">
+<end>
+<reflist>
+<ref refid="c6762236-f259-11f1-92f8-70cf4930fbc8"/>
+<ref refid="c676294c-f259-11f1-94ba-70cf4930fbc8"/>
+</reflist>
+</end>
+<name>
+<val>availableRegenTorque</val>
+</name>
+<note>
+<val>Capped target regenerative braking torque (Nm)</val>
+</note>
+<presentation>
+<reflist>
+<ref refid="c47cc878-f259-11f1-a857-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+</UML:Connector>
+<UML:ConnectorEnd id="c6762236-f259-11f1-92f8-70cf4930fbc8">
+<role>
+<ref refid="0d46d9d2-f24f-11f1-9785-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorEnd id="c676294c-f259-11f1-94ba-70cf4930fbc8">
+<role>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorItem id="cdc8c175-f259-11f1-b9c2-70cf4930fbc8">
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="cf00a4f5-f259-11f1-b820-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 398.0, 402.26622697051334)</val>
+</matrix>
+<points>
+<val>[(124.5, 5.0), (365.0, 5.0)]</val>
+</points>
+<head-connection>
+<ref refid="453d8a46-f24f-11f1-89f0-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="48e1d121-f24f-11f1-af9f-70cf4930fbc8"/>
+</tail-connection>
+</UML:ConnectorItem>
+<UML:Connector id="cf00a4f5-f259-11f1-b820-70cf4930fbc8">
+<end>
+<reflist>
+<ref refid="cf00e374-f259-11f1-a947-70cf4930fbc8"/>
+<ref refid="cf00e74e-f259-11f1-a773-70cf4930fbc8"/>
+</reflist>
+</end>
+<name>
+<val>finalRegenTorque</val>
+</name>
+<note>
+<val>Approved regenerative torque share after blending (Nm)</val>
+</note>
+<presentation>
+<reflist>
+<ref refid="cdc8c175-f259-11f1-b9c2-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<structuredClassifier>
+<ref refid="287beef7-f24e-11f1-9b47-70cf4930fbc8"/>
+</structuredClassifier>
+</UML:Connector>
+<UML:ConnectorEnd id="cf00e374-f259-11f1-a947-70cf4930fbc8">
+<role>
+<ref refid="0aa4cd01-f24f-11f1-808b-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<UML:ConnectorEnd id="cf00e74e-f259-11f1-a773-70cf4930fbc8">
+<role>
+<ref refid="1087b16c-f24f-11f1-a3f9-70cf4930fbc8"/>
+</role>
+</UML:ConnectorEnd>
+<SysML:BlockItem id="0ea58c5e-f25c-11f1-bbab-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 198.37523605902868, 542.2542732893355)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>118.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="1a5e8779-f25c-11f1-8d7e-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="1c0f392b-f25c-11f1-9986-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 452.64912191569726, 444.59385603381054)</val>
+</matrix>
+<points>
+<val>[(0.0, -0.593856033810539), (-195.27388585666864, 97.66041725552498)]</val>
+</points>
+<head-connection>
+<ref refid="5589f5f4-ec4e-11f1-90b3-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="0ea58c5e-f25c-11f1-bbab-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="1c0f392b-f25c-11f1-9986-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="1a5e8779-f25c-11f1-8d7e-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="5589b047-ec4e-11f1-93d1-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="20722779-f25c-11f1-9187-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="220c2cc3-f25c-11f1-b604-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 712.9736121940471, 443.19426200005597)</val>
+</matrix>
+<points>
+<val>[(0.0, 0.8057379999440286), (-396.5983761350184, 143.0600112892795)]</val>
+</points>
+<head-connection>
+<ref refid="5a81484d-ec4e-11f1-aead-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="0ea58c5e-f25c-11f1-bbab-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="220c2cc3-f25c-11f1-b604-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="20722779-f25c-11f1-9187-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="5a8108e2-ec4e-11f1-a932-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:BlockItem id="2abb3fae-f25c-11f1-8d0e-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1170.6408612317907, 576.1556952067398)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>163.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="316a673f-f25c-11f1-8a80-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="32823b60-f25c-11f1-8189-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 988.6936368436969, 440.39507393254684)</val>
+</matrix>
+<points>
+<val>[(0.0, 3.604926067453164), (263.4472243880937, 135.76062127419294)]</val>
+</points>
+<head-connection>
+<ref refid="5c6e4139-ec4e-11f1-986c-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="2abb3fae-f25c-11f1-8d0e-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="32823b60-f25c-11f1-8189-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="316a673f-f25c-11f1-8a80-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="5c6df8b7-ec4e-11f1-a32e-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="351985d0-f25c-11f1-ba16-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="36a9a459-f25c-11f1-a2ef-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1075.4684669364801, 849.0765317888807)</val>
+</matrix>
+<points>
+<val>[(3.7815330635198734, 0.0), (176.6723942953106, -184.92083658214096)]</val>
+</points>
+<head-connection>
+<ref refid="586b7872-ec4e-11f1-a341-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="2abb3fae-f25c-11f1-8d0e-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="36a9a459-f25c-11f1-a2ef-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="351985d0-f25c-11f1-ba16-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="586b3932-ec4e-11f1-a3d1-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="5a49533f-f24e-11f1-ba34-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:BlockItem id="3b5120b5-f25c-11f1-a1ef-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 48.49999999999995, 819.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>165.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="416928e5-f25c-11f1-bd93-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="42c2c9d0-f25c-11f1-9313-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 358.8763216541412, 865.8716601939356)</val>
+</matrix>
+<points>
+<val>[(1.1236783458588206, 0.0), (-145.37632165414124, 0.0)]</val>
+</points>
+<head-connection>
+<ref refid="4f260383-ec4e-11f1-a7f8-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="3b5120b5-f25c-11f1-a1ef-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="42c2c9d0-f25c-11f1-9313-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="416928e5-f25c-11f1-bd93-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="4f259e36-ec4e-11f1-bd3d-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:BlockItem id="4ff312d8-f25c-11f1-b1e5-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 144.99999999999997, 681.1252477383324)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>172.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="55dd1042-f25c-11f1-919a-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="578c5c98-f25c-11f1-bb87-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 714.3732062278016, 441.7946679663014)</val>
+</matrix>
+<points>
+<val>[(0.0, 2.205332033698596), (-397.3732062278016, 283.33057977203106)]</val>
+</points>
+<head-connection>
+<ref refid="5a81484d-ec4e-11f1-aead-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="4ff312d8-f25c-11f1-b1e5-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="578c5c98-f25c-11f1-bb87-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="55dd1042-f25c-11f1-919a-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="5a8108e2-ec4e-11f1-a932-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:BlockItem id="5f9f85ea-f25c-11f1-b3db-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -30.500000000000043, 507.00000000000006)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>158.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="65984327-f25c-11f1-a3a3-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="674f6eb6-f25c-11f1-b1a0-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 455.4483099832064, 441.7946679663014)</val>
+</matrix>
+<points>
+<val>[(0.0, 2.205332033698596), (-327.94830998320646, 109.20533203369865)]</val>
+</points>
+<head-connection>
+<ref refid="5589f5f4-ec4e-11f1-90b3-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="5f9f85ea-f25c-11f1-b3db-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="674f6eb6-f25c-11f1-b1a0-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="65984327-f25c-11f1-a3a3-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="5589b047-ec4e-11f1-93d1-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
 </targetContext>
 </SysML:Satisfy>
 </model>
