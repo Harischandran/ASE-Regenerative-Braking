@@ -3578,6 +3578,7 @@ controlflow {
 <ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
 <ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
 <ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+<ref refid="a4f4c6db-f262-11f1-a533-70cf4930fbc8"/>
 </reflist>
 </ownedType>
 <owningPackage>
@@ -3596,6 +3597,7 @@ controlflow {
 <ref refid="0aa490cf-f24f-11f1-837b-70cf4930fbc8"/>
 <ref refid="0d46951e-f24f-11f1-a632-70cf4930fbc8"/>
 <ref refid="10874b0b-f24f-11f1-8aaf-70cf4930fbc8"/>
+<ref refid="a4f4c6db-f262-11f1-a533-70cf4930fbc8"/>
 </reflist>
 </packagedElement>
 <presentation>
@@ -3874,6 +3876,11 @@ controlflow {
 <note>
 <val>Calculates the target regenerative braking torque based on driver demand and battery limits.</val>
 </note>
+<ownedDiagram>
+<reflist>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</reflist>
+</ownedDiagram>
 <owningPackage>
 <ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
 </owningPackage>
@@ -5271,5 +5278,1068 @@ controlflow {
 <ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
 </targetContext>
 </SysML:Satisfy>
+<UML:StateMachineDiagram id="7cfacc10-f261-11f1-b5f2-70cf4930fbc8">
+<element>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+</element>
+<name>
+<val>ComputeRegenTorque[state machine diagram]</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="a4f35360-f262-11f1-a994-70cf4930fbc8"/>
+<ref refid="abca2902-f262-11f1-a71b-70cf4930fbc8"/>
+<ref refid="b1c3d302-f262-11f1-a1ed-70cf4930fbc8"/>
+<ref refid="c0af8a78-f262-11f1-83e0-70cf4930fbc8"/>
+<ref refid="f35a37a9-f262-11f1-af16-70cf4930fbc8"/>
+<ref refid="f7757358-f262-11f1-adfc-70cf4930fbc8"/>
+<ref refid="0232c20c-f263-11f1-949a-70cf4930fbc8"/>
+<ref refid="0ac64296-f263-11f1-af79-70cf4930fbc8"/>
+<ref refid="10a0178e-f263-11f1-8725-70cf4930fbc8"/>
+<ref refid="aedfc5e3-f264-11f1-99e8-70cf4930fbc8"/>
+</reflist>
+</ownedPresentation>
+</UML:StateMachineDiagram>
+<UML:Pseudostate id="a4f2ff69-f262-11f1-bb49-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<outgoing>
+<reflist>
+<ref refid="b2568ce6-f264-11f1-8309-70cf4930fbc8"/>
+</reflist>
+</outgoing>
+<presentation>
+<reflist>
+<ref refid="a4f35360-f262-11f1-a994-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:Pseudostate>
+<UML:PseudostateItem id="a4f35360-f262-11f1-a994-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -174.8, 168.01923076923075)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>20.0</val>
+</width>
+<height>
+<val>20.0</val>
+</height>
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<subject>
+<ref refid="a4f2ff69-f262-11f1-bb49-70cf4930fbc8"/>
+</subject>
+</UML:PseudostateItem>
+<UML:StateMachine id="a4f4c6db-f262-11f1-a533-70cf4930fbc8">
+<name>
+<val>State Machine</val>
+</name>
+<owningPackage>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="bb2fef84-f24d-11f1-b005-70cf4930fbc8"/>
+</package>
+<region>
+<reflist>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</reflist>
+</region>
+</UML:StateMachine>
+<UML:Region id="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8">
+<stateMachine>
+<ref refid="a4f4c6db-f262-11f1-a533-70cf4930fbc8"/>
+</stateMachine>
+<subvertex>
+<reflist>
+<ref refid="a4f2ff69-f262-11f1-bb49-70cf4930fbc8"/>
+<ref refid="abc9baf6-f262-11f1-a405-70cf4930fbc8"/>
+<ref refid="b1c37d26-f262-11f1-8bd8-70cf4930fbc8"/>
+<ref refid="c0aef35a-f262-11f1-8088-70cf4930fbc8"/>
+</reflist>
+</subvertex>
+</UML:Region>
+<UML:State id="abc9baf6-f262-11f1-a405-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<incoming>
+<reflist>
+<ref refid="f92d771b-f262-11f1-b7dd-70cf4930fbc8"/>
+<ref refid="11b6898d-f263-11f1-9520-70cf4930fbc8"/>
+<ref refid="b2568ce6-f264-11f1-8309-70cf4930fbc8"/>
+</reflist>
+</incoming>
+<name>
+<val>Standby</val>
+</name>
+<outgoing>
+<reflist>
+<ref refid="f4b581fa-f262-11f1-b697-70cf4930fbc8"/>
+</reflist>
+</outgoing>
+<presentation>
+<reflist>
+<ref refid="abca2902-f262-11f1-a71b-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:State>
+<UML:StateItem id="abca2902-f262-11f1-a71b-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -7.5, 193.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, -77.0)</val>
+</top-left>
+<width>
+<val>171.5</val>
+</width>
+<height>
+<val>129.0</val>
+</height>
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<subject>
+<ref refid="abc9baf6-f262-11f1-a405-70cf4930fbc8"/>
+</subject>
+</UML:StateItem>
+<UML:State id="b1c37d26-f262-11f1-8bd8-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<incoming>
+<reflist>
+<ref refid="f4b581fa-f262-11f1-b697-70cf4930fbc8"/>
+<ref refid="0bba0e1b-f263-11f1-9607-70cf4930fbc8"/>
+</reflist>
+</incoming>
+<name>
+<val>RegenActive</val>
+</name>
+<outgoing>
+<reflist>
+<ref refid="f92d771b-f262-11f1-b7dd-70cf4930fbc8"/>
+<ref refid="0360a143-f263-11f1-beae-70cf4930fbc8"/>
+</reflist>
+</outgoing>
+<presentation>
+<reflist>
+<ref refid="b1c3d302-f262-11f1-a1ed-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:State>
+<UML:StateItem id="b1c3d302-f262-11f1-a1ed-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 299.18072289156623, 495.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>156.0</val>
+</width>
+<height>
+<val>126.0</val>
+</height>
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<subject>
+<ref refid="b1c37d26-f262-11f1-8bd8-70cf4930fbc8"/>
+</subject>
+</UML:StateItem>
+<UML:State id="c0aef35a-f262-11f1-8088-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<incoming>
+<reflist>
+<ref refid="0360a143-f263-11f1-beae-70cf4930fbc8"/>
+</reflist>
+</incoming>
+<name>
+<val>TorqueLimited</val>
+</name>
+<outgoing>
+<reflist>
+<ref refid="0bba0e1b-f263-11f1-9607-70cf4930fbc8"/>
+<ref refid="11b6898d-f263-11f1-9520-70cf4930fbc8"/>
+</reflist>
+</outgoing>
+<presentation>
+<reflist>
+<ref refid="c0af8a78-f262-11f1-83e0-70cf4930fbc8"/>
+</reflist>
+</presentation>
+</UML:State>
+<UML:StateItem id="c0af8a78-f262-11f1-83e0-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 581.0, 178.01923076923077)</val>
+</matrix>
+<top-left>
+<val>(0.0, -56.019230769230774)</val>
+</top-left>
+<width>
+<val>159.0</val>
+</width>
+<height>
+<val>123.0</val>
+</height>
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<subject>
+<ref refid="c0aef35a-f262-11f1-8088-70cf4930fbc8"/>
+</subject>
+</UML:StateItem>
+<UML:TransitionItem id="f35a37a9-f262-11f1-af16-70cf4930fbc8">
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="f4b581fa-f262-11f1-b697-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 99.0, 248.0)</val>
+</matrix>
+<points>
+<val>[(-20.75, -3.0), (200.18072289156623, 310.0)]</val>
+</points>
+<head-connection>
+<ref refid="abca2902-f262-11f1-a71b-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="b1c3d302-f262-11f1-a1ed-70cf4930fbc8"/>
+</tail-connection>
+</UML:TransitionItem>
+<UML:Transition id="f4b581fa-f262-11f1-b697-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<guard>
+<ref refid="f4b95c15-f262-11f1-95a8-70cf4930fbc8"/>
+</guard>
+<name>
+<val></val>
+</name>
+<presentation>
+<reflist>
+<ref refid="f35a37a9-f262-11f1-af16-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<source>
+<ref refid="abc9baf6-f262-11f1-a405-70cf4930fbc8"/>
+</source>
+<target>
+<ref refid="b1c37d26-f262-11f1-8bd8-70cf4930fbc8"/>
+</target>
+</UML:Transition>
+<UML:Constraint id="f4b95c15-f262-11f1-95a8-70cf4930fbc8">
+<specification>
+<ref refid="19619b8e-f265-11f1-87d4-70cf4930fbc8"/>
+</specification>
+<transition>
+<ref refid="f4b581fa-f262-11f1-b697-70cf4930fbc8"/>
+</transition>
+</UML:Constraint>
+<UML:TransitionItem id="f7757358-f262-11f1-adfc-70cf4930fbc8">
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="f92d771b-f262-11f1-b7dd-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 221.0, 337.0)</val>
+</matrix>
+<points>
+<val>[(153.36144578313247, 158.0), (-57.0, -156.5)]</val>
+</points>
+<head-connection>
+<ref refid="b1c3d302-f262-11f1-a1ed-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="abca2902-f262-11f1-a71b-70cf4930fbc8"/>
+</tail-connection>
+</UML:TransitionItem>
+<UML:Transition id="f92d771b-f262-11f1-b7dd-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<guard>
+<ref refid="f931d65d-f262-11f1-bf2d-70cf4930fbc8"/>
+</guard>
+<presentation>
+<reflist>
+<ref refid="f7757358-f262-11f1-adfc-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<source>
+<ref refid="b1c37d26-f262-11f1-8bd8-70cf4930fbc8"/>
+</source>
+<target>
+<ref refid="abc9baf6-f262-11f1-a405-70cf4930fbc8"/>
+</target>
+</UML:Transition>
+<UML:Constraint id="f931d65d-f262-11f1-bf2d-70cf4930fbc8">
+<specification>
+<ref refid="4d516e80-f263-11f1-b004-70cf4930fbc8"/>
+</specification>
+<transition>
+<ref refid="f92d771b-f262-11f1-b7dd-70cf4930fbc8"/>
+</transition>
+</UML:Constraint>
+<UML:TransitionItem id="0232c20c-f263-11f1-949a-70cf4930fbc8">
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0360a143-f263-11f1-beae-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 221.0, 339.0)</val>
+</matrix>
+<points>
+<val>[(153.36144578313247, 156.0), (360.0, -155.5)]</val>
+</points>
+<head-connection>
+<ref refid="b1c3d302-f262-11f1-a1ed-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="c0af8a78-f262-11f1-83e0-70cf4930fbc8"/>
+</tail-connection>
+</UML:TransitionItem>
+<UML:Transition id="0360a143-f263-11f1-beae-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<guard>
+<ref refid="03645510-f263-11f1-a3a3-70cf4930fbc8"/>
+</guard>
+<presentation>
+<reflist>
+<ref refid="0232c20c-f263-11f1-949a-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<source>
+<ref refid="b1c37d26-f262-11f1-8bd8-70cf4930fbc8"/>
+</source>
+<target>
+<ref refid="c0aef35a-f262-11f1-8088-70cf4930fbc8"/>
+</target>
+</UML:Transition>
+<UML:Constraint id="03645510-f263-11f1-a3a3-70cf4930fbc8">
+<specification>
+<ref refid="0377ca6e-f264-11f1-a9d4-70cf4930fbc8"/>
+</specification>
+<transition>
+<ref refid="0360a143-f263-11f1-beae-70cf4930fbc8"/>
+</transition>
+</UML:Constraint>
+<UML:TransitionItem id="0ac64296-f263-11f1-af79-70cf4930fbc8">
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0bba0e1b-f263-11f1-9607-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 325.0, 317.0)</val>
+</matrix>
+<points>
+<val>[(336.3833333333333, -72.0), (130.18072289156623, 241.0)]</val>
+</points>
+<head-connection>
+<ref refid="c0af8a78-f262-11f1-83e0-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="b1c3d302-f262-11f1-a1ed-70cf4930fbc8"/>
+</tail-connection>
+</UML:TransitionItem>
+<UML:Transition id="0bba0e1b-f263-11f1-9607-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<guard>
+<ref refid="0bbe4d5b-f263-11f1-81a9-70cf4930fbc8"/>
+</guard>
+<presentation>
+<reflist>
+<ref refid="0ac64296-f263-11f1-af79-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<source>
+<ref refid="c0aef35a-f262-11f1-8088-70cf4930fbc8"/>
+</source>
+<target>
+<ref refid="b1c37d26-f262-11f1-8bd8-70cf4930fbc8"/>
+</target>
+</UML:Transition>
+<UML:Constraint id="0bbe4d5b-f263-11f1-81a9-70cf4930fbc8">
+<specification>
+<ref refid="109d7125-f264-11f1-93ad-70cf4930fbc8"/>
+</specification>
+<transition>
+<ref refid="0bba0e1b-f263-11f1-9607-70cf4930fbc8"/>
+</transition>
+</UML:Constraint>
+<UML:TransitionItem id="10a0178e-f263-11f1-8725-70cf4930fbc8">
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="11b6898d-f263-11f1-9520-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 322.0, 264.0)</val>
+</matrix>
+<points>
+<val>[(259.0, -80.5), (-158.0, -85.98076923076923)]</val>
+</points>
+<head-connection>
+<ref refid="c0af8a78-f262-11f1-83e0-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="abca2902-f262-11f1-a71b-70cf4930fbc8"/>
+</tail-connection>
+</UML:TransitionItem>
+<UML:Transition id="11b6898d-f263-11f1-9520-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<guard>
+<ref refid="11ba557b-f263-11f1-82fe-70cf4930fbc8"/>
+</guard>
+<presentation>
+<reflist>
+<ref refid="10a0178e-f263-11f1-8725-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<source>
+<ref refid="c0aef35a-f262-11f1-8088-70cf4930fbc8"/>
+</source>
+<target>
+<ref refid="abc9baf6-f262-11f1-a405-70cf4930fbc8"/>
+</target>
+</UML:Transition>
+<UML:Constraint id="11ba557b-f263-11f1-82fe-70cf4930fbc8">
+<specification>
+<ref refid="639d301b-f263-11f1-9442-70cf4930fbc8"/>
+</specification>
+<transition>
+<ref refid="11b6898d-f263-11f1-9520-70cf4930fbc8"/>
+</transition>
+</UML:Constraint>
+<UML:LiteralString id="467ef6c4-f263-11f1-92d9-70cf4930fbc8">
+<value>
+<val>decelDemand greater than 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="4d516e80-f263-11f1-b004-70cf4930fbc8">
+<owningConstraint>
+<ref refid="f931d65d-f262-11f1-bf2d-70cf4930fbc8"/>
+</owningConstraint>
+<value>
+<val>decelDemand == 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="569f39eb-f263-11f1-82c2-70cf4930fbc8">
+<value>
+<val>SOC greater than 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="5e76cbe7-f263-11f1-af57-70cf4930fbc8">
+<value>
+<val>SOC less than or equal to 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="639d301b-f263-11f1-9442-70cf4930fbc8">
+<owningConstraint>
+<ref refid="11ba557b-f263-11f1-82fe-70cf4930fbc8"/>
+</owningConstraint>
+<value>
+<val>decelDemand == 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ebfb3555-f263-11f1-bd62-70cf4930fbc8">
+<value>
+<val>decelDemand greater tha 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ec1920d5-f263-11f1-a3d5-70cf4930fbc8">
+<value>
+<val>decelDemand greater th 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ec351419-f263-11f1-af2e-70cf4930fbc8">
+<value>
+<val>decelDemand greater t 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ec517d32-f263-11f1-b57a-70cf4930fbc8">
+<value>
+<val>decelDemand greater  0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ec6e885c-f263-11f1-b30f-70cf4930fbc8">
+<value>
+<val>decelDemand greater 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ec8b9918-f263-11f1-ab30-70cf4930fbc8">
+<value>
+<val>decelDemand greate 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="eca96ef0-f263-11f1-acc9-70cf4930fbc8">
+<value>
+<val>decelDemand great 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ecc79796-f263-11f1-8898-70cf4930fbc8">
+<value>
+<val>decelDemand grea 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ece85f8f-f263-11f1-b81c-70cf4930fbc8">
+<value>
+<val>decelDemand gre 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ed09e441-f263-11f1-9bfa-70cf4930fbc8">
+<value>
+<val>decelDemand gr 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ed306ffc-f263-11f1-bce1-70cf4930fbc8">
+<value>
+<val>decelDemand g 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="ed7a5722-f263-11f1-824b-70cf4930fbc8">
+<value>
+<val>decelDemand  0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="eee6a0af-f263-11f1-8d14-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp;&amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f29953af-f263-11f1-8609-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC less than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f4f91188-f263-11f1-a766-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC ess than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f521a2b2-f263-11f1-811d-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC ss than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f540fad3-f263-11f1-b23d-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC s than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f55d27b4-f263-11f1-a65d-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC  than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f57b46d6-f263-11f1-bb96-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC than or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f59bd8a1-f263-11f1-98c9-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC han or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f5be070c-f263-11f1-9f70-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC an or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f5de2de0-f263-11f1-ab70-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC n or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f5fee49a-f263-11f1-970d-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC  or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f653166d-f263-11f1-9254-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC or equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f67106d4-f263-11f1-ad28-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC r equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f691619e-f263-11f1-a279-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC  equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f6afc71f-f263-11f1-bf7f-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC equal to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f6ce5067-f263-11f1-a376-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC qual to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f6ee4957-f263-11f1-9aac-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC ual to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f70ce136-f263-11f1-b421-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC al to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f72eb603-f263-11f1-bf61-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC l to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f75b7720-f263-11f1-bedb-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC  to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="f8ece73e-f263-11f1-ae64-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC &lt; to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="fa38cb99-f263-11f1-a0c1-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC &lt;= to 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0055c537-f264-11f1-8570-70cf4930fbc8">
+<value>
+<val>SOC greater tha 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0073f977-f264-11f1-b6ee-70cf4930fbc8">
+<value>
+<val>SOC greater th 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="008fd518-f264-11f1-8d3b-70cf4930fbc8">
+<value>
+<val>SOC greater t 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="00ad137e-f264-11f1-911d-70cf4930fbc8">
+<value>
+<val>SOC greater  95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="00ca0452-f264-11f1-b976-70cf4930fbc8">
+<value>
+<val>SOC greater 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="00e80700-f264-11f1-b32c-70cf4930fbc8">
+<value>
+<val>SOC greate 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0106f559-f264-11f1-9a02-70cf4930fbc8">
+<value>
+<val>SOC great 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="012628f2-f264-11f1-9659-70cf4930fbc8">
+<value>
+<val>SOC grea 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0144a077-f264-11f1-9063-70cf4930fbc8">
+<value>
+<val>SOC gre 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="01694a93-f264-11f1-b219-70cf4930fbc8">
+<value>
+<val>SOC gr 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0190d222-f264-11f1-b81b-70cf4930fbc8">
+<value>
+<val>SOC g 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="01d92384-f264-11f1-8b65-70cf4930fbc8">
+<value>
+<val>SOC  95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0377ca6e-f264-11f1-a9d4-70cf4930fbc8">
+<owningConstraint>
+<ref refid="03645510-f263-11f1-a3a3-70cf4930fbc8"/>
+</owningConstraint>
+<value>
+<val>SOC &gt; 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="078b668e-f264-11f1-b3d2-70cf4930fbc8">
+<value>
+<val>SOC less than or equal t 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07d9595a-f264-11f1-92c0-70cf4930fbc8">
+<value>
+<val>SOC less than or equal  95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07de66eb-f264-11f1-99ba-70cf4930fbc8">
+<value>
+<val>SOC less than or equal 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07e387ea-f264-11f1-b68c-70cf4930fbc8">
+<value>
+<val>SOC less than or equa 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07e8b530-f264-11f1-bcf3-70cf4930fbc8">
+<value>
+<val>SOC less than or equ 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07eded2d-f264-11f1-8bf2-70cf4930fbc8">
+<value>
+<val>SOC less than or eq 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07f4acd9-f264-11f1-a6f2-70cf4930fbc8">
+<value>
+<val>SOC less than or e 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07f64c08-f264-11f1-ae47-70cf4930fbc8">
+<value>
+<val>SOC less than or  95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="07fba9ac-f264-11f1-8862-70cf4930fbc8">
+<value>
+<val>SOC less than or 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="08025277-f264-11f1-b2cb-70cf4930fbc8">
+<value>
+<val>SOC less than o 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="08041c14-f264-11f1-b9b0-70cf4930fbc8">
+<value>
+<val>SOC less than  95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0809558c-f264-11f1-9d6d-70cf4930fbc8">
+<value>
+<val>SOC less than 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="080f75f3-f264-11f1-b887-70cf4930fbc8">
+<value>
+<val>SOC less tha 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0816f561-f264-11f1-9aba-70cf4930fbc8">
+<value>
+<val>SOC less th 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0818c391-f264-11f1-a2c1-70cf4930fbc8">
+<value>
+<val>SOC less t 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="081ea328-f264-11f1-a2ac-70cf4930fbc8">
+<value>
+<val>SOC less  95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="082594fb-f264-11f1-bf38-70cf4930fbc8">
+<value>
+<val>SOC less 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="082d06c0-f264-11f1-87d7-70cf4930fbc8">
+<value>
+<val>SOC les 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="08618ac7-f264-11f1-a325-70cf4930fbc8">
+<value>
+<val>SOC le 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="088d0ddb-f264-11f1-b3f9-70cf4930fbc8">
+<value>
+<val>SOC l 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="08df02a0-f264-11f1-a030-70cf4930fbc8">
+<value>
+<val>SOC  95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="095abf8e-f264-11f1-b2da-70cf4930fbc8">
+<value>
+<val>SOC &lt; 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="09bd1183-f264-11f1-ab1f-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp;&amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0ba2b57e-f264-11f1-9092-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand greater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0dd59fbc-f264-11f1-9fdc-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand reater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0df6dbec-f264-11f1-ae50-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand eater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0e139e77-f264-11f1-8b38-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand ater than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0e30fed4-f264-11f1-a074-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand ter than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0e4cc5b1-f264-11f1-9cd6-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand er than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0e6a1128-f264-11f1-bcd5-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand r than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0e88080a-f264-11f1-a1b9-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand  than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0ea6effa-f264-11f1-9e3f-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand than 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0ec8e463-f264-11f1-9415-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand han 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0eef1e32-f264-11f1-82d1-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand an 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0f1c1b3b-f264-11f1-b051-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand n 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="0f60089b-f264-11f1-a873-70cf4930fbc8">
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand  0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="109d7125-f264-11f1-93ad-70cf4930fbc8">
+<owningConstraint>
+<ref refid="0bbe4d5b-f263-11f1-81a9-70cf4930fbc8"/>
+</owningConstraint>
+<value>
+<val>SOC &lt;= 95% &amp; decelDemand &gt; 0</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="9b043da2-f264-11f1-87bf-70cf4930fbc8">
+<value>
+<val>x</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="9b097981-f264-11f1-8696-70cf4930fbc8">
+<value>
+<val>xa</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="9b233e18-f264-11f1-a26c-70cf4930fbc8">
+<value>
+<val>xax</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="9b40356c-f264-11f1-91e1-70cf4930fbc8">
+<value>
+<val>xaxa</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="a0b8ec21-f264-11f1-a05e-70cf4930fbc8">
+<value>
+<val>a</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="a0bdbeaf-f264-11f1-8d71-70cf4930fbc8">
+<value>
+<val>ax</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="a0efaa0e-f264-11f1-99e5-70cf4930fbc8">
+<value>
+<val>axa</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="a1003620-f264-11f1-a2a9-70cf4930fbc8">
+<value>
+<val>axax</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="a1181c66-f264-11f1-81f7-70cf4930fbc8">
+<value>
+<val>axaxw</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="a1235ea5-f264-11f1-903f-70cf4930fbc8">
+<value>
+<val>axaxwx</val>
+</value>
+</UML:LiteralString>
+<UML:TransitionItem id="aedfc5e3-f264-11f1-99e8-70cf4930fbc8">
+<diagram>
+<ref refid="7cfacc10-f261-11f1-b5f2-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="b2568ce6-f264-11f1-8309-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -159.6, 175.2)</val>
+</matrix>
+<points>
+<val>[(4.799999999999983, 2.819230769230842), (152.1, 2.819230769230785)]</val>
+</points>
+<head-connection>
+<ref refid="a4f35360-f262-11f1-a994-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="abca2902-f262-11f1-a71b-70cf4930fbc8"/>
+</tail-connection>
+</UML:TransitionItem>
+<UML:Transition id="b2568ce6-f264-11f1-8309-70cf4930fbc8">
+<container>
+<ref refid="a4f6ca12-f262-11f1-bdd7-70cf4930fbc8"/>
+</container>
+<guard>
+<ref refid="b25930d2-f264-11f1-936d-70cf4930fbc8"/>
+</guard>
+<presentation>
+<reflist>
+<ref refid="aedfc5e3-f264-11f1-99e8-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<source>
+<ref refid="a4f2ff69-f262-11f1-bb49-70cf4930fbc8"/>
+</source>
+<target>
+<ref refid="abc9baf6-f262-11f1-a405-70cf4930fbc8"/>
+</target>
+</UML:Transition>
+<UML:Constraint id="b25930d2-f264-11f1-936d-70cf4930fbc8">
+<transition>
+<ref refid="b2568ce6-f264-11f1-8309-70cf4930fbc8"/>
+</transition>
+</UML:Constraint>
+<UML:LiteralString id="18ff9524-f265-11f1-baa7-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC &lt;= t 95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="191d4a35-f265-11f1-ab3e-70cf4930fbc8">
+<value>
+<val>decelDemand &gt; 0 &amp; SOC &lt;=  95%</val>
+</value>
+</UML:LiteralString>
+<UML:LiteralString id="19619b8e-f265-11f1-87d4-70cf4930fbc8">
+<owningConstraint>
+<ref refid="f4b95c15-f262-11f1-95a8-70cf4930fbc8"/>
+</owningConstraint>
+<value>
+<val>decelDemand &gt; 0 &amp; SOC &lt;= 95%</val>
+</value>
+</UML:LiteralString>
 </model>
 </gaphor>
