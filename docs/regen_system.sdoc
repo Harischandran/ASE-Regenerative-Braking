@@ -1,0 +1,198 @@
+[DOCUMENT]
+TITLE: REGEN System Requirements
+
+[GRAMMAR]
+IMPORT_FROM_FILE: course.sgra
+
+[[SECTION]]
+TITLE: InterpretPedals
+
+[REQUIREMENT]
+UID: REGEN-SYS-001
+TITLE: Accelerator Lift-Off Deceleration Demand
+STATEMENT: >>>
+When the accelerator pedal position falls below 10%, the InterpretPedals block shall compute a requested deceleration torque up to 150 Nm within 10 ms.
+<<<
+RATIONALE: Maps coasting pedal release to predictable regenerative deceleration; 10 ms budget fits inside the 50 ms end-to-end target.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-002
+TITLE: Pedal Interface Flows
+STATEMENT: >>>
+The InterpretPedals block shall output decelDemand (Nm, %) and totalBrakeDemand (Nm) at an update rate of at least 100 Hz.
+<<<
+RATIONALE: Covers outgoing IBD flows decelDemand and totalBrakeDemand with 10 ms cycle time.
+VERIFICATION: Inspection
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
+
+[REQUIREMENT]
+UID: REGEN-SYS-003
+TITLE: Implausible Pedal Signal Fallback
+STATEMENT: >>>
+If the accelerator or brake pedal input is out of valid range for more than 20 ms, then the InterpretPedals block shall set decelDemand to 0 Nm.
+<<<
+RATIONALE: Unwanted-behavior safety requirement preventing unintended regenerative braking during pedal sensor faults.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: EstimateBatteryLimits
+
+[REQUIREMENT]
+UID: REGEN-SYS-004
+TITLE: High State-of-Charge Torque Derating
+STATEMENT: >>>
+While the battery state of charge exceeds 95%, the EstimateBatteryLimits block shall limit maxChargeTorque to 0 Nm.
+<<<
+RATIONALE: Prevents battery overcharging and overvoltage above 95% SOC.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-003
+
+[REQUIREMENT]
+UID: REGEN-SYS-005
+TITLE: Battery Limits Interface Flow
+STATEMENT: >>>
+The EstimateBatteryLimits block shall output maxChargeTorque (Nm) at an update rate of at least 50 Hz.
+<<<
+RATIONALE: Covers outgoing IBD flow maxChargeTorque with 20 ms refresh rate.
+VERIFICATION: Inspection
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-003
+
+[REQUIREMENT]
+UID: REGEN-SYS-006
+TITLE: Stale Battery State Fallback
+STATEMENT: >>>
+If battery state data is not updated for more than 100 ms, then the EstimateBatteryLimits block shall set maxChargeTorque to 0 Nm.
+<<<
+RATIONALE: Unwanted-behavior fail-safe protecting the battery when state telemetry drops out.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-003
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: ComputeRegenTorque
+
+[REQUIREMENT]
+UID: REGEN-SYS-007
+TITLE: Target Regenerative Torque Calculation
+STATEMENT: >>>
+While decelDemand is greater than 0 Nm and state of charge is at or below 95%, the ComputeRegenTorque block shall set availableRegenTorque to the minimum of decelDemand and maxChargeTorque within 10 ms.
+<<<
+RATIONALE: Core decision logic matching the ComputeRegenTorque state machine (RegenActive state).
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-008
+TITLE: Available Regen Torque Interface Flow
+STATEMENT: >>>
+The ComputeRegenTorque block shall send availableRegenTorque (Nm) to BlendwithFrictionBrake at an update rate of at least 100 Hz.
+<<<
+RATIONALE: Covers outgoing IBD flow availableRegenTorque every 10 ms.
+VERIFICATION: Inspection
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-009
+TITLE: High SOC Clamp Behavior
+STATEMENT: >>>
+If state of charge rises above 95% during active regeneration, then the ComputeRegenTorque block shall set availableRegenTorque to 0 Nm within 10 ms.
+<<<
+RATIONALE: Unwanted-behavior transition into TorqueLimited state on the state machine diagram.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-003
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: BlendwithFrictionBrake
+
+[REQUIREMENT]
+UID: REGEN-SYS-010
+TITLE: Torque Blending Split
+STATEMENT: >>>
+When totalBrakeDemand exceeds availableRegenTorque, the BlendwithFrictionBrake block shall assign availableRegenTorque to finalRegenTorque and the remaining torque difference to friction braking within 10 ms.
+<<<
+RATIONALE: Maximizes energy recovery while preserving total driver-requested deceleration.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
+
+[REQUIREMENT]
+UID: REGEN-SYS-011
+TITLE: Final Regen Torque Interface Flow
+STATEMENT: >>>
+The BlendwithFrictionBrake block shall send finalRegenTorque (Nm) to RequestMotorTorque at an update rate of at least 100 Hz.
+<<<
+RATIONALE: Covers outgoing IBD flow finalRegenTorque every 10 ms.
+VERIFICATION: Inspection
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
+
+[REQUIREMENT]
+UID: REGEN-SYS-012
+TITLE: Zero Regen Compensation
+STATEMENT: >>>
+If availableRegenTorque drops to 0 Nm during braking, then the BlendwithFrictionBrake block shall allocate 100% of totalBrakeDemand to friction braking within 10 ms.
+<<<
+RATIONALE: Unwanted-behavior requirement ensuring consistent stopping power when regen is unavailable.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-003
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: RequestMotorTorque
+
+[REQUIREMENT]
+UID: REGEN-SYS-013
+TITLE: Electric Drive Torque Command
+STATEMENT: >>>
+When finalRegenTorque is greater than 0 Nm, the RequestMotorTorque block shall command negative motor torque equal to finalRegenTorque within 20 ms.
+<<<
+RATIONALE: Delivers the approved regenerative braking torque to the electric powertrain within the 50 ms system budget.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-014
+TITLE: Invalid Torque Command Safeguard
+STATEMENT: >>>
+If finalRegenTorque is negative or exceeds the maximum rated drive torque, then the RequestMotorTorque block shall command 0 Nm regenerative torque within 10 ms.
+<<<
+RATIONALE: Unwanted-behavior requirement preventing invalid or reversed torque requests.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[[/SECTION]]

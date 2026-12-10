@@ -2,3 +2,6 @@
 output/
 .venv/
 rbenv/
+sdoc2gaphor.log
+sdoc2gaphor_backups/
+__pycache__/

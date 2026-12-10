@@ -1,0 +1,46 @@
+[DOCUMENT]
+TITLE: REGEN Unit Requirements
+
+[GRAMMAR]
+IMPORT_FROM_FILE: course.sgra
+
+[[SECTION]]
+TITLE: VehicleMotionDomainECU_Units
+
+[REQUIREMENT]
+UID: REGEN-UNIT-001
+TITLE: Compute Regenerative Torque Function
+STATEMENT: >>>
+The function compute_regen_torque(decel_demand, max_charge_torque, soc) shall return 0.0 if soc > 95.0 or decel_demand <= 0.0, otherwise return min(decel_demand, max_charge_torque).
+<<<
+RATIONALE: Exact unit behavior for ComputeRegenTorque state machine (Standby, RegenActive, TorqueLimited) allocated to VehicleMotionDomainECU in REGEN-SW-001.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SW-001
+
+[REQUIREMENT]
+UID: REGEN-UNIT-002
+TITLE: Blend Brake Torque Function
+STATEMENT: >>>
+The function blend_brake_torque(total_brake_demand, available_regen_torque) shall return the tuple (final_regen_torque, friction_torque) where final_regen_torque = min(max(total_brake_demand, 0.0), max(available_regen_torque, 0.0)) and friction_torque = max(total_brake_demand - final_regen_torque, 0.0).
+<<<
+RATIONALE: Exact unit behavior for BlendwithFrictionBrake allocated to VehicleMotionDomainECU in REGEN-SW-001, guaranteeing total_brake_demand is preserved even when available_regen_torque is 0.0 Nm.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SW-001
+
+[REQUIREMENT]
+UID: REGEN-UNIT-003
+TITLE: Interpret Accelerator Lift-Off Function
+STATEMENT: >>>
+The function interpret_accel_pedal(accel_pct, max_lift_off_torque=150.0) shall return 0.0 if accel_pct < 0.0 or accel_pct > 100.0 or accel_pct >= 10.0, otherwise return max_lift_off_torque * (10.0 - accel_pct) / 10.0.
+<<<
+RATIONALE: Exact unit behavior for InterpretPedals allocated to VehicleMotionDomainECU in REGEN-SW-001, including out-of-range sensor fallback to 0.0 Nm.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SW-001
+
+[[/SECTION]]

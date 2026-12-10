@@ -1,0 +1,152 @@
+[DOCUMENT]
+TITLE: REGEN Component Requirements
+
+[GRAMMAR]
+IMPORT_FROM_FILE: course.sgra
+
+[[SECTION]]
+TITLE: PedalSensorUnit
+
+[REQUIREMENT]
+UID: REGEN-HW-001
+TITLE: Dual Pedal Sensor Sampling Latency
+STATEMENT: >>>
+The PedalSensorUnit shall sample both accelerator and brake pedal positions and transmit CAN-FD message PedalPositionMsg within 2.0 ms.
+<<<
+RATIONALE: Allocates 2.0 ms sensor acquisition share of the 50 ms end-to-end deceleration budget derived from REGEN-SYS-001.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-001
+
+[REQUIREMENT]
+UID: REGEN-HW-002
+TITLE: Pedal CAN-FD Message Protection
+STATEMENT: >>>
+The PedalSensorUnit shall transmit PedalPositionMsg every 10 ms on CAN-FD with a 4-bit alive counter and 8-bit CRC checksum.
+<<<
+RATIONALE: Implements logical flows decelDemand and totalBrakeDemand on CAN-FD with E2E protection per REGEN-SYS-002.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-002
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: VehicleMotionDomainECU
+
+[REQUIREMENT]
+UID: REGEN-SW-001
+TITLE: Domain ECU Torque Calculation Cycle Time
+STATEMENT: >>>
+The VehicleMotionDomainECU software partitions for InterpretPedals, ComputeRegenTorque, and BlendwithFrictionBrake shall compute finalRegenTorque within 5.0 ms of receiving PedalPositionMsg.
+<<<
+RATIONALE: Allocates 5.0 ms Domain ECU execution share (including 1.5 ms CAN-FD reception and 0.1 ms shared RAM exchange) of the 50 ms budget from REGEN-SYS-007 and REGEN-SYS-010.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-007
+- TYPE: Parent
+  VALUE: REGEN-SYS-010
+
+[REQUIREMENT]
+UID: REGEN-SW-002
+TITLE: Motor Torque Command Bus Transmission
+STATEMENT: >>>
+The VehicleMotionDomainECU shall transmit MotorTorqueCmd on Automotive Ethernet / CAN-FD every 10 ms within 1.0 ms of torque calculation completion, protected by a CRC checksum.
+<<<
+RATIONALE: Realizes logical flow finalRegenTorque and allocates 1.0 ms network transmission share of the 50 ms budget from REGEN-SYS-011.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-011
+
+[REQUIREMENT]
+UID: REGEN-SW-003
+TITLE: ASIL-D Partition Isolation on Domain ECU
+STATEMENT: >>>
+The VehicleMotionDomainECU shall isolate the BlendwithFrictionBrake software partition with ASIL-D memory and timing protection from non-safety partitions.
+<<<
+RATIONALE: Ensures Option C domain consolidation preserves brake-blending safety integrity derived from REGEN-SYS-012.
+VERIFICATION: Inspection
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-012
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: BMS
+
+[REQUIREMENT]
+UID: REGEN-SW-004
+TITLE: BMS Charge Limit Message Broadcast
+STATEMENT: >>>
+The BMS shall transmit BatteryLimitsMsg containing maxChargeTorque on CAN-FD every 20 ms with a valid state-of-charge status flag.
+<<<
+RATIONALE: Implements logical flow maxChargeTorque at 50 Hz per REGEN-SYS-005.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-005
+
+[REQUIREMENT]
+UID: REGEN-SW-005
+TITLE: BMS High-SOC Zero-Torque Enforcement
+STATEMENT: >>>
+When cell state of charge exceeds 95%, the BMS software shall set maxChargeTorque in BatteryLimitsMsg to 0 Nm within 20 ms.
+<<<
+RATIONALE: Hardware/software realization of REGEN-SYS-004 protecting HV battery cells.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: InverterMCU
+
+[REQUIREMENT]
+UID: REGEN-HW-003
+TITLE: Inverter Torque Build-Up Response Time
+STATEMENT: >>>
+When the InverterMCU receives a valid MotorTorqueCmd, it shall achieve 90% of the commanded negative motor torque within 8.0 ms.
+<<<
+RATIONALE: Allocates 8.0 ms inverter actuation share of the 50 ms budget (2.0 + 1.5 + 5.0 + 1.0 + 8.0 = 17.5 ms total, leaving 32.5 ms margin) derived from REGEN-SYS-013.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-013
+
+[REQUIREMENT]
+UID: REGEN-SW-006
+TITLE: Inverter Command Watchdog Timeout
+STATEMENT: >>>
+If MotorTorqueCmd is missing or fails CRC validation for 2 consecutive cycles (20 ms), then the InverterMCU software shall ramp regenerative braking torque to 0 Nm within 10 ms.
+<<<
+RATIONALE: Component-level communication fault handling derived from REGEN-SYS-014.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-014
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: FrictionBrakeActuator
+
+[REQUIREMENT]
+UID: REGEN-HW-004
+TITLE: Electro-Hydraulic Friction Brake Blending Response
+STATEMENT: >>>
+When the FrictionBrakeActuator receives FrictionBrakeCmd on CAN-FD, it shall modulate hydraulic brake pressure to deliver the requested friction torque within 15 ms.
+<<<
+RATIONALE: Realizes friction torque compensation on Option C physical hardware derived from REGEN-SYS-012.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-012
+
+[[/SECTION]]
