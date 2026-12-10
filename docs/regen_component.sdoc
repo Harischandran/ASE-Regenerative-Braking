@@ -13,11 +13,13 @@ TITLE: Dual Pedal Sensor Sampling Latency
 STATEMENT: >>>
 The PedalSensorUnit shall sample both accelerator and brake pedal positions and transmit CAN-FD message PedalPositionMsg within 2.0 ms.
 <<<
-RATIONALE: Allocates 2.0 ms sensor acquisition share of the 50 ms end-to-end deceleration budget derived from REGEN-SYS-001.
+RATIONALE: Allocates 2.0 ms sensor acquisition share of the 50 ms end-to-end deceleration budget derived from REGEN-SYS-001 and REGEN-SYS-026.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-001
+- TYPE: Parent
+  VALUE: REGEN-SYS-026
 
 [REQUIREMENT]
 UID: REGEN-HW-002
@@ -31,6 +33,20 @@ RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-002
 
+[REQUIREMENT]
+UID: REGEN-HW-005
+TITLE: Pedal Sensor Startup and Diagnostic Self-Test
+STATEMENT: >>>
+The PedalSensorUnit shall complete power-on self-test and report sensor plausibility DTCs over UDS diagnostics within 100 ms of ignition-on across 9 V to 16 V supply voltage.
+<<<
+RATIONALE: Ensures reliable startup availability and workshop fault isolation for service technicians.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-003
+- TYPE: Parent
+  VALUE: REGEN-STK-006
+
 [[/SECTION]]
 
 [[SECTION]]
@@ -42,25 +58,29 @@ TITLE: Domain ECU Torque Calculation Cycle Time
 STATEMENT: >>>
 The VehicleMotionDomainECU software partitions for InterpretPedals, ComputeRegenTorque, and BlendwithFrictionBrake shall compute finalRegenTorque within 5.0 ms of receiving PedalPositionMsg.
 <<<
-RATIONALE: Allocates 5.0 ms Domain ECU execution share (including 1.5 ms CAN-FD reception and 0.1 ms shared RAM exchange) of the 50 ms budget from REGEN-SYS-007 and REGEN-SYS-010.
+RATIONALE: Allocates 5.0 ms Domain ECU execution share (including 1.5 ms CAN-FD reception and 0.1 ms shared RAM exchange) of the 50 ms budget from REGEN-SYS-007, REGEN-SYS-010, and REGEN-SYS-026.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-007
 - TYPE: Parent
   VALUE: REGEN-SYS-010
+- TYPE: Parent
+  VALUE: REGEN-SYS-026
 
 [REQUIREMENT]
 UID: REGEN-SW-002
 TITLE: Motor Torque Command Bus Transmission
 STATEMENT: >>>
-The VehicleMotionDomainECU shall transmit MotorTorqueCmd on Automotive Ethernet / CAN-FD every 10 ms within 1.0 ms of torque calculation completion, protected by a CRC checksum.
+The VehicleMotionDomainECU shall transmit MotorTorqueCmd on CAN-FD every 10 ms within 1.0 ms of torque calculation completion, protected by a 4-bit alive counter and 8-bit CRC checksum.
 <<<
-RATIONALE: Realizes logical flow finalRegenTorque and allocates 1.0 ms network transmission share of the 50 ms budget from REGEN-SYS-011.
+RATIONALE: Realizes logical flow finalRegenTorque on the Option C CAN-FD powertrain bus and allocates 1.0 ms network transmission share of the 50 ms budget from REGEN-SYS-011 and REGEN-SYS-026.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-011
+- TYPE: Parent
+  VALUE: REGEN-SYS-026
 
 [REQUIREMENT]
 UID: REGEN-SW-003
@@ -103,6 +123,20 @@ RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-004
 
+[REQUIREMENT]
+UID: REGEN-SW-007
+TITLE: BMS Charge Limit Calculation Latency Budget
+STATEMENT: >>>
+The BMS software shall compute updated maxChargeTorque from cell voltage, state-of-charge, and temperature measurements within 15.0 ms of cell sampling.
+<<<
+RATIONALE: Allocates the BMS processing share so total BatteryLimitsMsg latency remains well below the 100 ms stale-data timeout and supports the 50 ms end-to-end system budget.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-005
+- TYPE: Parent
+  VALUE: REGEN-SYS-026
+
 [[/SECTION]]
 
 [[SECTION]]
@@ -114,11 +148,13 @@ TITLE: Inverter Torque Build-Up Response Time
 STATEMENT: >>>
 When the InverterMCU receives a valid MotorTorqueCmd, it shall achieve 90% of the commanded negative motor torque within 8.0 ms.
 <<<
-RATIONALE: Allocates 8.0 ms inverter actuation share of the 50 ms budget (2.0 + 1.5 + 5.0 + 1.0 + 8.0 = 17.5 ms total, leaving 32.5 ms margin) derived from REGEN-SYS-013.
+RATIONALE: Allocates 8.0 ms inverter actuation share of the 50 ms budget (2.0 + 1.5 + 5.0 + 1.0 + 8.0 = 17.5 ms total, leaving 32.5 ms margin) derived from REGEN-SYS-013 and REGEN-SYS-026.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-013
+- TYPE: Parent
+  VALUE: REGEN-SYS-026
 
 [REQUIREMENT]
 UID: REGEN-SW-006
@@ -131,6 +167,20 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-014
+
+[REQUIREMENT]
+UID: REGEN-HW-006
+TITLE: Inverter Operating Environment and Thermal Diagnostics
+STATEMENT: >>>
+The InverterMCU shall operate continuously across ambient temperatures from -40 degC to +105 degC and report inverter over-temperature fault DTCs on CAN-FD within 50 ms of threshold exceedance.
+<<<
+RATIONALE: Ensures automotive environmental robustness and workshop diagnostic traceability.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-014
+- TYPE: Parent
+  VALUE: REGEN-STK-006
 
 [[/SECTION]]
 
@@ -148,5 +198,33 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-012
+
+[REQUIREMENT]
+UID: REGEN-HW-007
+TITLE: Friction Brake CAN-FD Message E2E Protection
+STATEMENT: >>>
+The FrictionBrakeActuator shall validate a 4-bit alive counter and 8-bit CRC checksum on every incoming FrictionBrakeCmd CAN-FD frame received at 100 Hz.
+<<<
+RATIONALE: Protects safety-critical hydraulic brake torque commands against bus corruption or replay.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-010
+- TYPE: Parent
+  VALUE: REGEN-STK-008
+
+[REQUIREMENT]
+UID: REGEN-SW-008
+TITLE: Friction Brake Communication Loss Fail-Safe
+STATEMENT: >>>
+If FrictionBrakeCmd is missing or invalid for more than 20 ms, then the FrictionBrakeActuator software shall fall back to direct pedal-proportional hydraulic braking within 10 ms.
+<<<
+RATIONALE: Guarantees full legal stopping capability per UN ECE R13H if Domain ECU communication is lost.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-012
+- TYPE: Parent
+  VALUE: REGEN-STK-008
 
 [[/SECTION]]

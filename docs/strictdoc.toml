@@ -1,0 +1,3 @@
+[project]
+title = "REGEN"
+features = ["HTML2PDF"]

@@ -11,18 +11,18 @@ TITLE: Driver
 UID: REGEN-STK-001
 TITLE: Accelerator Lift-Off Deceleration
 STATEMENT: >>>
-As a driver, I want the vehicle to decelerate smoothly when I release the accelerator pedal, so that kinetic energy is recovered without using the brake pedal.
+As a driver, I want the vehicle to decelerate at up to 1.5 m/s^2 with a jerk below 2.5 m/s^3 when I release the accelerator pedal, so that kinetic energy is recovered predictably without using the brake pedal.
 <<<
-RATIONALE: Primary one-pedal driving use case.
+RATIONALE: Primary one-pedal driving use case from Practical 1; measurable deceleration and jerk thresholds allow objective driver evaluation.
 VERIFICATION: Demonstration
 
 [REQUIREMENT]
 UID: REGEN-STK-002
 TITLE: Blended Brake Pedal Deceleration
 STATEMENT: >>>
-As a driver, I want the vehicle to combine regenerative and friction braking seamlessly when I press the brake pedal, so that stopping distance and pedal feel stay predictable.
+As a driver, I want the vehicle to combine regenerative and friction braking with less than 0.2 m/s^2 deceleration step during transitions when I press the brake pedal, so that stopping distance and pedal feel stay consistent.
 <<<
-RATIONALE: Core blended braking use case ensuring consistent deceleration feel.
+RATIONALE: Core blended braking use case ensuring no noticeable deceleration step when switching between regenerative and friction braking.
 VERIFICATION: Test
 
 [REQUIREMENT]
@@ -32,6 +32,66 @@ STATEMENT: >>>
 As a driver, I want full braking deceleration to remain available when the battery state of charge is near full, so that vehicle stopping performance never degrades unexpectedly.
 <<<
 RATIONALE: Safety expectation when regenerative torque must be derated at high SOC.
+VERIFICATION: Test
+
+[REQUIREMENT]
+UID: REGEN-STK-004
+TITLE: Select Regenerative Braking Strength
+STATEMENT: >>>
+As a driver, I want to select between Low, Medium, and High regenerative braking levels, so that I can adapt one-pedal deceleration to city or highway driving.
+<<<
+RATIONALE: Covers Practical 1 use case "Select Regen Strength".
+VERIFICATION: Demonstration
+
+[REQUIREMENT]
+UID: REGEN-STK-005
+TITLE: Regenerative Braking Status Feedback
+STATEMENT: >>>
+As a driver, I want clear visual feedback on the instrument cluster when regenerative braking is active or limited, so that I understand changes in lift-off deceleration.
+<<<
+RATIONALE: Supports driver awareness when battery state limits regenerative torque.
+VERIFICATION: Demonstration
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Service Technician
+
+[REQUIREMENT]
+UID: REGEN-STK-006
+TITLE: Regenerative Braking Fault Diagnostics
+STATEMENT: >>>
+As a service technician, I want to read fault codes and live sensor/torque status over the diagnostic interface, so that I can isolate regenerative braking failures during maintenance.
+<<<
+RATIONALE: Covers Practical 1 use case "Diagnose" for workshop fault isolation.
+VERIFICATION: Demonstration
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: OEM Vehicle Engineering
+
+[REQUIREMENT]
+UID: REGEN-STK-007
+TITLE: High-Voltage Battery Protection Envelope
+STATEMENT: >>>
+As an OEM vehicle engineer, I want regenerative charging current and torque limited within battery state-of-charge and cell temperature bounds, so that battery pack degradation and thermal hazards are prevented.
+<<<
+RATIONALE: OEM durability and HV battery safety requirement across operating temperatures and SOC.
+VERIFICATION: Test
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Regulatory Authority
+
+[REQUIREMENT]
+UID: REGEN-STK-008
+TITLE: Braking Stability and Fail-Safe Compliance
+STATEMENT: >>>
+As a regulatory authority, I want the braking system to maintain full mechanical/hydraulic stopping capability and stability if regenerative braking is disabled, so that the vehicle complies with UN ECE R13H braking regulations.
+<<<
+RATIONALE: Homologation requirement ensuring regenerative faults never compromise legal stopping distances.
 VERIFICATION: Test
 
 [[/SECTION]]

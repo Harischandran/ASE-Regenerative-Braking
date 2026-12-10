@@ -23,10 +23,10 @@ RELATIONS:
 UID: REGEN-SYS-002
 TITLE: Pedal Interface Flows
 STATEMENT: >>>
-The InterpretPedals block shall output decelDemand (Nm, %) and totalBrakeDemand (Nm) at an update rate of at least 100 Hz.
+The InterpretPedals block shall output decelDemand (Nm) and totalBrakeDemand (Nm) at an update rate of at least 100 Hz.
 <<<
-RATIONALE: Covers outgoing IBD flows decelDemand and totalBrakeDemand with 10 ms cycle time.
-VERIFICATION: Inspection
+RATIONALE: Covers outgoing IBD flows decelDemand and totalBrakeDemand in consistent torque units (Nm) with 10 ms cycle time.
+VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-002
@@ -42,6 +42,30 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-015
+TITLE: Brake Pedal Total Deceleration Demand
+STATEMENT: >>>
+When the brake pedal position exceeds 2%, the InterpretPedals block shall compute totalBrakeDemand proportional to pedal travel up to 1200 Nm within 10 ms.
+<<<
+RATIONALE: Maps driver brake pedal input to total requested braking torque for blended braking.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
+
+[REQUIREMENT]
+UID: REGEN-SYS-016
+TITLE: Regenerative Strength Level Scaling
+STATEMENT: >>>
+When the driver selects Low, Medium, or High regenerative braking strength, the InterpretPedals block shall scale the maximum lift-off decelDemand to 50 Nm, 100 Nm, or 150 Nm respectively within 50 ms.
+<<<
+RATIONALE: Realizes driver-selectable regenerative braking levels from Practical 1.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-004
 
 [[/SECTION]]
 
@@ -67,7 +91,7 @@ STATEMENT: >>>
 The EstimateBatteryLimits block shall output maxChargeTorque (Nm) at an update rate of at least 50 Hz.
 <<<
 RATIONALE: Covers outgoing IBD flow maxChargeTorque with 20 ms refresh rate.
-VERIFICATION: Inspection
+VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-003
@@ -83,6 +107,30 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-003
+
+[REQUIREMENT]
+UID: REGEN-SYS-017
+TITLE: Low Battery Temperature Torque Derating
+STATEMENT: >>>
+While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 5 degC down to 0 Nm at -10 degC.
+<<<
+RATIONALE: Prevents lithium plating during regenerative charging in cold ambient conditions.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-007
+
+[REQUIREMENT]
+UID: REGEN-SYS-018
+TITLE: High Battery Temperature Torque Derating
+STATEMENT: >>>
+While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 45 degC down to 0 Nm at 55 degC.
+<<<
+RATIONALE: Prevents battery thermal runaway and accelerated cell aging at elevated temperatures.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-007
 
 [[/SECTION]]
 
@@ -108,7 +156,7 @@ STATEMENT: >>>
 The ComputeRegenTorque block shall send availableRegenTorque (Nm) to BlendwithFrictionBrake at an update rate of at least 100 Hz.
 <<<
 RATIONALE: Covers outgoing IBD flow availableRegenTorque every 10 ms.
-VERIFICATION: Inspection
+VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001
@@ -124,6 +172,30 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-003
+
+[REQUIREMENT]
+UID: REGEN-SYS-019
+TITLE: Low Vehicle Speed Regenerative Cut-Off
+STATEMENT: >>>
+While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque to 0 Nm.
+<<<
+RATIONALE: Prevents motor cogging and ensures smooth full stops via friction brakes at creep speeds.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-020
+TITLE: Combined Pedal and Brake Demand Arbitration
+STATEMENT: >>>
+When both lift-off decelDemand and brake pedal totalBrakeDemand are active, the ComputeRegenTorque block shall cap availableRegenTorque to the minimum of max(decelDemand, totalBrakeDemand) and maxChargeTorque within 10 ms.
+<<<
+RATIONALE: Ensures braking torque arbitration prioritizes total driver braking request without exceeding battery charge limits.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
 
 [[/SECTION]]
 
@@ -149,7 +221,7 @@ STATEMENT: >>>
 The BlendwithFrictionBrake block shall send finalRegenTorque (Nm) to RequestMotorTorque at an update rate of at least 100 Hz.
 <<<
 RATIONALE: Covers outgoing IBD flow finalRegenTorque every 10 ms.
-VERIFICATION: Inspection
+VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-002
@@ -165,6 +237,30 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-003
+
+[REQUIREMENT]
+UID: REGEN-SYS-021
+TITLE: Total Braking Torque Tracking Accuracy
+STATEMENT: >>>
+The BlendwithFrictionBrake block shall ensure the sum of finalRegenTorque and frictionBrakeTorque matches totalBrakeDemand within +/- 15 Nm across all operating modes.
+<<<
+RATIONALE: Guarantees predictable vehicle deceleration matching driver pedal intent.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
+
+[REQUIREMENT]
+UID: REGEN-SYS-022
+TITLE: Smooth Regen-to-Friction Torque Handover
+STATEMENT: >>>
+When availableRegenTorque decreases during an active braking event, the BlendwithFrictionBrake block shall limit the rate of change of total combined braking torque to at most 500 Nm/s.
+<<<
+RATIONALE: Prevents noticeable deceleration steps when transitioning from regenerative to hydraulic friction braking.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
 
 [[/SECTION]]
 
@@ -194,5 +290,60 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-023
+TITLE: Motor Torque Command Interface Flow
+STATEMENT: >>>
+The RequestMotorTorque block shall output motorTorqueCmd (Nm) to the electric drive actuator at an update rate of at least 100 Hz.
+<<<
+RATIONALE: Covers outgoing IBD flow motorTorqueCmd with 10 ms cycle time.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-024
+TITLE: Regenerative Torque Ramp Rate Limit
+STATEMENT: >>>
+When initiating or releasing regenerative braking, the RequestMotorTorque block shall limit the rate of change of motorTorqueCmd to at most 800 Nm/s.
+<<<
+RATIONALE: Controls vehicle longitudinal jerk below 2.5 m/s^3 during pedal lift-off and tip-in.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+
+[REQUIREMENT]
+UID: REGEN-SYS-025
+TITLE: Active Regeneration Status Output
+STATEMENT: >>>
+The RequestMotorTorque block shall output regenActiveStatus (Boolean/Enum) at an update rate of at least 20 Hz whenever motorTorqueCmd exceeds 5 Nm or is derated.
+<<<
+RATIONALE: Provides status indication to the instrument cluster for driver awareness.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-005
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: SystemEndToEndPerformance
+
+[REQUIREMENT]
+UID: REGEN-SYS-026
+TITLE: End-to-End Deceleration Response Latency Budget
+STATEMENT: >>>
+When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall achieve 90% of requested regenerative motor torque within 50 ms end-to-end.
+<<<
+RATIONALE: Parent system timing budget decomposed across PedalSensorUnit (2.0 ms), CAN-FD input (1.5 ms), VehicleMotionDomainECU (5.0 ms), CAN-FD output (1.0 ms), and InverterMCU (8.0 ms), totaling 17.5 ms with 32.5 ms margin.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+- TYPE: Parent
+  VALUE: REGEN-STK-002
 
 [[/SECTION]]

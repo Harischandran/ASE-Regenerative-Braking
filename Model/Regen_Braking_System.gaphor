@@ -2588,6 +2588,28 @@ controlflow {
 <ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
 <ref refid="aec21069-f42a-11f1-bd29-70cf4930fbc8"/>
 <ref refid="aec2106a-f42a-11f1-8a7c-70cf4930fbc8"/>
+<ref refid="e92d813d-f48c-11f1-bc07-70cf4930fbc8"/>
+<ref refid="e92d813e-f48c-11f1-a66f-70cf4930fbc8"/>
+<ref refid="e92d813f-f48c-11f1-91f0-70cf4930fbc8"/>
+<ref refid="e92d8140-f48c-11f1-ae5b-70cf4930fbc8"/>
+<ref refid="e92d8141-f48c-11f1-8a1a-70cf4930fbc8"/>
+<ref refid="e92d8142-f48c-11f1-8efd-70cf4930fbc8"/>
+<ref refid="e92d8143-f48c-11f1-aa46-70cf4930fbc8"/>
+<ref refid="e92d8144-f48c-11f1-b877-70cf4930fbc8"/>
+<ref refid="e92d8145-f48c-11f1-8833-70cf4930fbc8"/>
+<ref refid="e92d8146-f48c-11f1-8d6b-70cf4930fbc8"/>
+<ref refid="e92d8147-f48c-11f1-b9c0-70cf4930fbc8"/>
+<ref refid="e92d8148-f48c-11f1-9069-70cf4930fbc8"/>
+<ref refid="e92d8149-f48c-11f1-8cef-70cf4930fbc8"/>
+<ref refid="e92d814a-f48c-11f1-89a9-70cf4930fbc8"/>
+<ref refid="e92d814b-f48c-11f1-a082-70cf4930fbc8"/>
+<ref refid="e92d814c-f48c-11f1-807e-70cf4930fbc8"/>
+<ref refid="e92d814d-f48c-11f1-8a83-70cf4930fbc8"/>
+<ref refid="e92d814e-f48c-11f1-8b13-70cf4930fbc8"/>
+<ref refid="e92d814f-f48c-11f1-bd7f-70cf4930fbc8"/>
+<ref refid="e92d8150-f48c-11f1-96c0-70cf4930fbc8"/>
+<ref refid="e92d8151-f48c-11f1-b9cc-70cf4930fbc8"/>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
 </reflist>
 </ownedType>
 <owningPackage>
@@ -2597,7 +2619,6 @@ controlflow {
 <reflist>
 <ref refid="aec19b5c-f42a-11f1-98fb-70cf4930fbc8"/>
 <ref refid="aec19b5d-f42a-11f1-a655-70cf4930fbc8"/>
-<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
 <ref refid="aec19b5f-f42a-11f1-a3c5-70cf4930fbc8"/>
 <ref refid="aec19b60-f42a-11f1-9c7d-70cf4930fbc8"/>
 <ref refid="aec19b61-f42a-11f1-99d0-70cf4930fbc8"/>
@@ -2614,7 +2635,6 @@ controlflow {
 <ref refid="aec1e972-f42a-11f1-a202-70cf4930fbc8"/>
 <ref refid="aec1e973-f42a-11f1-907e-70cf4930fbc8"/>
 <ref refid="aec1e974-f42a-11f1-a8f5-70cf4930fbc8"/>
-<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
 <ref refid="aec1e976-f42a-11f1-a1f1-70cf4930fbc8"/>
 <ref refid="aec1e977-f42a-11f1-b945-70cf4930fbc8"/>
 <ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
@@ -2622,9 +2642,33 @@ controlflow {
 <ref refid="aec1e97a-f42a-11f1-895a-70cf4930fbc8"/>
 <ref refid="aec1e97b-f42a-11f1-81b8-70cf4930fbc8"/>
 <ref refid="aec21067-f42a-11f1-bf62-70cf4930fbc8"/>
-<ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
 <ref refid="aec21069-f42a-11f1-bd29-70cf4930fbc8"/>
 <ref refid="aec2106a-f42a-11f1-8a7c-70cf4930fbc8"/>
+<ref refid="e92d813d-f48c-11f1-bc07-70cf4930fbc8"/>
+<ref refid="e92d813e-f48c-11f1-a66f-70cf4930fbc8"/>
+<ref refid="e92d813f-f48c-11f1-91f0-70cf4930fbc8"/>
+<ref refid="e92d8140-f48c-11f1-ae5b-70cf4930fbc8"/>
+<ref refid="e92d8141-f48c-11f1-8a1a-70cf4930fbc8"/>
+<ref refid="e92d8142-f48c-11f1-8efd-70cf4930fbc8"/>
+<ref refid="e92d8143-f48c-11f1-aa46-70cf4930fbc8"/>
+<ref refid="e92d8144-f48c-11f1-b877-70cf4930fbc8"/>
+<ref refid="e92d8145-f48c-11f1-8833-70cf4930fbc8"/>
+<ref refid="e92d8146-f48c-11f1-8d6b-70cf4930fbc8"/>
+<ref refid="e92d8147-f48c-11f1-b9c0-70cf4930fbc8"/>
+<ref refid="e92d8148-f48c-11f1-9069-70cf4930fbc8"/>
+<ref refid="e92d8149-f48c-11f1-8cef-70cf4930fbc8"/>
+<ref refid="e92d814a-f48c-11f1-89a9-70cf4930fbc8"/>
+<ref refid="e92d814b-f48c-11f1-a082-70cf4930fbc8"/>
+<ref refid="e92d814c-f48c-11f1-807e-70cf4930fbc8"/>
+<ref refid="e92d814d-f48c-11f1-8a83-70cf4930fbc8"/>
+<ref refid="e92d814e-f48c-11f1-8b13-70cf4930fbc8"/>
+<ref refid="e92d814f-f48c-11f1-bd7f-70cf4930fbc8"/>
+<ref refid="e92d8150-f48c-11f1-96c0-70cf4930fbc8"/>
+<ref refid="e92d8151-f48c-11f1-b9cc-70cf4930fbc8"/>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+<ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
 </reflist>
 </packagedElement>
 <presentation>
@@ -2644,16 +2688,33 @@ controlflow {
 <reflist>
 <ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
 <ref refid="a4d362cb-f42b-11f1-a846-70cf4930fbc8"/>
-<ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
-<ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
-<ref refid="d733b99e-f42b-11f1-a8a0-70cf4930fbc8"/>
 <ref refid="5279d250-f42c-11f1-9231-70cf4930fbc8"/>
 <ref refid="5a6f6362-f42c-11f1-be81-70cf4930fbc8"/>
+<ref refid="d733b99e-f42b-11f1-a8a0-70cf4930fbc8"/>
+<ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
+<ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
+<ref refid="ee30eeb8-f48e-11f1-be26-70cf4930fbc8"/>
+<ref refid="0df02b07-f48f-11f1-90b0-70cf4930fbc8"/>
+<ref refid="1c4effdc-f48f-11f1-92b8-70cf4930fbc8"/>
+<ref refid="677c211e-f48f-11f1-a1cb-70cf4930fbc8"/>
+<ref refid="6ec59d3b-f48f-11f1-a01f-70cf4930fbc8"/>
+<ref refid="72d11267-f48f-11f1-b3b5-70cf4930fbc8"/>
+<ref refid="e0a7468c-f48f-11f1-9dba-70cf4930fbc8"/>
+<ref refid="f8100bdc-f48f-11f1-8eea-70cf4930fbc8"/>
+<ref refid="07711cbe-f490-11f1-b94e-70cf4930fbc8"/>
+<ref refid="29cd02d4-f490-11f1-84e8-70cf4930fbc8"/>
+<ref refid="37fc8d17-f490-11f1-b771-70cf4930fbc8"/>
+<ref refid="3caa4691-f42c-11f1-b52b-70cf4930fbc8"/>
 <ref refid="03b94a10-f42c-11f1-840f-70cf4930fbc8"/>
 <ref refid="24a6acbd-f42c-11f1-b4ff-70cf4930fbc8"/>
-<ref refid="3caa4691-f42c-11f1-b52b-70cf4930fbc8"/>
+<ref refid="49f82bde-f490-11f1-b0b5-70cf4930fbc8"/>
 <ref refid="6ced5944-f42c-11f1-bbf4-70cf4930fbc8"/>
 <ref refid="7c4df070-f42c-11f1-8dce-70cf4930fbc8"/>
+<ref refid="bf23945d-f48f-11f1-8681-70cf4930fbc8"/>
+<ref refid="ba9c3c41-f48f-11f1-a2dd-70cf4930fbc8"/>
+<ref refid="a7073901-f48f-11f1-b0ac-70cf4930fbc8"/>
+<ref refid="64e775b7-f490-11f1-84d6-70cf4930fbc8"/>
+<ref refid="705f15d4-f490-11f1-b6da-70cf4930fbc8"/>
 </reflist>
 </ownedPresentation>
 </SysML:RequirementDiagram>
@@ -2662,13 +2723,13 @@ controlflow {
 <val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
 </matrix>
 <top-left>
-<val>(-142.1783424299943, 0.0)</val>
+<val>(-140.46372504191356, -150.69410150891642)</val>
 </top-left>
 <width>
-<val>1609.1783424299942</val>
+<val>2202.0110002803676</val>
 </width>
 <height>
-<val>1077.2103592908754</val>
+<val>1643.4005771310667</val>
 </height>
 <children>
 <reflist>
@@ -2681,6 +2742,17 @@ controlflow {
 <ref refid="3caa4691-f42c-11f1-b52b-70cf4930fbc8"/>
 <ref refid="5279d250-f42c-11f1-9231-70cf4930fbc8"/>
 <ref refid="5a6f6362-f42c-11f1-be81-70cf4930fbc8"/>
+<ref refid="ee30eeb8-f48e-11f1-be26-70cf4930fbc8"/>
+<ref refid="0df02b07-f48f-11f1-90b0-70cf4930fbc8"/>
+<ref refid="1c4effdc-f48f-11f1-92b8-70cf4930fbc8"/>
+<ref refid="677c211e-f48f-11f1-a1cb-70cf4930fbc8"/>
+<ref refid="6ec59d3b-f48f-11f1-a01f-70cf4930fbc8"/>
+<ref refid="72d11267-f48f-11f1-b3b5-70cf4930fbc8"/>
+<ref refid="e0a7468c-f48f-11f1-9dba-70cf4930fbc8"/>
+<ref refid="f8100bdc-f48f-11f1-8eea-70cf4930fbc8"/>
+<ref refid="07711cbe-f490-11f1-b94e-70cf4930fbc8"/>
+<ref refid="29cd02d4-f490-11f1-84e8-70cf4930fbc8"/>
+<ref refid="37fc8d17-f490-11f1-b771-70cf4930fbc8"/>
 </reflist>
 </children>
 <diagram>
@@ -2877,11 +2949,13 @@ controlflow {
 <reflist>
 <ref refid="399d9875-f24e-11f1-84d4-70cf4930fbc8"/>
 <ref refid="12e33f67-f423-11f1-a85e-70cf4930fbc8"/>
+<ref refid="677c211e-f48f-11f1-a1cb-70cf4930fbc8"/>
 </reflist>
 </presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="4a756bf2-f423-11f1-a0e9-70cf4930fbc8"/>
+<ref refid="a7d4b574-f48f-11f1-8add-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 </SysML:Block>
@@ -2973,11 +3047,13 @@ controlflow {
 <reflist>
 <ref refid="69dfb8c1-f24e-11f1-b6d2-70cf4930fbc8"/>
 <ref refid="0f0c8a7d-f423-11f1-b245-70cf4930fbc8"/>
+<ref refid="6ec59d3b-f48f-11f1-a01f-70cf4930fbc8"/>
 </reflist>
 </presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="6f5c3322-f423-11f1-9205-70cf4930fbc8"/>
+<ref refid="c0361bf9-f48f-11f1-8c43-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 </SysML:Block>
@@ -3076,11 +3152,13 @@ controlflow {
 <reflist>
 <ref refid="8a0ab1ae-f24e-11f1-8f8f-70cf4930fbc8"/>
 <ref refid="149621cf-f423-11f1-83e6-70cf4930fbc8"/>
+<ref refid="72d11267-f48f-11f1-b3b5-70cf4930fbc8"/>
 </reflist>
 </presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="9325d9d8-f423-11f1-88bc-70cf4930fbc8"/>
+<ref refid="bb7615b1-f48f-11f1-b548-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 </SysML:Block>
@@ -3590,6 +3668,7 @@ controlflow {
 <ref refid="aab7f610-f259-11f1-aded-70cf4930fbc8"/>
 <ref refid="c47cc878-f259-11f1-a857-70cf4930fbc8"/>
 <ref refid="cdc8c175-f259-11f1-b9c2-70cf4930fbc8"/>
+<ref refid="fa21ee78-f48d-11f1-bec8-70cf4930fbc8"/>
 </reflist>
 </ownedPresentation>
 </SysML:InternalBlockDiagram>
@@ -5276,8 +5355,14 @@ controlflow {
 <reflist>
 <ref refid="f8ae8c78-f420-11f1-8041-70cf4930fbc8"/>
 <ref refid="06d7a2bd-f423-11f1-8888-70cf4930fbc8"/>
+<ref refid="29cd02d4-f490-11f1-84e8-70cf4930fbc8"/>
 </reflist>
 </presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="4ad99c3d-f490-11f1-b1a6-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
 </SysML:Block>
 <SysML:BlockItem id="f8ae8c78-f420-11f1-8041-70cf4930fbc8">
 <matrix>
@@ -5325,6 +5410,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="7d643879-f42c-11f1-86e8-70cf4930fbc8"/>
+<ref refid="65ff13cf-f490-11f1-b9b4-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 </SysML:Block>
@@ -5411,8 +5497,14 @@ controlflow {
 <reflist>
 <ref refid="508c4d22-f421-11f1-8b0a-70cf4930fbc8"/>
 <ref refid="05f0dfef-f423-11f1-ac38-70cf4930fbc8"/>
+<ref refid="37fc8d17-f490-11f1-b771-70cf4930fbc8"/>
 </reflist>
 </presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="711cc55c-f490-11f1-8adc-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
 </SysML:Block>
 <SysML:BlockItem id="508c4d22-f421-11f1-8b0a-70cf4930fbc8">
 <matrix>
@@ -6824,9 +6916,15 @@ controlflow {
 <package>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
+<presentation>
+<reflist>
+<ref refid="e0a7468c-f48f-11f1-9dba-70cf4930fbc8"/>
+</reflist>
+</presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec2106b-f42a-11f1-a681-70cf4930fbc8"/>
+<ref refid="e92d8153-f48c-11f1-8a5d-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -6855,34 +6953,6 @@ controlflow {
 <val>The PedalSensorUnit shall transmit PedalPositionMsg every 10 ms on CAN-FD with a 4-bit alive counter and 8-bit CRC checksum.</val>
 </text>
 </SysML:Requirement>
-<SysML:Requirement id="aec19b5e-f42a-11f1-847b-70cf4930fbc8">
-<externalId>
-<val>REGEN-SW-001</val>
-</externalId>
-<name>
-<val>Domain ECU Torque Calculation Cycle Time</val>
-</name>
-<owningPackage>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
-</owningPackage>
-<package>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
-</package>
-<presentation>
-<reflist>
-<ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
-</reflist>
-</presentation>
-<targetDirectedRelationshipPropertyPath_>
-<reflist>
-<ref refid="aec2254c-f42a-11f1-a2aa-70cf4930fbc8"/>
-<ref refid="aec2254d-f42a-11f1-922b-70cf4930fbc8"/>
-</reflist>
-</targetDirectedRelationshipPropertyPath_>
-<text>
-<val>The VehicleMotionDomainECU software partitions for InterpretPedals, ComputeRegenTorque, and BlendwithFrictionBrake shall compute finalRegenTorque within 5.0 ms of receiving PedalPositionMsg.</val>
-</text>
-</SysML:Requirement>
 <SysML:Requirement id="aec19b5f-f42a-11f1-a3c5-70cf4930fbc8">
 <externalId>
 <val>REGEN-SW-002</val>
@@ -6896,13 +6966,19 @@ controlflow {
 <package>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
+<presentation>
+<reflist>
+<ref refid="f8100bdc-f48f-11f1-8eea-70cf4930fbc8"/>
+</reflist>
+</presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec2254e-f42a-11f1-9312-70cf4930fbc8"/>
+<ref refid="e92d8157-f48c-11f1-9196-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>The VehicleMotionDomainECU shall transmit MotorTorqueCmd on Automotive Ethernet / CAN-FD every 10 ms within 1.0 ms of torque calculation completion, protected by a CRC checksum.</val>
+<val>The VehicleMotionDomainECU shall transmit MotorTorqueCmd on CAN-FD every 10 ms within 1.0 ms of torque calculation completion, protected by a 4-bit alive counter and 8-bit CRC checksum.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec19b60-f42a-11f1-9c7d-70cf4930fbc8">
@@ -6984,9 +7060,15 @@ controlflow {
 <package>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
+<presentation>
+<reflist>
+<ref refid="07711cbe-f490-11f1-b94e-70cf4930fbc8"/>
+</reflist>
+</presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec22552-f42a-11f1-8e12-70cf4930fbc8"/>
+<ref refid="e92d815a-f48c-11f1-bb20-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7056,7 +7138,7 @@ controlflow {
 </reflist>
 </presentation>
 <text>
-<val>As a driver, I want the vehicle to decelerate smoothly when I release the accelerator pedal, so that kinetic energy is recovered without using the brake pedal.</val>
+<val>As a driver, I want the vehicle to decelerate at up to 1.5 m/s^2 with a jerk below 2.5 m/s^3 when I release the accelerator pedal, so that kinetic energy is recovered predictably without using the brake pedal.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec1c272-f42a-11f1-8acc-70cf4930fbc8">
@@ -7073,7 +7155,7 @@ controlflow {
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
 <text>
-<val>As a driver, I want the vehicle to combine regenerative and friction braking seamlessly when I press the brake pedal, so that stopping distance and pedal feel stay predictable.</val>
+<val>As a driver, I want the vehicle to combine regenerative and friction braking with less than 0.2 m/s^2 deceleration step during transitions when I press the brake pedal, so that stopping distance and pedal feel stay consistent.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec1c273-f42a-11f1-a0be-70cf4930fbc8">
@@ -7106,6 +7188,11 @@ controlflow {
 <package>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
+<presentation>
+<reflist>
+<ref refid="ee30eeb8-f48e-11f1-be26-70cf4930fbc8"/>
+</reflist>
+</presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec22555-f42a-11f1-ae8a-70cf4930fbc8"/>
@@ -7134,7 +7221,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>The InterpretPedals block shall output decelDemand (Nm, %) and totalBrakeDemand (Nm) at an update rate of at least 100 Hz.</val>
+<val>The InterpretPedals block shall output decelDemand (Nm) and totalBrakeDemand (Nm) at an update rate of at least 100 Hz.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec1e971-f42a-11f1-abe4-70cf4930fbc8">
@@ -7225,33 +7312,6 @@ controlflow {
 <val>If battery state data is not updated for more than 100 ms, then the EstimateBatteryLimits block shall set maxChargeTorque to 0 Nm.</val>
 </text>
 </SysML:Requirement>
-<SysML:Requirement id="aec1e975-f42a-11f1-8938-70cf4930fbc8">
-<externalId>
-<val>REGEN-SYS-007</val>
-</externalId>
-<name>
-<val>Target Regenerative Torque Calculation</val>
-</name>
-<owningPackage>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
-</owningPackage>
-<package>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
-</package>
-<presentation>
-<reflist>
-<ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
-</reflist>
-</presentation>
-<targetDirectedRelationshipPropertyPath_>
-<reflist>
-<ref refid="aec239d7-f42a-11f1-aaf6-70cf4930fbc8"/>
-</reflist>
-</targetDirectedRelationshipPropertyPath_>
-<text>
-<val>While decelDemand is greater than 0 Nm and state of charge is at or below 95%, the ComputeRegenTorque block shall set availableRegenTorque to the minimum of decelDemand and maxChargeTorque within 10 ms.</val>
-</text>
-</SysML:Requirement>
 <SysML:Requirement id="aec1e976-f42a-11f1-a1f1-70cf4930fbc8">
 <externalId>
 <val>REGEN-SYS-008</val>
@@ -7309,6 +7369,11 @@ controlflow {
 <package>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
+<presentation>
+<reflist>
+<ref refid="0df02b07-f48f-11f1-90b0-70cf4930fbc8"/>
+</reflist>
+</presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239da-f42a-11f1-8261-70cf4930fbc8"/>
@@ -7375,6 +7440,11 @@ controlflow {
 <package>
 <ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
 </package>
+<presentation>
+<reflist>
+<ref refid="1c4effdc-f48f-11f1-92b8-70cf4930fbc8"/>
+</reflist>
+</presentation>
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239dd-f42a-11f1-ae15-70cf4930fbc8"/>
@@ -7404,33 +7474,6 @@ controlflow {
 </targetDirectedRelationshipPropertyPath_>
 <text>
 <val>If finalRegenTorque is negative or exceeds the maximum rated drive torque, then the RequestMotorTorque block shall command 0 Nm regenerative torque within 10 ms.</val>
-</text>
-</SysML:Requirement>
-<SysML:Requirement id="aec21068-f42a-11f1-b985-70cf4930fbc8">
-<externalId>
-<val>REGEN-UNIT-001</val>
-</externalId>
-<name>
-<val>Compute Regenerative Torque Function</val>
-</name>
-<owningPackage>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
-</owningPackage>
-<package>
-<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
-</package>
-<presentation>
-<reflist>
-<ref refid="d733b99e-f42b-11f1-a8a0-70cf4930fbc8"/>
-</reflist>
-</presentation>
-<targetDirectedRelationshipPropertyPath_>
-<reflist>
-<ref refid="aec239df-f42a-11f1-a7e7-70cf4930fbc8"/>
-</reflist>
-</targetDirectedRelationshipPropertyPath_>
-<text>
-<val>The function compute_regen_torque(decel_demand, max_charge_torque, soc) shall return 0.0 if soc &gt; 95.0 or decel_demand &lt;= 0.0, otherwise return min(decel_demand, max_charge_torque).</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec21069-f42a-11f1-bd29-70cf4930fbc8">
@@ -7471,10 +7514,11 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239e1-f42a-11f1-8078-70cf4930fbc8"/>
+<ref refid="e92d816e-f48c-11f1-9bdd-70cf4930fbc8"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>The function interpret_accel_pedal(accel_pct, max_lift_off_torque=150.0) shall return 0.0 if accel_pct &lt; 0.0 or accel_pct &gt; 100.0 or accel_pct &gt;= 10.0, otherwise return max_lift_off_torque * (10.0 - accel_pct) / 10.0.</val>
+<val>The function interpret_accel_pedal(accel_pct, out_of_range_ms=0.0, max_lift_off_torque=150.0) shall return 0.0 if ((accel_pct &lt; 0.0 or accel_pct &gt; 100.0) and out_of_range_ms &gt; 20.0) or accel_pct &gt;= 10.0, otherwise return max_lift_off_torque * (10.0 - min(max(accel_pct, 0.0), 100.0)) / 10.0.</val>
 </text>
 </SysML:Requirement>
 <SysML:DeriveReqt id="aec2106b-f42a-11f1-a681-70cf4930fbc8">
@@ -7491,27 +7535,6 @@ controlflow {
 </sourceContext>
 <targetContext>
 <ref refid="aec19b5d-f42a-11f1-a655-70cf4930fbc8"/>
-</targetContext>
-</SysML:DeriveReqt>
-<SysML:DeriveReqt id="aec2254c-f42a-11f1-a2aa-70cf4930fbc8">
-<presentation>
-<reflist>
-<ref refid="24a6acbd-f42c-11f1-b4ff-70cf4930fbc8"/>
-</reflist>
-</presentation>
-<sourceContext>
-<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
-</sourceContext>
-<targetContext>
-<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
-</targetContext>
-</SysML:DeriveReqt>
-<SysML:DeriveReqt id="aec2254d-f42a-11f1-922b-70cf4930fbc8">
-<sourceContext>
-<ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
-</sourceContext>
-<targetContext>
-<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
 </targetContext>
 </SysML:DeriveReqt>
 <SysML:DeriveReqt id="aec2254e-f42a-11f1-9312-70cf4930fbc8">
@@ -7618,19 +7641,6 @@ controlflow {
 <ref refid="aec1e974-f42a-11f1-a8f5-70cf4930fbc8"/>
 </targetContext>
 </SysML:DeriveReqt>
-<SysML:DeriveReqt id="aec239d7-f42a-11f1-aaf6-70cf4930fbc8">
-<presentation>
-<reflist>
-<ref refid="3caa4691-f42c-11f1-b52b-70cf4930fbc8"/>
-</reflist>
-</presentation>
-<sourceContext>
-<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
-</sourceContext>
-<targetContext>
-<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
-</targetContext>
-</SysML:DeriveReqt>
 <SysML:DeriveReqt id="aec239d8-f42a-11f1-ab81-70cf4930fbc8">
 <sourceContext>
 <ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
@@ -7687,19 +7697,6 @@ controlflow {
 <ref refid="aec21067-f42a-11f1-bf62-70cf4930fbc8"/>
 </targetContext>
 </SysML:DeriveReqt>
-<SysML:DeriveReqt id="aec239df-f42a-11f1-a7e7-70cf4930fbc8">
-<presentation>
-<reflist>
-<ref refid="03b94a10-f42c-11f1-840f-70cf4930fbc8"/>
-</reflist>
-</presentation>
-<sourceContext>
-<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
-</sourceContext>
-<targetContext>
-<ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
-</targetContext>
-</SysML:DeriveReqt>
 <SysML:DeriveReqt id="aec239e0-f42a-11f1-8839-70cf4930fbc8">
 <sourceContext>
 <ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
@@ -7727,7 +7724,7 @@ controlflow {
 <val>364.19753086419746</val>
 </width>
 <height>
-<val>153.08641975308637</val>
+<val>158.0</val>
 </height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -7739,18 +7736,754 @@ controlflow {
 <ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
 </subject>
 </SysML:RequirementItem>
-<SysML:RequirementItem id="bcad8250-f42b-11f1-8b23-70cf4930fbc8">
+<SysML:Requirement id="e92d813d-f48c-11f1-bc07-70cf4930fbc8">
+<externalId>
+<val>REGEN-HW-005</val>
+</externalId>
+<name>
+<val>Pedal Sensor Startup and Diagnostic Self-Test</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8154-f48c-11f1-ac06-70cf4930fbc8"/>
+<ref refid="e92d8155-f48c-11f1-b403-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The PedalSensorUnit shall complete power-on self-test and report sensor plausibility DTCs over UDS diagnostics within 100 ms of ignition-on across 9 V to 16 V supply voltage.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d813e-f48c-11f1-a66f-70cf4930fbc8">
+<externalId>
+<val>REGEN-SW-007</val>
+</externalId>
+<name>
+<val>BMS Charge Limit Calculation Latency Budget</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8158-f48c-11f1-848e-70cf4930fbc8"/>
+<ref refid="e92d8159-f48c-11f1-b7a2-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The BMS software shall compute updated maxChargeTorque from cell voltage, state-of-charge, and temperature measurements within 15.0 ms of cell sampling.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d813f-f48c-11f1-91f0-70cf4930fbc8">
+<externalId>
+<val>REGEN-HW-006</val>
+</externalId>
+<name>
+<val>Inverter Operating Environment and Thermal Diagnostics</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d815b-f48c-11f1-827f-70cf4930fbc8"/>
+<ref refid="e92d815c-f48c-11f1-8d7a-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The InverterMCU shall operate continuously across ambient temperatures from -40 degC to +105 degC and report inverter over-temperature fault DTCs on CAN-FD within 50 ms of threshold exceedance.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8140-f48c-11f1-ae5b-70cf4930fbc8">
+<externalId>
+<val>REGEN-HW-007</val>
+</externalId>
+<name>
+<val>Friction Brake CAN-FD Message E2E Protection</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d815d-f48c-11f1-8719-70cf4930fbc8"/>
+<ref refid="e92d815e-f48c-11f1-bd79-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The FrictionBrakeActuator shall validate a 4-bit alive counter and 8-bit CRC checksum on every incoming FrictionBrakeCmd CAN-FD frame received at 100 Hz.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8141-f48c-11f1-8a1a-70cf4930fbc8">
+<externalId>
+<val>REGEN-SW-008</val>
+</externalId>
+<name>
+<val>Friction Brake Communication Loss Fail-Safe</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d815f-f48c-11f1-b41c-70cf4930fbc8"/>
+<ref refid="e92d8160-f48c-11f1-8c36-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>If FrictionBrakeCmd is missing or invalid for more than 20 ms, then the FrictionBrakeActuator software shall fall back to direct pedal-proportional hydraulic braking within 10 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8142-f48c-11f1-8efd-70cf4930fbc8">
+<externalId>
+<val>REGEN-STK-004</val>
+</externalId>
+<name>
+<val>Select Regenerative Braking Strength</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a driver, I want to select between Low, Medium, and High regenerative braking levels, so that I can adapt one-pedal deceleration to city or highway driving.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8143-f48c-11f1-aa46-70cf4930fbc8">
+<externalId>
+<val>REGEN-STK-005</val>
+</externalId>
+<name>
+<val>Regenerative Braking Status Feedback</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a driver, I want clear visual feedback on the instrument cluster when regenerative braking is active or limited, so that I understand changes in lift-off deceleration.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8144-f48c-11f1-b877-70cf4930fbc8">
+<externalId>
+<val>REGEN-STK-006</val>
+</externalId>
+<name>
+<val>Regenerative Braking Fault Diagnostics</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a service technician, I want to read fault codes and live sensor/torque status over the diagnostic interface, so that I can isolate regenerative braking failures during maintenance.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8145-f48c-11f1-8833-70cf4930fbc8">
+<externalId>
+<val>REGEN-STK-007</val>
+</externalId>
+<name>
+<val>High-Voltage Battery Protection Envelope</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As an OEM vehicle engineer, I want regenerative charging current and torque limited within battery state-of-charge and cell temperature bounds, so that battery pack degradation and thermal hazards are prevented.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8146-f48c-11f1-8d6b-70cf4930fbc8">
+<externalId>
+<val>REGEN-STK-008</val>
+</externalId>
+<name>
+<val>Braking Stability and Fail-Safe Compliance</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a regulatory authority, I want the braking system to maintain full mechanical/hydraulic stopping capability and stability if regenerative braking is disabled, so that the vehicle complies with UN ECE R13H braking regulations.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8147-f48c-11f1-b9c0-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-015</val>
+</externalId>
+<name>
+<val>Brake Pedal Total Deceleration Demand</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8161-f48c-11f1-95bd-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When the brake pedal position exceeds 2%, the InterpretPedals block shall compute totalBrakeDemand proportional to pedal travel up to 1200 Nm within 10 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8148-f48c-11f1-9069-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-016</val>
+</externalId>
+<name>
+<val>Regenerative Strength Level Scaling</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8162-f48c-11f1-a9da-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When the driver selects Low, Medium, or High regenerative braking strength, the InterpretPedals block shall scale the maximum lift-off decelDemand to 50 Nm, 100 Nm, or 150 Nm respectively within 50 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8149-f48c-11f1-8cef-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-017</val>
+</externalId>
+<name>
+<val>Low Battery Temperature Torque Derating</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8163-f48c-11f1-8a8b-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 5 degC down to 0 Nm at -10 degC.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d814a-f48c-11f1-89a9-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-018</val>
+</externalId>
+<name>
+<val>High Battery Temperature Torque Derating</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8164-f48c-11f1-ba69-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 45 degC down to 0 Nm at 55 degC.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d814b-f48c-11f1-a082-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-019</val>
+</externalId>
+<name>
+<val>Low Vehicle Speed Regenerative Cut-Off</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8165-f48c-11f1-aeaf-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque to 0 Nm.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d814c-f48c-11f1-807e-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-020</val>
+</externalId>
+<name>
+<val>Combined Pedal and Brake Demand Arbitration</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8166-f48c-11f1-a7e7-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When both lift-off decelDemand and brake pedal totalBrakeDemand are active, the ComputeRegenTorque block shall cap availableRegenTorque to the minimum of max(decelDemand, totalBrakeDemand) and maxChargeTorque within 10 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d814d-f48c-11f1-8a83-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-021</val>
+</externalId>
+<name>
+<val>Total Braking Torque Tracking Accuracy</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8167-f48c-11f1-a8fc-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The BlendwithFrictionBrake block shall ensure the sum of finalRegenTorque and frictionBrakeTorque matches totalBrakeDemand within +/- 15 Nm across all operating modes.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d814e-f48c-11f1-8b13-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-022</val>
+</externalId>
+<name>
+<val>Smooth Regen-to-Friction Torque Handover</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8168-f48c-11f1-a3c7-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When availableRegenTorque decreases during an active braking event, the BlendwithFrictionBrake block shall limit the rate of change of total combined braking torque to at most 500 Nm/s.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d814f-f48c-11f1-bd7f-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-023</val>
+</externalId>
+<name>
+<val>Motor Torque Command Interface Flow</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d8169-f48c-11f1-9355-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The RequestMotorTorque block shall output motorTorqueCmd (Nm) to the electric drive actuator at an update rate of at least 100 Hz.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8150-f48c-11f1-96c0-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-024</val>
+</externalId>
+<name>
+<val>Regenerative Torque Ramp Rate Limit</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d816a-f48c-11f1-bfe8-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When initiating or releasing regenerative braking, the RequestMotorTorque block shall limit the rate of change of motorTorqueCmd to at most 800 Nm/s.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8151-f48c-11f1-b9cc-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-025</val>
+</externalId>
+<name>
+<val>Active Regeneration Status Output</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d816b-f48c-11f1-8896-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The RequestMotorTorque block shall output regenActiveStatus (Boolean/Enum) at an update rate of at least 20 Hz whenever motorTorqueCmd exceeds 5 Nm or is derated.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="e92d8152-f48c-11f1-8218-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-026</val>
+</externalId>
+<name>
+<val>End-to-End Deceleration Response Latency Budget</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="e92d816c-f48c-11f1-ab3c-70cf4930fbc8"/>
+<ref refid="e92d816d-f48c-11f1-81f9-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall achieve 90% of requested regenerative motor torque within 50 ms end-to-end.</val>
+</text>
+</SysML:Requirement>
+<SysML:DeriveReqt id="e92d8153-f48c-11f1-8a5d-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec19b5c-f42a-11f1-98fb-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8154-f48c-11f1-ac06-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1e971-f42a-11f1-abe4-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813d-f48c-11f1-bc07-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8155-f48c-11f1-b403-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8144-f48c-11f1-b877-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813d-f48c-11f1-bc07-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8157-f48c-11f1-9196-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec19b5f-f42a-11f1-a3c5-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8158-f48c-11f1-848e-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1e973-f42a-11f1-907e-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813e-f48c-11f1-a66f-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8159-f48c-11f1-b7a2-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813e-f48c-11f1-a66f-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d815a-f48c-11f1-bb20-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1c26e-f42a-11f1-837c-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d815b-f48c-11f1-827f-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec21067-f42a-11f1-bf62-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813f-f48c-11f1-91f0-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d815c-f48c-11f1-8d7a-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8144-f48c-11f1-b877-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813f-f48c-11f1-91f0-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d815d-f48c-11f1-8719-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8140-f48c-11f1-ae5b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d815e-f48c-11f1-bd79-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8146-f48c-11f1-8d6b-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8140-f48c-11f1-ae5b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d815f-f48c-11f1-b41c-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1e97a-f42a-11f1-895a-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8141-f48c-11f1-8a1a-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8160-f48c-11f1-8c36-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8146-f48c-11f1-8d6b-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8141-f48c-11f1-8a1a-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8161-f48c-11f1-95bd-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c272-f42a-11f1-8acc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8147-f48c-11f1-b9c0-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8162-f48c-11f1-a9da-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8142-f48c-11f1-8efd-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8148-f48c-11f1-9069-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8163-f48c-11f1-8a8b-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8145-f48c-11f1-8833-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8149-f48c-11f1-8cef-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8164-f48c-11f1-ba69-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8145-f48c-11f1-8833-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814a-f48c-11f1-89a9-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8165-f48c-11f1-aeaf-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814b-f48c-11f1-a082-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8166-f48c-11f1-a7e7-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c272-f42a-11f1-8acc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814c-f48c-11f1-807e-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8167-f48c-11f1-a8fc-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c272-f42a-11f1-8acc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814d-f48c-11f1-8a83-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8168-f48c-11f1-a3c7-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c272-f42a-11f1-8acc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814e-f48c-11f1-8b13-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d8169-f48c-11f1-9355-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814f-f48c-11f1-bd7f-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d816a-f48c-11f1-bfe8-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8150-f48c-11f1-96c0-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d816b-f48c-11f1-8896-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8143-f48c-11f1-aa46-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8151-f48c-11f1-b9cc-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d816c-f48c-11f1-ab3c-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d816d-f48c-11f1-81f9-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1c272-f42a-11f1-8acc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="e92d816e-f48c-11f1-9bdd-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1e971-f42a-11f1-abe4-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec2106a-f42a-11f1-8a7c-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="3caa4691-f42c-11f1-b52b-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec239d7-f42a-11f1-aaf6-70cf4930fbc8"/>
+</subject>
 <matrix>
-<val>(1.0, 0.0, 0.0, 1.0, 361.00617283950595, 363.3212290281538)</val>
+<val>(1.0, 0.0, 0.0, 1.0, 558.5370370370372, 296.32098765432113)</val>
+</matrix>
+<points>
+<val>[(31.481481481481183, -69.16049382716048), (31.481481481481183, 67.0002413738327)]</val>
+</points>
+<head-connection>
+<ref refid="a4d362cb-f42b-11f1-a846-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
+</tail-connection>
+</SysML:DeriveReqtItem>
+<SysML:SatisfyItem id="6ced5944-f42c-11f1-bbf4-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="6ddfcdd1-f42c-11f1-8f0b-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 357.3024691358026, 442.0000000000001)</val>
+</matrix>
+<points>
+<val>[(3.703703703703354, 0.3212290281537662), (-218.95061728395063, 0.3212290281537662)]</val>
+</points>
+<head-connection>
+<ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="5279d250-f42c-11f1-9231-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:BlockItem id="5279d250-f42c-11f1-9231-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -26.648148148148028, 398.3212290281539)</val>
 </matrix>
 <top-left>
 <val>(0.0, 0.0)</val>
 </top-left>
 <width>
-<val>458.0246913580247</val>
+<val>165.0</val>
 </width>
 <height>
-<val>158.0</val>
+<val>88.0</val>
 </height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -7759,21 +8492,21 @@ controlflow {
 <ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
 </parent>
 <subject>
-<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
+<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
 </subject>
-</SysML:RequirementItem>
-<SysML:RequirementItem id="c9bede0c-f42b-11f1-bf96-70cf4930fbc8">
+</SysML:BlockItem>
+<SysML:BlockItem id="5a6f6362-f42c-11f1-be81-70cf4930fbc8">
 <matrix>
-<val>(1.0, 0.0, 0.0, 1.0, 334.46296296296276, 635.8271604938273)</val>
+<val>(1.0, 0.0, 0.0, 1.0, 1075.8209876543212, 667.9629629629628)</val>
 </matrix>
 <top-left>
 <val>(0.0, 0.0)</val>
 </top-left>
 <width>
-<val>511.1111111111111</val>
+<val>189.0</val>
 </width>
 <height>
-<val>140.0</val>
+<val>74.0</val>
 </height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -7782,9 +8515,35 @@ controlflow {
 <ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
 </parent>
 <subject>
-<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+<ref refid="0671fbda-f421-11f1-9127-70cf4930fbc8"/>
 </subject>
-</SysML:RequirementItem>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="7c4df070-f42c-11f1-8dce-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="7d643879-f42c-11f1-86e8-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 843.7222222222222, 704.962962962963)</val>
+</matrix>
+<points>
+<val>[(1.851851851851677, 0.8641975308640895), (232.09876543209907, -1.1368683772161603e-13)]</val>
+</points>
+<head-connection>
+<ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="5a6f6362-f42c-11f1-be81-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
 <SysML:RequirementItem id="d733b99e-f42b-11f1-a8a0-70cf4930fbc8">
 <matrix>
 <val>(1.0, 0.0, 0.0, 1.0, 286.31481481481484, 874.0987654320984)</val>
@@ -7796,7 +8555,7 @@ controlflow {
 <val>501.8518518518515</val>
 </width>
 <height>
-<val>150.61728395061675</val>
+<val>140.0</val>
 </height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -7808,6 +8567,33 @@ controlflow {
 <ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
 </subject>
 </SysML:RequirementItem>
+<SysML:Requirement id="aec21068-f42a-11f1-b985-70cf4930fbc8">
+<externalId>
+<val>REGEN-UNIT-001</val>
+</externalId>
+<name>
+<val>Compute Regenerative Torque Function</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="d733b99e-f42b-11f1-a8a0-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="aec239df-f42a-11f1-a7e7-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The function compute_regen_torque(decel_demand, max_charge_torque, soc) shall return 0.0 if soc &gt; 95.0 or decel_demand &lt;= 0.0, otherwise return min(decel_demand, max_charge_torque).</val>
+</text>
+</SysML:Requirement>
 <SysML:DeriveReqtItem id="03b94a10-f42c-11f1-840f-70cf4930fbc8">
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -7857,7 +8643,7 @@ controlflow {
 <val>(1.0, 0.0, 0.0, 1.0, 474.58641975308655, 585.2098765432099)</val>
 </matrix>
 <points>
-<val>[(115.43209876543176, -63.88864751505611), (115.43209876543176, 50.61728395061732)]</val>
+<val>[(115.43209876543176, -63.888647515056164), (115.43209876543176, 50.61728395061732)]</val>
 </points>
 <head-connection>
 <ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
@@ -7866,47 +8652,18 @@ controlflow {
 <ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
 </tail-connection>
 </SysML:DeriveReqtItem>
-<SysML:DeriveReqtItem id="3caa4691-f42c-11f1-b52b-70cf4930fbc8">
-<diagram>
-<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
-</diagram>
-<horizontal>
-<val>False</val>
-</horizontal>
-<orthogonal>
-<val>False</val>
-</orthogonal>
-<parent>
-<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
-</parent>
-<subject>
-<ref refid="aec239d7-f42a-11f1-aaf6-70cf4930fbc8"/>
-</subject>
+<SysML:RequirementItem id="c9bede0c-f42b-11f1-bf96-70cf4930fbc8">
 <matrix>
-<val>(1.0, 0.0, 0.0, 1.0, 558.5370370370372, 296.32098765432113)</val>
-</matrix>
-<points>
-<val>[(31.481481481481183, -74.0740740740741), (31.481481481481183, 67.0002413738327)]</val>
-</points>
-<head-connection>
-<ref refid="a4d362cb-f42b-11f1-a846-70cf4930fbc8"/>
-</head-connection>
-<tail-connection>
-<ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
-</tail-connection>
-</SysML:DeriveReqtItem>
-<SysML:BlockItem id="5279d250-f42c-11f1-9231-70cf4930fbc8">
-<matrix>
-<val>(1.0, 0.0, 0.0, 1.0, -26.648148148148028, 398.3212290281539)</val>
+<val>(1.0, 0.0, 0.0, 1.0, 334.46296296296276, 635.8271604938273)</val>
 </matrix>
 <top-left>
 <val>(0.0, 0.0)</val>
 </top-left>
 <width>
-<val>165.0</val>
+<val>511.1111111111111</val>
 </width>
 <height>
-<val>88.0</val>
+<val>140.0</val>
 </height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
@@ -7915,58 +8672,143 @@ controlflow {
 <ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
 </parent>
 <subject>
-<ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
 </subject>
-</SysML:BlockItem>
-<SysML:BlockItem id="5a6f6362-f42c-11f1-be81-70cf4930fbc8">
-<matrix>
-<val>(1.0, 0.0, 0.0, 1.0, 1075.8209876543212, 667.9629629629628)</val>
-</matrix>
-<top-left>
-<val>(0.0, 0.0)</val>
-</top-left>
-<width>
-<val>189.0</val>
-</width>
-<height>
-<val>74.0</val>
-</height>
-<diagram>
-<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
-</diagram>
-<parent>
-<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
-</parent>
-<subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="aec19b5e-f42a-11f1-847b-70cf4930fbc8">
+<externalId>
+<val>REGEN-SW-001</val>
+</externalId>
+<name>
+<val>Domain ECU Torque Calculation Cycle Time</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
+<ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="aec2254c-f42a-11f1-a2aa-70cf4930fbc8"/>
+<ref refid="aec2254d-f42a-11f1-922b-70cf4930fbc8"/>
+<ref refid="e92d8156-f48c-11f1-834b-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The VehicleMotionDomainECU software partitions for InterpretPedals, ComputeRegenTorque, and BlendwithFrictionBrake shall compute finalRegenTorque within 5.0 ms of receiving PedalPositionMsg.</val>
+</text>
+</SysML:Requirement>
+<SysML:DeriveReqt id="e92d8156-f48c-11f1-834b-70cf4930fbc8">
+<sourceContext>
+<ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="aec2254d-f42a-11f1-922b-70cf4930fbc8">
+<sourceContext>
+<ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="aec239df-f42a-11f1-a7e7-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="03b94a10-f42c-11f1-840f-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:Satisfy id="7d643879-f42c-11f1-86e8-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="7c4df070-f42c-11f1-8dce-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
 <ref refid="0671fbda-f421-11f1-9127-70cf4930fbc8"/>
-</subject>
-</SysML:BlockItem>
-<SysML:SatisfyItem id="6ced5944-f42c-11f1-bbf4-70cf4930fbc8">
+</targetContext>
+</SysML:Satisfy>
+<SysML:RequirementItem id="bcad8250-f42b-11f1-8b23-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 361.00617283950595, 363.3212290281538)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>458.0246913580247</val>
+</width>
+<height>
+<val>158.0</val>
+</height>
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
 </diagram>
-<horizontal>
-<val>False</val>
-</horizontal>
-<orthogonal>
-<val>False</val>
-</orthogonal>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
 <subject>
-<ref refid="6ddfcdd1-f42c-11f1-8f0b-70cf4930fbc8"/>
+<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
 </subject>
-<matrix>
-<val>(1.0, 0.0, 0.0, 1.0, 357.3024691358026, 442.0000000000001)</val>
-</matrix>
-<points>
-<val>[(3.703703703703354, 0.0), (-218.95061728395063, 0.3212290281537662)]</val>
-</points>
-<head-connection>
+</SysML:RequirementItem>
+<SysML:Requirement id="aec1e975-f42a-11f1-8938-70cf4930fbc8">
+<externalId>
+<val>REGEN-SYS-007</val>
+</externalId>
+<name>
+<val>Target Regenerative Torque Calculation</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<presentation>
+<reflist>
 <ref refid="bcad8250-f42b-11f1-8b23-70cf4930fbc8"/>
-</head-connection>
-<tail-connection>
-<ref refid="5279d250-f42c-11f1-9231-70cf4930fbc8"/>
-</tail-connection>
-</SysML:SatisfyItem>
+</reflist>
+</presentation>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="aec239d7-f42a-11f1-aaf6-70cf4930fbc8"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>While decelDemand is greater than 0 Nm and state of charge is at or below 95%, the ComputeRegenTorque block shall set availableRegenTorque to the minimum of decelDemand and maxChargeTorque within 10 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:DeriveReqt id="aec239d7-f42a-11f1-aaf6-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="3caa4691-f42c-11f1-b52b-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
 <SysML:Satisfy id="6ddfcdd1-f42c-11f1-8f0b-70cf4930fbc8">
 <presentation>
 <reflist>
@@ -7980,7 +8822,293 @@ controlflow {
 <ref refid="6aca1aa9-f24e-11f1-8563-70cf4930fbc8"/>
 </targetContext>
 </SysML:Satisfy>
-<SysML:SatisfyItem id="7c4df070-f42c-11f1-8dce-70cf4930fbc8">
+<SysML:DeriveReqt id="aec2254c-f42a-11f1-a2aa-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="24a6acbd-f42c-11f1-b4ff-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<UML:ConnectorItem id="fa21ee78-f48d-11f1-bec8-70cf4930fbc8">
+<diagram>
+<ref refid="2e27f1df-f24f-11f1-b767-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 917.0, 408.0)</val>
+</matrix>
+<points>
+<val>[(4.0, 0.0), (89.0, 2.0)]</val>
+</points>
+<head-connection>
+<ref refid="48e1d121-f24f-11f1-af9f-70cf4930fbc8"/>
+</head-connection>
+</UML:ConnectorItem>
+<SysML:RequirementItem id="ee30eeb8-f48e-11f1-be26-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1034.5504496265814, 442.321229028154)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>376.5785703398876</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec1c274-f42a-11f1-85e2-70cf4930fbc8"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:RequirementItem id="0df02b07-f48f-11f1-90b0-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1034.5504496265814, -1.3440024386525098)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>376.5785703398876</val>
+</width>
+<height>
+<val>176.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:RequirementItem id="1c4effdc-f48f-11f1-92b8-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1034.5504496265814, 227.16049382716068)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>376.5785703398876</val>
+</width>
+<height>
+<val>155.60067062947684</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec1e97b-f42a-11f1-81b8-70cf4930fbc8"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:BlockItem id="677c211e-f48f-11f1-a1cb-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1588.881513449073, 477.3212290281539)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>118.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:BlockItem id="6ec59d3b-f48f-11f1-a01f-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1561.8815134490728, 51.767160941248584)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>172.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:BlockItem id="72d11267-f48f-11f1-b3b5-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1575.8815134490733, 275.3212290281539)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>158.0</val>
+</width>
+<height>
+<val>88.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:RequirementItem id="e0a7468c-f48f-11f1-9dba-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 246.017056997939, 1111.101971497303)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>474.6006089523054</val>
+</width>
+<height>
+<val>135.8988527836998</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec19b5c-f42a-11f1-98fb-70cf4930fbc8"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:RequirementItem id="f8100bdc-f48f-11f1-8eea-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 971.0516060427071, 990.7030545253376)</val>
+</matrix>
+<top-left>
+<val>(0.0, -112.90058538953508)</val>
+</top-left>
+<width>
+<val>574.9566848541144</val>
+</width>
+<height>
+<val>158.3405057182822</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec19b5f-f42a-11f1-a3c5-70cf4930fbc8"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:RequirementItem id="07711cbe-f490-11f1-b94e-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 343.72222222222246, 1287.7042710490468)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>503.7152266719695</val>
+</width>
+<height>
+<val>122.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="aec1c26e-f42a-11f1-837c-70cf4930fbc8"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:BlockItem id="29cd02d4-f490-11f1-84e8-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -13.953857642457976, 1142.051397889153)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>123.0</val>
+</width>
+<height>
+<val>74.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="f8ae4643-f420-11f1-9bbf-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:BlockItem id="37fc8d17-f490-11f1-b771-70cf4930fbc8">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1158.5299484697643, 1324.6846722136315)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>100.0</val>
+</width>
+<height>
+<val>74.0</val>
+</height>
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<parent>
+<ref refid="32417e45-ec4e-11f1-b0e5-70cf4930fbc8"/>
+</parent>
+<subject>
+<ref refid="508bf509-f421-11f1-852b-70cf4930fbc8"/>
+</subject>
+</SysML:BlockItem>
+<SysML:SatisfyItem id="bf23945d-f48f-11f1-8681-70cf4930fbc8">
 <diagram>
 <ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
 </diagram>
@@ -7991,32 +9119,227 @@ controlflow {
 <val>False</val>
 </orthogonal>
 <subject>
-<ref refid="7d643879-f42c-11f1-86e8-70cf4930fbc8"/>
+<ref refid="c0361bf9-f48f-11f1-8c43-70cf4930fbc8"/>
 </subject>
 <matrix>
-<val>(1.0, 0.0, 0.0, 1.0, 843.7222222222222, 704.962962962963)</val>
+<val>(1.0, 0.0, 0.0, 1.0, 1407.1420302954077, 77.26765509038455)</val>
 </matrix>
 <points>
-<val>[(1.851851851851677, 0.0), (232.09876543209907, -1.1368683772161603e-13)]</val>
+<val>[(3.9869896710613375, 0.0), (154.7394831536651, 0.0)]</val>
 </points>
 <head-connection>
-<ref refid="c9bede0c-f42b-11f1-bf96-70cf4930fbc8"/>
+<ref refid="0df02b07-f48f-11f1-90b0-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="6ec59d3b-f48f-11f1-a01f-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="c0361bf9-f48f-11f1-8c43-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="bf23945d-f48f-11f1-8681-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="69df7a69-f24e-11f1-a1fa-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="ba9c3c41-f48f-11f1-a2dd-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="bb7615b1-f48f-11f1-b548-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1407.1420302954077, 305.15957745074263)</val>
+</matrix>
+<points>
+<val>[(3.9869896710613375, 0.0), (168.73948315366556, 0.0)]</val>
+</points>
+<head-connection>
+<ref refid="1c4effdc-f48f-11f1-92b8-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="72d11267-f48f-11f1-b3b5-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="bb7615b1-f48f-11f1-b548-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="ba9c3c41-f48f-11f1-a2dd-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec1e97b-f42a-11f1-81b8-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="8a0a711e-f24e-11f1-85bc-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="a7073901-f48f-11f1-b0ac-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="a7d4b574-f48f-11f1-8add-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1407.1420302954077, 512.1439839982239)</val>
+</matrix>
+<points>
+<val>[(3.9869896710613375, 0.0), (181.73948315366533, 0.17724502993007718)]</val>
+</points>
+<head-connection>
+<ref refid="ee30eeb8-f48e-11f1-be26-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="677c211e-f48f-11f1-a1cb-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="a7d4b574-f48f-11f1-8add-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="a7073901-f48f-11f1-b0ac-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec1c274-f42a-11f1-85e2-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="399cf695-f24e-11f1-86d0-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="64e775b7-f490-11f1-84d6-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="65ff13cf-f490-11f1-b9b4-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1160.9430009941927, 872.2947823342834)</val>
+</matrix>
+<points>
+<val>[(0.0, 5.507686801519185), (0.0, -130.33181937132053)]</val>
+</points>
+<head-connection>
+<ref refid="f8100bdc-f48f-11f1-8eea-70cf4930fbc8"/>
 </head-connection>
 <tail-connection>
 <ref refid="5a6f6362-f42c-11f1-be81-70cf4930fbc8"/>
 </tail-connection>
 </SysML:SatisfyItem>
-<SysML:Satisfy id="7d643879-f42c-11f1-86e8-70cf4930fbc8">
+<SysML:Satisfy id="65ff13cf-f490-11f1-b9b4-70cf4930fbc8">
 <presentation>
 <reflist>
-<ref refid="7c4df070-f42c-11f1-8dce-70cf4930fbc8"/>
+<ref refid="64e775b7-f490-11f1-84d6-70cf4930fbc8"/>
 </reflist>
 </presentation>
 <sourceContext>
-<ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
+<ref refid="aec19b5f-f42a-11f1-a3c5-70cf4930fbc8"/>
 </sourceContext>
 <targetContext>
 <ref refid="0671fbda-f421-11f1-9127-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="49f82bde-f490-11f1-b0b5-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="4ad99c3d-f490-11f1-b1a6-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 241.30361956582644, 1179.3172466310207)</val>
+</matrix>
+<points>
+<val>[(4.713437432112556, 0.0), (-132.2574772082844, 0.0)]</val>
+</points>
+<head-connection>
+<ref refid="e0a7468c-f48f-11f1-9dba-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="29cd02d4-f490-11f1-84e8-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="4ad99c3d-f490-11f1-b1a6-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="49f82bde-f490-11f1-b0b5-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec19b5c-f42a-11f1-98fb-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="f8ae4643-f420-11f1-9bbf-70cf4930fbc8"/>
+</targetContext>
+</SysML:Satisfy>
+<SysML:SatisfyItem id="705f15d4-f490-11f1-b6da-70cf4930fbc8">
+<diagram>
+<ref refid="323fb2e0-ec4e-11f1-b59b-70cf4930fbc8"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="711cc55c-f490-11f1-8adc-70cf4930fbc8"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 845.3524679263838, 1359.246690823527)</val>
+</matrix>
+<points>
+<val>[(2.0849809678081215, 0.0), (313.1774805433805, 0.0)]</val>
+</points>
+<head-connection>
+<ref refid="07711cbe-f490-11f1-b94e-70cf4930fbc8"/>
+</head-connection>
+<tail-connection>
+<ref refid="37fc8d17-f490-11f1-b771-70cf4930fbc8"/>
+</tail-connection>
+</SysML:SatisfyItem>
+<SysML:Satisfy id="711cc55c-f490-11f1-8adc-70cf4930fbc8">
+<presentation>
+<reflist>
+<ref refid="705f15d4-f490-11f1-b6da-70cf4930fbc8"/>
+</reflist>
+</presentation>
+<sourceContext>
+<ref refid="aec1c26e-f42a-11f1-837c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="508bf509-f421-11f1-852b-70cf4930fbc8"/>
 </targetContext>
 </SysML:Satisfy>
 </model>

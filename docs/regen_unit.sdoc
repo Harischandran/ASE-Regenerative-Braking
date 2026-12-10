@@ -35,12 +35,14 @@ RELATIONS:
 UID: REGEN-UNIT-003
 TITLE: Interpret Accelerator Lift-Off Function
 STATEMENT: >>>
-The function interpret_accel_pedal(accel_pct, max_lift_off_torque=150.0) shall return 0.0 if accel_pct < 0.0 or accel_pct > 100.0 or accel_pct >= 10.0, otherwise return max_lift_off_torque * (10.0 - accel_pct) / 10.0.
+The function interpret_accel_pedal(accel_pct, out_of_range_ms=0.0, max_lift_off_torque=150.0) shall return 0.0 if ((accel_pct < 0.0 or accel_pct > 100.0) and out_of_range_ms > 20.0) or accel_pct >= 10.0, otherwise return max_lift_off_torque * (10.0 - min(max(accel_pct, 0.0), 100.0)) / 10.0.
 <<<
-RATIONALE: Exact unit behavior for InterpretPedals allocated to VehicleMotionDomainECU in REGEN-SW-001, including out-of-range sensor fallback to 0.0 Nm.
+RATIONALE: Exact unit behavior for InterpretPedals allocated to VehicleMotionDomainECU in REGEN-SW-001, enforcing the 20 ms out-of-range debounce threshold from REGEN-SYS-003 before latching 0.0 Nm fallback.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SW-001
+- TYPE: Parent
+  VALUE: REGEN-SYS-003
 
 [[/SECTION]]
