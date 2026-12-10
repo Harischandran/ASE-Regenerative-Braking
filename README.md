@@ -2,20 +2,42 @@
 
 | Level | Target Element | Count | Requirement IDs |
 | :--- | :--- | :---: | :--- |
-| **Stakeholder (`STK`)** | Driver (Primary) | 5 | `REGEN-STK-001` .. `REGEN-STK-005` |
-| **Stakeholder (`STK`)** | Service Technician | 1 | `REGEN-STK-006` |
-| **Stakeholder (`STK`)** | OEM Vehicle Engineering | 1 | `REGEN-STK-007` |
-| **Stakeholder (`STK`)** | Regulatory Authority | 1 | `REGEN-STK-008` |
-| **System (`SYS`)** | `InterpretPedals` | 5 | `REGEN-SYS-001` .. `REGEN-SYS-003`, `REGEN-SYS-015` .. `REGEN-SYS-016` |
-| **System (`SYS`)** | `EstimateBatteryLimits` | 5 | `REGEN-SYS-004` .. `REGEN-SYS-006`, `REGEN-SYS-017` .. `REGEN-SYS-018` |
-| **System (`SYS`)** | `ComputeRegenTorque` | 5 | `REGEN-SYS-007` .. `REGEN-SYS-009`, `REGEN-SYS-019` .. `REGEN-SYS-020` |
-| **System (`SYS`)** | `BlendwithFrictionBrake` | 5 | `REGEN-SYS-010` .. `REGEN-SYS-012`, `REGEN-SYS-021` .. `REGEN-SYS-022` |
-| **System (`SYS`)** | `RequestMotorTorque` | 5 | `REGEN-SYS-013` .. `REGEN-SYS-014`, `REGEN-SYS-023` .. `REGEN-SYS-025` |
-| **System (`SYS`)** | End-to-End Deceleration Budget | 1 | `REGEN-SYS-026` |
-| **Component (`SW`/`HW`)** | `PedalSensorUnit` | 3 | `REGEN-HW-001` .. `REGEN-HW-002`, `REGEN-HW-005` |
-| **Component (`SW`/`HW`)** | `VehicleMotionDomainECU` | 3 | `REGEN-SW-001` .. `REGEN-SW-003` |
-| **Component (`SW`/`HW`)** | `BMS` | 3 | `REGEN-SW-004` .. `REGEN-SW-005`, `REGEN-SW-007` |
-| **Component (`SW`/`HW`)** | `InverterMCU` | 3 | `REGEN-HW-003`, `REGEN-SW-006`, `REGEN-HW-006` |
-| **Component (`SW`/`HW`)** | `FrictionBrakeActuator` | 3 | `REGEN-HW-004`, `REGEN-HW-007`, `REGEN-SW-008` |
-| **Unit (`UNIT`)** | `VehicleMotionDomainECU` Python Functions | 3 | `REGEN-UNIT-001` .. `REGEN-UNIT-003` |
-| **Total** | **Full System & Vertical Slice** | **52** | **100% Parent-Linked (0 Orphans)** |
+| STK | Driver (Primary) | 5 | REGEN-STK-001 to 005 |
+| STK | Service Technician | 1 | REGEN-STK-006 |
+| STK | OEM Vehicle Engineering | 1 | REGEN-STK-007 |
+| STK | Regulatory Authority | 1 | REGEN-STK-008 |
+| STK | Passengers | 1 | REGEN-STK-009 |
+| STK | Brake System Supplier | 1 | REGEN-STK-010 |
+| STK | Battery Supplier | 1 | REGEN-STK-011 |
+| STK | Motor and Inverter Supplier | 1 | REGEN-STK-012 |
+| STK | Environment and Society | 1 | REGEN-STK-013 |
+| SYS | InterpretPedals | 5 | 001, 002, 003, 015, 016 |
+| SYS | EstimateBatteryLimits | 5 | 004, 005, 006, 017, 018 |
+| SYS | ComputeRegenTorque | 5 | 007, 008, 009, 019, 020 |
+| SYS | BlendwithFrictionBrake | 6 | 010, 011, 012, 021, 022, 030 |
+| SYS | RequestMotorTorque | 6 | 013, 014, 023, 024, 025, 031 |
+| SYS | End-to-End Performance | 1 | REGEN-SYS-026 |
+| SYS | Energy Recovery Performance | 1 | REGEN-SYS-027 |
+| SYS | System Diagnostics | 1 | REGEN-SYS-028 |
+| SYS | Braking Safety | 1 | REGEN-SYS-029 |
+| HW/SW | PedalSensorUnit | 3 | HW-001, HW-002, HW-005 |
+| HW/SW | VehicleMotionDomainECU | 3 | SW-001, SW-002, SW-003 |
+| HW/SW | BMS | 3 | SW-004, SW-005, SW-007 |
+| HW/SW | InverterMCU | 3 | HW-003, SW-006, HW-006 |
+| HW/SW | FrictionBrakeActuator | 3 | HW-004, HW-007, SW-008 |
+| UNIT | VehicleMotionDomainECU Python Functions | 3 | REGEN-UNIT-001 to 003 |
+| **Total** | **Full System and Vertical Slice** | **62** | |
+
+## Coverage Status
+
+- Stakeholder requirements: 13
+- System requirements: 31
+- Hardware requirements: 7
+- Software requirements: 8
+- Unit requirements: 3
+- All nine Practical 1 stakeholder groups covered.
+- All five logical blocks meet the minimum requirement count.
+- All five physical components meet the minimum requirement count.
+- StrictDoc 0.31.0 HTML export successful.
+- Gaphor synchronization of the latest additions pending.
+- Final engineering consistency review pending.

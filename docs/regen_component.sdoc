@@ -46,6 +46,8 @@ RELATIONS:
   VALUE: REGEN-SYS-003
 - TYPE: Parent
   VALUE: REGEN-STK-006
+- TYPE: Parent
+  VALUE: REGEN-SYS-028
 
 [[/SECTION]]
 
@@ -103,7 +105,7 @@ TITLE: BMS
 UID: REGEN-SW-004
 TITLE: BMS Charge Limit Message Broadcast
 STATEMENT: >>>
-The BMS shall transmit BatteryLimitsMsg containing maxChargeTorque on CAN-FD every 20 ms with a valid state-of-charge status flag.
+The BMS shall transmit BatteryLimitsMsg containing maxChargeTorque (Nm), batterySOC (%), and a state-of-charge validity flag on CAN-FD every 20 ms.
 <<<
 RATIONALE: Implements logical flow maxChargeTorque at 50 Hz per REGEN-SYS-005.
 VERIFICATION: Test
@@ -181,6 +183,8 @@ RELATIONS:
   VALUE: REGEN-SYS-014
 - TYPE: Parent
   VALUE: REGEN-STK-006
+- TYPE: Parent
+  VALUE: REGEN-SYS-028
 
 [[/SECTION]]
 
@@ -198,6 +202,10 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-SYS-012
+- TYPE: Parent
+  VALUE: REGEN-SYS-029
+- TYPE: Parent
+  VALUE: REGEN-SYS-030
 
 [REQUIREMENT]
 UID: REGEN-HW-007
@@ -212,6 +220,10 @@ RELATIONS:
   VALUE: REGEN-SYS-010
 - TYPE: Parent
   VALUE: REGEN-STK-008
+- TYPE: Parent
+  VALUE: REGEN-SYS-029
+- TYPE: Parent
+  VALUE: REGEN-SYS-030
 
 [REQUIREMENT]
 UID: REGEN-SW-008
@@ -226,5 +238,7 @@ RELATIONS:
   VALUE: REGEN-SYS-012
 - TYPE: Parent
   VALUE: REGEN-STK-008
+- TYPE: Parent
+  VALUE: REGEN-SYS-029
 
 [[/SECTION]]

@@ -95,3 +95,73 @@ RATIONALE: Homologation requirement ensuring regenerative faults never compromis
 VERIFICATION: Test
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Passengers
+
+[REQUIREMENT]
+UID: REGEN-STK-009
+TITLE: Passenger Braking Comfort
+STATEMENT: >>>
+As a passenger, I want smooth regenerative and friction braking transitions with a deceleration step below 0.2 m/s^2, so that braking remains comfortable.
+<<<
+RATIONALE: Addresses passenger comfort identified in Practical 1.
+VERIFICATION: Test
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Brake System Supplier
+
+[REQUIREMENT]
+UID: REGEN-STK-010
+TITLE: Reliable Friction Brake Coordination
+STATEMENT: >>>
+As a brake system supplier, I want consistent friction brake torque requests that compensate for unavailable regenerative torque, so that total requested braking torque is maintained.
+<<<
+RATIONALE: Ensures reliable coordination between regenerative and friction braking systems.
+VERIFICATION: Test
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Battery Supplier
+
+[REQUIREMENT]
+UID: REGEN-STK-011
+TITLE: Battery Charging Protection
+STATEMENT: >>>
+As a battery supplier, I want regenerative charging to remain within the specified battery charging limits, so that excessive charging and thermal damage are prevented.
+<<<
+RATIONALE: Protects battery integrity during regenerative braking.
+VERIFICATION: Test
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Motor and Inverter Supplier
+
+[REQUIREMENT]
+UID: REGEN-STK-012
+TITLE: Valid Regenerative Torque Commands
+STATEMENT: >>>
+As a motor and inverter supplier, I want regenerative torque commands to remain within the rated drive torque limits, so that the electric drive operates within its specified capabilities.
+<<<
+RATIONALE: Prevents invalid torque requests and protects electric drive components.
+VERIFICATION: Test
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Environment and Society
+
+[REQUIREMENT]
+UID: REGEN-STK-013
+TITLE: Reduced Vehicle Energy Consumption
+STATEMENT: >>>
+As a representative of society, I want the vehicle to consume less net battery energy over an identical driving cycle with regeneration enabled than with friction-only braking.
+<<<
+RATIONALE: Supports improved vehicle energy efficiency through braking energy recovery.
+VERIFICATION: Test
+
+[[/SECTION]]

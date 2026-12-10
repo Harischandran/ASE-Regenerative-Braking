@@ -83,14 +83,16 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-003
+- TYPE: Parent
+  VALUE: REGEN-STK-011
 
 [REQUIREMENT]
 UID: REGEN-SYS-005
 TITLE: Battery Limits Interface Flow
 STATEMENT: >>>
-The EstimateBatteryLimits block shall output maxChargeTorque (Nm) at an update rate of at least 50 Hz.
+The EstimateBatteryLimits block shall output maxChargeTorque (Nm) and batterySOC (%) at an update rate of at least 50 Hz.
 <<<
-RATIONALE: Covers outgoing IBD flow maxChargeTorque with 20 ms refresh rate.
+RATIONALE: Provides the battery charge torque limit and state of charge required by ComputeRegenTorque at a 20 ms refresh interval.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -119,6 +121,8 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-007
+- TYPE: Parent
+  VALUE: REGEN-STK-011
 
 [REQUIREMENT]
 UID: REGEN-SYS-018
@@ -131,6 +135,8 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-007
+- TYPE: Parent
+  VALUE: REGEN-STK-011
 
 [[/SECTION]]
 
@@ -213,6 +219,8 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-002
+- TYPE: Parent
+  VALUE: REGEN-STK-010
 
 [REQUIREMENT]
 UID: REGEN-SYS-011
@@ -237,6 +245,8 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-003
+- TYPE: Parent
+  VALUE: REGEN-STK-010
 
 [REQUIREMENT]
 UID: REGEN-SYS-021
@@ -249,6 +259,8 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-002
+- TYPE: Parent
+  VALUE: REGEN-STK-009
 
 [REQUIREMENT]
 UID: REGEN-SYS-022
@@ -259,6 +271,22 @@ When availableRegenTorque decreases during an active braking event, the Blendwit
 RATIONALE: Prevents noticeable deceleration steps when transitioning from regenerative to hydraulic friction braking.
 VERIFICATION: Test
 RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-002
+- TYPE: Parent
+  VALUE: REGEN-STK-009
+
+[REQUIREMENT]
+UID: REGEN-SYS-030
+TITLE: Friction Brake Torque Interface Flow
+STATEMENT: >>>
+The BlendwithFrictionBrake block shall output frictionBrakeTorque (Nm) at an update rate of at least 100 Hz.
+<<<
+RATIONALE: Defines the logical friction torque output required for coordination between regenerative and hydraulic braking.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-010
 - TYPE: Parent
   VALUE: REGEN-STK-002
 
@@ -278,6 +306,22 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001
+- TYPE: Parent
+  VALUE: REGEN-STK-012
+
+[REQUIREMENT]
+UID: REGEN-SYS-031
+TITLE: Zero Regenerative Torque Demand
+STATEMENT: >>>
+When finalRegenTorque is 0 Nm, the RequestMotorTorque block shall command 0 Nm regenerative motor torque within 20 ms.
+<<<
+RATIONALE: Prevents unintended regenerative braking after the approved regenerative torque demand returns to zero.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-001
+- TYPE: Parent
+  VALUE: REGEN-STK-012
 
 [REQUIREMENT]
 UID: REGEN-SYS-014
@@ -290,6 +334,8 @@ VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001
+- TYPE: Parent
+  VALUE: REGEN-STK-012
 
 [REQUIREMENT]
 UID: REGEN-SYS-023
@@ -345,5 +391,56 @@ RELATIONS:
   VALUE: REGEN-STK-001
 - TYPE: Parent
   VALUE: REGEN-STK-002
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Energy Recovery Performance
+
+[REQUIREMENT]
+UID: REGEN-SYS-027
+TITLE: Net Energy Consumption Reduction
+STATEMENT: >>>
+The regenerative braking system shall reduce net battery energy consumption compared with friction-only braking over the same driving cycle under equivalent initial and environmental conditions.
+<<<
+RATIONALE: Verifies the energy efficiency benefit of regenerative braking through a controlled comparative test.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-013
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: System Diagnostics
+
+[REQUIREMENT]
+UID: REGEN-SYS-028
+TITLE: Regenerative Braking Diagnostic Readout
+STATEMENT: >>>
+When diagnostic data is requested, the regenerative braking system shall provide stored fault codes, current pedal positions, and regenerative torque command status through its diagnostic interface.
+<<<
+RATIONALE: Enables service technicians to identify and isolate regenerative braking faults.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-006
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Braking Safety
+
+[REQUIREMENT]
+UID: REGEN-SYS-029
+TITLE: Braking Capability During Regeneration Failure
+STATEMENT: >>>
+If regenerative braking becomes unavailable, then the regenerative braking system shall maintain the requested service braking capability within the specified friction braking operating limits.
+<<<
+RATIONALE: Ensures loss of regenerative braking does not compromise required service braking performance.
+VERIFICATION: Test
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-STK-008
 
 [[/SECTION]]
