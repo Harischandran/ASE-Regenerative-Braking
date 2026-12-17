@@ -114,9 +114,9 @@ RELATIONS:
 UID: REGEN-SYS-017
 TITLE: Low Battery Temperature Torque Derating
 STATEMENT: >>>
-While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 5 degC down to 0 Nm at -10 degC.
+While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150 Nm at 5 degC down to 0 Nm at -10 degC.
 <<<
-RATIONALE: Prevents lithium plating during regenerative charging in cold ambient conditions.
+RATIONALE: Prevents lithium plating during regenerative charging in cold ambient conditions, 150 Nm is the maximum regenerative torque of REGEN-SYS-001.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -128,7 +128,7 @@ RELATIONS:
 UID: REGEN-SYS-018
 TITLE: High Battery Temperature Torque Derating
 STATEMENT: >>>
-While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 45 degC down to 0 Nm at 55 degC.
+While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150nm at 45 degC down to 0 Nm at 55 degC.
 <<<
 RATIONALE: Prevents battery thermal runaway and accelerated cell aging at elevated temperatures.
 VERIFICATION: Test
@@ -183,9 +183,9 @@ RELATIONS:
 UID: REGEN-SYS-019
 TITLE: Low Vehicle Speed Regenerative Cut-Off
 STATEMENT: >>>
-While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque to 0 Nm.
+While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque linearly from its value at 5 km/h down to 0 Nm at 1 km/h.
 <<<
-RATIONALE: Prevents motor cogging and ensures smooth full stops via friction brakes at creep speeds.
+RATIONALE: Prevents motor cogging and ensures smooth full stops via friction brakes at creep speeds, a speed-based ramp avoids a time rate that would conflict with the 250 Nm/s limit of REGEN-SYS-024.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
