@@ -8032,7 +8032,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 5 degC down to 0 Nm at -10 degC.</val>
+<val>While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150 Nm at 5 degC down to 0 Nm at -10 degC.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="e92d814a-f48c-11f1-89a9-70cf4930fbc8">
@@ -8055,7 +8055,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from nominal maximum at 45 degC down to 0 Nm at 55 degC.</val>
+<val>While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150 Nm at 45 degC down to 0 Nm at 55 degC.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="e92d814b-f48c-11f1-a082-70cf4930fbc8">
@@ -8077,7 +8077,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque to 0 Nm.</val>
+<val>While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque linearly from its value at 5 km/h down to 0 Nm at 1 km/h.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="e92d814c-f48c-11f1-807e-70cf4930fbc8">
