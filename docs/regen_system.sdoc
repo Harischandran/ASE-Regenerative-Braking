@@ -128,7 +128,7 @@ RELATIONS:
 UID: REGEN-SYS-018
 TITLE: High Battery Temperature Torque Derating
 STATEMENT: >>>
-While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150nm at 45 degC down to 0 Nm at 55 degC.
+While maximum battery cell temperature exceeds 45 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150 Nm at 45 degC down to 0 Nm at 55 degC.
 <<<
 RATIONALE: Prevents battery thermal runaway and accelerated cell aging at elevated temperatures.
 VERIFICATION: Test
