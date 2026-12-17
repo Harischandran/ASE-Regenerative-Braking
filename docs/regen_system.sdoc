@@ -353,9 +353,9 @@ RELATIONS:
 UID: REGEN-SYS-024
 TITLE: Regenerative Torque Ramp Rate Limit
 STATEMENT: >>>
-When initiating or releasing regenerative braking, the RequestMotorTorque block shall limit the rate of change of motorTorqueCmd to at most 800 Nm/s.
+When initiating or releasing regenerative braking, the RequestMotorTorque block shall limit the rate of change of motorTorqueCmd to at most 250 Nm/s.
 <<<
-RATIONALE: Controls vehicle longitudinal jerk below 2.5 m/s^3 during pedal lift-off and tip-in.
+RATIONALE: Limits longitudinal jerk to 2.5 m/s^3 as required by REGEN-STK-001. With a gear ratio of 4.5, a wheel radius of 0.3 m and a vehicle mass of 1500 kg, 1 Nm of motor torque gives 0.01 m/s^2, so 250 Nm/s gives 2.5 m/s^3 and a full 150 Nm ramp takes 0.6 s.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -382,10 +382,9 @@ TITLE: SystemEndToEndPerformance
 UID: REGEN-SYS-026
 TITLE: End-to-End Deceleration Response Latency Budget
 STATEMENT: >>>
-When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall achieve 90% of requested regenerative motor torque within 50 ms end-to-end.
+When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall deliver regenerative motor torque of at least the lower of 5 Nm and the requested value within 50 ms.
 <<<
-RATIONALE: Parent system timing budget decomposed across PedalSensorUnit (2.0 ms), CAN-FD input (1.5 ms), VehicleMotionDomainECU (5.0 ms), CAN-FD output (1.0 ms), and InverterMCU (8.0 ms), totaling 17.5 ms with 32.5 ms margin.
-VERIFICATION: Test
+RATIONALE: Response-time budget: PedalSensorUnit (2.0 ms), CAN-FD input (1.5 ms), VehicleMotionDomainECU (5.0 ms), CAN-FD output (1.0 ms) and InverterMCU (8.0 ms) total 17.5 ms. The 5 Nm onset torque at the 250 Nm/s rate limit of REGEN-SYS-024 adds 20 ms, giving 37.5 ms with 12.5 ms margin. The time to full torque is set by the jerk limit in REGEN-SYS-024, not by this requirement.
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001

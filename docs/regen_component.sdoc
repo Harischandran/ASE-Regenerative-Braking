@@ -60,7 +60,7 @@ TITLE: Domain ECU Torque Calculation Cycle Time
 STATEMENT: >>>
 The VehicleMotionDomainECU software partitions for InterpretPedals, ComputeRegenTorque, and BlendwithFrictionBrake shall compute finalRegenTorque within 5.0 ms of receiving PedalPositionMsg.
 <<<
-RATIONALE: Allocates 5.0 ms Domain ECU execution share (including 1.5 ms CAN-FD reception and 0.1 ms shared RAM exchange) of the 50 ms budget from REGEN-SYS-007, REGEN-SYS-010, and REGEN-SYS-026.
+RATIONALE: Allocates the 5.0 ms Domain ECU execution share (including 0.1 ms shared RAM exchange) of the response-time budget from REGEN-SYS-007, REGEN-SYS-010, and REGEN-SYS-026, CAN-FD reception (1.5 ms) is budgeted separately.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
