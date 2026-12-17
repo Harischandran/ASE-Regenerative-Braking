@@ -2610,6 +2610,16 @@ controlflow {
 <ref refid="e92d8150-f48c-11f1-96c0-70cf4930fbc8"/>
 <ref refid="e92d8151-f48c-11f1-b9cc-70cf4930fbc8"/>
 <ref refid="e92d8152-f48c-11f1-8218-70cf4930fbc8"/>
+<ref refid="92954005-fa0c-11f1-992c-dc215c08b7e4"/>
+<ref refid="929544d7-fa0c-11f1-9cf8-dc215c08b7e4"/>
+<ref refid="929546ef-fa0c-11f1-99ff-dc215c08b7e4"/>
+<ref refid="929548c6-fa0c-11f1-a479-dc215c08b7e4"/>
+<ref refid="92954a7e-fa0c-11f1-8d73-dc215c08b7e4"/>
+<ref refid="92954c1c-fa0c-11f1-adf6-dc215c08b7e4"/>
+<ref refid="92954da8-fa0c-11f1-9a34-dc215c08b7e4"/>
+<ref refid="92954f47-fa0c-11f1-8276-dc215c08b7e4"/>
+<ref refid="929550f1-fa0c-11f1-a2df-dc215c08b7e4"/>
+<ref refid="92955283-fa0c-11f1-b02a-dc215c08b7e4"/>
 </reflist>
 </ownedType>
 <owningPackage>
@@ -2669,6 +2679,16 @@ controlflow {
 <ref refid="aec21068-f42a-11f1-b985-70cf4930fbc8"/>
 <ref refid="aec19b5e-f42a-11f1-847b-70cf4930fbc8"/>
 <ref refid="aec1e975-f42a-11f1-8938-70cf4930fbc8"/>
+<ref refid="92954005-fa0c-11f1-992c-dc215c08b7e4"/>
+<ref refid="929544d7-fa0c-11f1-9cf8-dc215c08b7e4"/>
+<ref refid="929546ef-fa0c-11f1-99ff-dc215c08b7e4"/>
+<ref refid="929548c6-fa0c-11f1-a479-dc215c08b7e4"/>
+<ref refid="92954a7e-fa0c-11f1-8d73-dc215c08b7e4"/>
+<ref refid="92954c1c-fa0c-11f1-adf6-dc215c08b7e4"/>
+<ref refid="92954da8-fa0c-11f1-9a34-dc215c08b7e4"/>
+<ref refid="92954f47-fa0c-11f1-8276-dc215c08b7e4"/>
+<ref refid="929550f1-fa0c-11f1-a2df-dc215c08b7e4"/>
+<ref refid="92955283-fa0c-11f1-b02a-dc215c08b7e4"/>
 </reflist>
 </packagedElement>
 <presentation>
@@ -6340,7 +6360,7 @@ controlflow {
 </reflist>
 </end>
 <name>
-<val>Ethernet/CAN-FD: MotorTorqueCmd</val>
+<val>CAN-FD: MotorTorqueCmd</val>
 </name>
 <presentation>
 <reflist>
@@ -7022,7 +7042,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>The BMS shall transmit BatteryLimitsMsg containing maxChargeTorque on CAN-FD every 20 ms with a valid state-of-charge status flag.</val>
+<val>The BMS shall transmit BatteryLimitsMsg containing maxChargeTorque (Nm), batterySOC (%), and a state-of-charge validity flag on CAN-FD every 20 ms.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec1c26d-f42a-11f1-a71d-70cf4930fbc8">
@@ -7113,6 +7133,8 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec22554-f42a-11f1-b837-70cf4930fbc8"/>
+<ref refid="929555b3-fa0c-11f1-b875-dc215c08b7e4"/>
+<ref refid="92955635-fa0c-11f1-bd04-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7262,6 +7284,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239d4-f42a-11f1-a1c5-70cf4930fbc8"/>
+<ref refid="9295585a-fa0c-11f1-baf9-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7287,7 +7310,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>The EstimateBatteryLimits block shall output maxChargeTorque (Nm) at an update rate of at least 50 Hz.</val>
+<val>The EstimateBatteryLimits block shall output maxChargeTorque (Nm) and batterySOC (%) at an update rate of at least 50 Hz.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec1e974-f42a-11f1-a8f5-70cf4930fbc8">
@@ -7377,6 +7400,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239da-f42a-11f1-8261-70cf4930fbc8"/>
+<ref refid="92955a2a-fa0c-11f1-88e3-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7421,6 +7445,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239dc-f42a-11f1-b8e0-70cf4930fbc8"/>
+<ref refid="92955aa6-fa0c-11f1-92e2-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7448,6 +7473,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239dd-f42a-11f1-ae15-70cf4930fbc8"/>
+<ref refid="92955d8e-fa0c-11f1-a159-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7470,6 +7496,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="aec239de-f42a-11f1-b816-70cf4930fbc8"/>
+<ref refid="92955f55-fa0c-11f1-8fbe-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7753,6 +7780,7 @@ controlflow {
 <reflist>
 <ref refid="e92d8154-f48c-11f1-ac06-70cf4930fbc8"/>
 <ref refid="e92d8155-f48c-11f1-b403-70cf4930fbc8"/>
+<ref refid="92955448-fa0c-11f1-b471-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7799,6 +7827,7 @@ controlflow {
 <reflist>
 <ref refid="e92d815b-f48c-11f1-827f-70cf4930fbc8"/>
 <ref refid="e92d815c-f48c-11f1-8d7a-70cf4930fbc8"/>
+<ref refid="929554f6-fa0c-11f1-87ef-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7822,6 +7851,8 @@ controlflow {
 <reflist>
 <ref refid="e92d815d-f48c-11f1-8719-70cf4930fbc8"/>
 <ref refid="e92d815e-f48c-11f1-bd79-70cf4930fbc8"/>
+<ref refid="929556c4-fa0c-11f1-83fe-dc215c08b7e4"/>
+<ref refid="92955744-fa0c-11f1-819a-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7845,6 +7876,7 @@ controlflow {
 <reflist>
 <ref refid="e92d815f-f48c-11f1-b41c-70cf4930fbc8"/>
 <ref refid="e92d8160-f48c-11f1-8c36-70cf4930fbc8"/>
+<ref refid="929557d5-fa0c-11f1-8077-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -7996,6 +8028,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="e92d8163-f48c-11f1-8a8b-70cf4930fbc8"/>
+<ref refid="929558e9-fa0c-11f1-acf5-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -8018,6 +8051,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="e92d8164-f48c-11f1-ba69-70cf4930fbc8"/>
+<ref refid="92955974-fa0c-11f1-801f-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -8084,6 +8118,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="e92d8167-f48c-11f1-a8fc-70cf4930fbc8"/>
+<ref refid="92955b36-fa0c-11f1-a5cf-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -8106,6 +8141,7 @@ controlflow {
 <targetDirectedRelationshipPropertyPath_>
 <reflist>
 <ref refid="e92d8168-f48c-11f1-a3c7-70cf4930fbc8"/>
+<ref refid="92955bc1-fa0c-11f1-b25d-dc215c08b7e4"/>
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
@@ -8153,7 +8189,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>When initiating or releasing regenerative braking, the RequestMotorTorque block shall limit the rate of change of motorTorqueCmd to at most 800 Nm/s.</val>
+<val>When initiating or releasing regenerative braking, the RequestMotorTorque block shall limit the rate of change of motorTorqueCmd to at most 250 Nm/s.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="e92d8151-f48c-11f1-b9cc-70cf4930fbc8">
@@ -8198,7 +8234,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall achieve 90% of requested regenerative motor torque within 50 ms end-to-end.</val>
+<val>When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall deliver regenerative motor torque of at least the lower of 5 Nm and the requested value within 50 ms.</val>
 </text>
 </SysML:Requirement>
 <SysML:DeriveReqt id="e92d8153-f48c-11f1-8a5d-70cf4930fbc8">
@@ -9342,5 +9378,386 @@ controlflow {
 <ref refid="508bf509-f421-11f1-852b-70cf4930fbc8"/>
 </targetContext>
 </SysML:Satisfy>
+<SysML:Requirement id="92954005-fa0c-11f1-992c-dc215c08b7e4">
+<externalId>
+<val>REGEN-STK-009</val>
+</externalId>
+<name>
+<val>Passenger Braking Comfort</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a passenger, I want smooth regenerative and friction braking transitions with a deceleration step below 0.2 m/s^2, so that braking remains comfortable.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="929544d7-fa0c-11f1-9cf8-dc215c08b7e4">
+<externalId>
+<val>REGEN-STK-010</val>
+</externalId>
+<name>
+<val>Reliable Friction Brake Coordination</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a brake system supplier, I want consistent friction brake torque requests that compensate for unavailable regenerative torque, so that total requested braking torque is maintained.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="929546ef-fa0c-11f1-99ff-dc215c08b7e4">
+<externalId>
+<val>REGEN-STK-011</val>
+</externalId>
+<name>
+<val>Battery Charging Protection</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a battery supplier, I want regenerative charging to remain within the specified battery charging limits, so that excessive charging and thermal damage are prevented.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="929548c6-fa0c-11f1-a479-dc215c08b7e4">
+<externalId>
+<val>REGEN-STK-012</val>
+</externalId>
+<name>
+<val>Valid Regenerative Torque Commands</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a motor and inverter supplier, I want regenerative torque commands to remain within the rated drive torque limits, so that the electric drive operates within its specified capabilities.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="92954a7e-fa0c-11f1-8d73-dc215c08b7e4">
+<externalId>
+<val>REGEN-STK-013</val>
+</externalId>
+<name>
+<val>Reduced Vehicle Energy Consumption</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<text>
+<val>As a representative of society, I want the vehicle to consume at least 10% less net battery energy over an identical driving cycle with regeneration enabled than with friction-only braking.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="92954c1c-fa0c-11f1-adf6-dc215c08b7e4">
+<externalId>
+<val>REGEN-SYS-030</val>
+</externalId>
+<name>
+<val>Friction Brake Torque Interface Flow</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="92955c3e-fa0c-11f1-bf3b-dc215c08b7e4"/>
+<ref refid="92955ced-fa0c-11f1-847e-dc215c08b7e4"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The BlendwithFrictionBrake block shall output frictionBrakeTorque (Nm) at an update rate of at least 100 Hz.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="92954da8-fa0c-11f1-9a34-dc215c08b7e4">
+<externalId>
+<val>REGEN-SYS-031</val>
+</externalId>
+<name>
+<val>Zero Regenerative Torque Demand</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="92955e19-fa0c-11f1-bee7-dc215c08b7e4"/>
+<ref refid="92955ec5-fa0c-11f1-8233-dc215c08b7e4"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When finalRegenTorque is 0 Nm, the RequestMotorTorque block shall command 0 Nm regenerative motor torque within 20 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="92954f47-fa0c-11f1-8276-dc215c08b7e4">
+<externalId>
+<val>REGEN-SYS-027</val>
+</externalId>
+<name>
+<val>Net Energy Consumption Reduction</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="92955fe3-fa0c-11f1-a124-dc215c08b7e4"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>The regenerative braking system shall reduce net battery energy consumption by at least 10% over one WLTC cycle at 23 degC compared with friction-only braking from the same initial state of charge.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="929550f1-fa0c-11f1-a2df-dc215c08b7e4">
+<externalId>
+<val>REGEN-SYS-028</val>
+</externalId>
+<name>
+<val>Regenerative Braking Diagnostic Readout</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="92956082-fa0c-11f1-89d6-dc215c08b7e4"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>When a UDS diagnostic request is received, the regenerative braking system shall provide stored fault codes, current pedal positions, and regenerative torque command status within 50 ms.</val>
+</text>
+</SysML:Requirement>
+<SysML:Requirement id="92955283-fa0c-11f1-b02a-dc215c08b7e4">
+<externalId>
+<val>REGEN-SYS-029</val>
+</externalId>
+<name>
+<val>Braking Capability During Regeneration Failure</val>
+</name>
+<owningPackage>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</owningPackage>
+<package>
+<ref refid="076c2587-ec4e-11f1-b781-70cf4930fbc8"/>
+</package>
+<targetDirectedRelationshipPropertyPath_>
+<reflist>
+<ref refid="92956120-fa0c-11f1-b82f-dc215c08b7e4"/>
+</reflist>
+</targetDirectedRelationshipPropertyPath_>
+<text>
+<val>If regenerative braking becomes unavailable, then the regenerative braking system shall deliver the requested totalBrakeDemand of up to 1200 Nm through friction braking alone, within ±15 Nm.</val>
+</text>
+</SysML:Requirement>
+<SysML:DeriveReqt id="92955448-fa0c-11f1-b471-dc215c08b7e4">
+<sourceContext>
+<ref refid="929550f1-fa0c-11f1-a2df-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813d-f48c-11f1-bc07-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="929554f6-fa0c-11f1-87ef-dc215c08b7e4">
+<sourceContext>
+<ref refid="929550f1-fa0c-11f1-a2df-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d813f-f48c-11f1-91f0-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="929555b3-fa0c-11f1-b875-dc215c08b7e4">
+<sourceContext>
+<ref refid="92955283-fa0c-11f1-b02a-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1c270-f42a-11f1-918a-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955635-fa0c-11f1-bd04-dc215c08b7e4">
+<sourceContext>
+<ref refid="92954c1c-fa0c-11f1-adf6-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1c270-f42a-11f1-918a-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="929556c4-fa0c-11f1-83fe-dc215c08b7e4">
+<sourceContext>
+<ref refid="92955283-fa0c-11f1-b02a-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8140-f48c-11f1-ae5b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955744-fa0c-11f1-819a-dc215c08b7e4">
+<sourceContext>
+<ref refid="92954c1c-fa0c-11f1-adf6-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8140-f48c-11f1-ae5b-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="929557d5-fa0c-11f1-8077-dc215c08b7e4">
+<sourceContext>
+<ref refid="92955283-fa0c-11f1-b02a-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8141-f48c-11f1-8a1a-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="9295585a-fa0c-11f1-baf9-dc215c08b7e4">
+<sourceContext>
+<ref refid="929546ef-fa0c-11f1-99ff-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1e972-f42a-11f1-a202-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="929558e9-fa0c-11f1-acf5-dc215c08b7e4">
+<sourceContext>
+<ref refid="929546ef-fa0c-11f1-99ff-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d8149-f48c-11f1-8cef-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955974-fa0c-11f1-801f-dc215c08b7e4">
+<sourceContext>
+<ref refid="929546ef-fa0c-11f1-99ff-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814a-f48c-11f1-89a9-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955a2a-fa0c-11f1-88e3-dc215c08b7e4">
+<sourceContext>
+<ref refid="929544d7-fa0c-11f1-9cf8-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1e978-f42a-11f1-8cdc-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955aa6-fa0c-11f1-92e2-dc215c08b7e4">
+<sourceContext>
+<ref refid="929544d7-fa0c-11f1-9cf8-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1e97a-f42a-11f1-895a-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955b36-fa0c-11f1-a5cf-dc215c08b7e4">
+<sourceContext>
+<ref refid="92954005-fa0c-11f1-992c-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814d-f48c-11f1-8a83-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955bc1-fa0c-11f1-b25d-dc215c08b7e4">
+<sourceContext>
+<ref refid="92954005-fa0c-11f1-992c-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="e92d814e-f48c-11f1-8b13-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955c3e-fa0c-11f1-bf3b-dc215c08b7e4">
+<sourceContext>
+<ref refid="929544d7-fa0c-11f1-9cf8-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="92954c1c-fa0c-11f1-adf6-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955ced-fa0c-11f1-847e-dc215c08b7e4">
+<sourceContext>
+<ref refid="aec1c272-f42a-11f1-8acc-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="92954c1c-fa0c-11f1-adf6-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955d8e-fa0c-11f1-a159-dc215c08b7e4">
+<sourceContext>
+<ref refid="929548c6-fa0c-11f1-a479-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec1e97b-f42a-11f1-81b8-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955e19-fa0c-11f1-bee7-dc215c08b7e4">
+<sourceContext>
+<ref refid="aec1c271-f42a-11f1-bb0c-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="92954da8-fa0c-11f1-9a34-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955ec5-fa0c-11f1-8233-dc215c08b7e4">
+<sourceContext>
+<ref refid="929548c6-fa0c-11f1-a479-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="92954da8-fa0c-11f1-9a34-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955f55-fa0c-11f1-8fbe-dc215c08b7e4">
+<sourceContext>
+<ref refid="929548c6-fa0c-11f1-a479-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="aec21067-f42a-11f1-bf62-70cf4930fbc8"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92955fe3-fa0c-11f1-a124-dc215c08b7e4">
+<sourceContext>
+<ref refid="92954a7e-fa0c-11f1-8d73-dc215c08b7e4"/>
+</sourceContext>
+<targetContext>
+<ref refid="92954f47-fa0c-11f1-8276-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92956082-fa0c-11f1-89d6-dc215c08b7e4">
+<sourceContext>
+<ref refid="e92d8144-f48c-11f1-b877-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="929550f1-fa0c-11f1-a2df-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
+<SysML:DeriveReqt id="92956120-fa0c-11f1-b82f-dc215c08b7e4">
+<sourceContext>
+<ref refid="e92d8146-f48c-11f1-8d6b-70cf4930fbc8"/>
+</sourceContext>
+<targetContext>
+<ref refid="92955283-fa0c-11f1-b02a-dc215c08b7e4"/>
+</targetContext>
+</SysML:DeriveReqt>
 </model>
 </gaphor>
