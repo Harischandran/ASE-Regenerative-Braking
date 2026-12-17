@@ -385,6 +385,7 @@ STATEMENT: >>>
 When the driver releases the accelerator pedal or presses the brake pedal, the regenerative braking system shall deliver regenerative motor torque of at least the lower of 5 Nm and the requested value within 50 ms.
 <<<
 RATIONALE: Response-time budget: PedalSensorUnit (2.0 ms), CAN-FD input (1.5 ms), VehicleMotionDomainECU (5.0 ms), CAN-FD output (1.0 ms) and InverterMCU (8.0 ms) total 17.5 ms. The 5 Nm onset torque at the 250 Nm/s rate limit of REGEN-SYS-024 adds 20 ms, giving 37.5 ms with 12.5 ms margin. The time to full torque is set by the jerk limit in REGEN-SYS-024, not by this requirement.
+VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
   VALUE: REGEN-STK-001
