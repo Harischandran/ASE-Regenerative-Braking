@@ -159,7 +159,7 @@ TITLE: Environment and Society
 UID: REGEN-STK-013
 TITLE: Reduced Vehicle Energy Consumption
 STATEMENT: >>>
-As a representative of society, I want the vehicle to consume less net battery energy over an identical driving cycle with regeneration enabled than with friction-only braking.
+As a representative of society, I want the vehicle to consume at least 10% less net battery energy over an identical driving cycle with regeneration enabled than with friction-only braking.
 <<<
 RATIONALE: Supports improved vehicle energy efficiency through braking energy recovery.
 VERIFICATION: Test

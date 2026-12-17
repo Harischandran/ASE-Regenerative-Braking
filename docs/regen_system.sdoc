@@ -401,9 +401,9 @@ TITLE: Energy Recovery Performance
 UID: REGEN-SYS-027
 TITLE: Net Energy Consumption Reduction
 STATEMENT: >>>
-The regenerative braking system shall reduce net battery energy consumption compared with friction-only braking over the same driving cycle under equivalent initial and environmental conditions.
+The regenerative braking system shall reduce net battery energy consumption by at least 10% over one WLTC cycle at 23 degC compared with friction-only braking from the same initial state of charge.
 <<<
-RATIONALE: Verifies the energy efficiency benefit of regenerative braking through a controlled comparative test.
+RATIONALE: Quantifies the energy benefit of regenerative braking, 10% is the team's target for a WLTC cycle with regeneration enabled versus regeneration disabled, verified by a comparative vehicle or dyno test.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -418,9 +418,9 @@ TITLE: System Diagnostics
 UID: REGEN-SYS-028
 TITLE: Regenerative Braking Diagnostic Readout
 STATEMENT: >>>
-When diagnostic data is requested, the regenerative braking system shall provide stored fault codes, current pedal positions, and regenerative torque command status through its diagnostic interface.
+When a UDS diagnostic request is received, the regenerative braking system shall provide stored fault codes, current pedal positions, and regenerative torque command status within 50 ms.
 <<<
-RATIONALE: Enables service technicians to identify and isolate regenerative braking faults.
+RATIONALE: Enables service technicians to identify and isolate regenerative braking faults, 50 ms corresponds to the default P2server response time of ISO 14229 (UDS).
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -435,9 +435,9 @@ TITLE: Braking Safety
 UID: REGEN-SYS-029
 TITLE: Braking Capability During Regeneration Failure
 STATEMENT: >>>
-If regenerative braking becomes unavailable, then the regenerative braking system shall maintain the requested service braking capability within the specified friction braking operating limits.
+If regenerative braking becomes unavailable, then the regenerative braking system shall deliver the requested totalBrakeDemand of up to 1200 Nm through friction braking alone, within ±15 Nm.
 <<<
-RATIONALE: Ensures loss of regenerative braking does not compromise required service braking performance.
+RATIONALE: Ensures loss of regenerative braking does not compromise service braking, 1200 Nm is the totalBrakeDemand limit of REGEN-SYS-015 and ±15 Nm is the blending tolerance of REGEN-SYS-021.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
