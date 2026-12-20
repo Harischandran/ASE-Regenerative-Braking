@@ -41,3 +41,7 @@
 - StrictDoc 0.31.0 HTML export successful.
 - Gaphor synchronization of the latest additions pending.
 - Final engineering consistency review pending.
+
+## Tests
+- `docs/regen_tests.sdoc`: 38 test cases (equivalence classes, boundary values, pairwise) linked to REGEN-SYS-004, -006, -009, -017 and -019.
+- `src/` and `tests/`: Python implementation and pytest tests for the slice. Run `python -m pytest`.

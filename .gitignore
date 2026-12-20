@@ -5,3 +5,7 @@ rbenv/
 sdoc2gaphor.log
 sdoc2gaphor_backups/
 __pycache__/
+
+__pycache__/
+.pytest_cache/
+out/

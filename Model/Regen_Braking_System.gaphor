@@ -7332,7 +7332,7 @@ controlflow {
 </reflist>
 </targetDirectedRelationshipPropertyPath_>
 <text>
-<val>If battery state data is not updated for more than 100 ms, then the EstimateBatteryLimits block shall set maxChargeTorque to 0 Nm.</val>
+<val>If battery state data (state of charge or cell temperature) is not updated or is flagged invalid for more than 100 ms, then the EstimateBatteryLimits block shall set maxChargeTorque to 0 Nm.</val>
 </text>
 </SysML:Requirement>
 <SysML:Requirement id="aec1e976-f42a-11f1-a1f1-70cf4930fbc8">

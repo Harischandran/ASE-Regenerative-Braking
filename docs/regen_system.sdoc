@@ -78,7 +78,7 @@ TITLE: High State-of-Charge Torque Derating
 STATEMENT: >>>
 While the battery state of charge exceeds 95%, the EstimateBatteryLimits block shall limit maxChargeTorque to 0 Nm.
 <<<
-RATIONALE: Prevents battery overcharging and overvoltage above 95% SOC.
+RATIONALE: Prevents battery overcharging and overvoltage above 95% SOC. SOC is reported with 0.1% resolution over 0 to 100%, so 95.0% is not limited and 95.1% is.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -102,9 +102,9 @@ RELATIONS:
 UID: REGEN-SYS-006
 TITLE: Stale Battery State Fallback
 STATEMENT: >>>
-If battery state data is not updated for more than 100 ms, then the EstimateBatteryLimits block shall set maxChargeTorque to 0 Nm.
+If battery state data (state of charge or cell temperature) is not updated or is flagged invalid for more than 100 ms, then the EstimateBatteryLimits block shall set maxChargeTorque to 0 Nm.
 <<<
-RATIONALE: Unwanted-behavior fail-safe protecting the battery when state telemetry drops out.
+RATIONALE: Unwanted-behavior fail-safe protecting the battery when state telemetry drops out or a sensor reports an invalid value; without valid SOC and temperature the charge limits of REGEN-SYS-004 and REGEN-SYS-017 cannot be applied.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -116,7 +116,7 @@ TITLE: Low Battery Temperature Torque Derating
 STATEMENT: >>>
 While minimum battery cell temperature is below 5 degC, the EstimateBatteryLimits block shall linearly derate maxChargeTorque from 150 Nm at 5 degC down to 0 Nm at -10 degC.
 <<<
-RATIONALE: Prevents lithium plating during regenerative charging in cold ambient conditions, 150 Nm is the maximum regenerative torque of REGEN-SYS-001.
+RATIONALE: Prevents lithium plating during regenerative charging in cold ambient conditions, 150 Nm is the maximum regenerative torque of REGEN-SYS-001. Cell temperature is reported with 0.5 degC resolution over -40 to +85 degC; the pass tolerance for the torque value is +/- 0.5 Nm.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -173,7 +173,7 @@ TITLE: High SOC Clamp Behavior
 STATEMENT: >>>
 If state of charge rises above 95% during active regeneration, then the ComputeRegenTorque block shall set availableRegenTorque to 0 Nm within 10 ms.
 <<<
-RATIONALE: Unwanted-behavior transition into TorqueLimited state on the state machine diagram.
+RATIONALE: Unwanted-behavior transition into TorqueLimited state on the state machine diagram. Active regeneration means decelDemand is greater than 0 Nm; the 10 ms is measured from the SOC input update to the availableRegenTorque output.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent
@@ -185,7 +185,7 @@ TITLE: Low Vehicle Speed Regenerative Cut-Off
 STATEMENT: >>>
 While vehicle speed is below 5 km/h, the ComputeRegenTorque block shall ramp availableRegenTorque linearly from its value at 5 km/h down to 0 Nm at 1 km/h.
 <<<
-RATIONALE: Prevents motor cogging and ensures smooth full stops via friction brakes at creep speeds, a speed-based ramp avoids a time rate that would conflict with the 250 Nm/s limit of REGEN-SYS-024.
+RATIONALE: Prevents motor cogging and ensures smooth full stops via friction brakes at creep speeds, a speed-based ramp avoids a time rate that would conflict with the 250 Nm/s limit of REGEN-SYS-024. The ramp scales the current availableRegenTorque by speed; speed is reported with 0.1 km/h resolution over 0 to 250 km/h; the pass tolerance for the torque value is +/- 0.5 Nm.
 VERIFICATION: Test
 RELATIONS:
 - TYPE: Parent

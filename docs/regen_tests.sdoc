@@ -1,0 +1,685 @@
+[DOCUMENT]
+TITLE: REGEN System Tests
+
+[GRAMMAR]
+IMPORT_FROM_FILE: course.sgra
+
+[TEXT]
+STATEMENT: >>>
+System test specification for the slice "Battery limits and low-speed cut-off of regenerative torque": REGEN-SYS-004, REGEN-SYS-006, REGEN-SYS-009, REGEN-SYS-017, REGEN-SYS-019 (all VERIFICATION = Test). Every TEST_CASE has the SYS requirement it verifies as its Parent. IDs: REGEN-TC-nnn. Methods: EquivalenceClass, BoundaryValue, Pairwise, Scenario.
+
+Inputs, value range and resolution (agreed by the team and recorded in the RATIONALE of the requirements): battery state of charge SOC 0 to 100 % (resolution 0.1 %); minimum cell temperature -40 to +85 degC (0.5 degC); vehicle speed 0 to 250 km/h (0.1 km/h); decelDemand 0 to 150 Nm (1 Nm); time 1 ms.
+
+Fixed unless stated: other cell temperature 25 degC, decelDemand 100 Nm, nominal maxChargeTorque 150 Nm. Pass tolerance for computed torque values: +/- 0.5 Nm (agreed by the team, recorded in the RATIONALE of REGEN-SYS-017 and REGEN-SYS-019). Calculation cycle of the Domain ECU: 10 ms.
+<<<
+
+[[SECTION]]
+TITLE: Equivalence classes and boundary values
+
+[TEXT]
+STATEMENT: >>>
+REGEN-SYS-004, SOC: invalid below 0 % and above 100 %; valid SOC <= 95.0 % (limit not applied); valid SOC > 95.0 % (limit 0 Nm). Boundary 95.0 / 95.1 %.
+REGEN-SYS-009, SOC step during regeneration: no crossing (stays <= 95.0 %); crossing above 95.0 %. Timing boundary 10 ms.
+REGEN-SYS-017, minimum cell temperature: >= 5.0 degC (no derating); -10.0 degC < T < 5.0 degC (linear, 150 x (T + 10) / 15); <= -10.0 degC (0 Nm). Boundaries 5.5 / 5.0 / 4.5 and -9.5 / -10.0 / -10.5 degC.
+REGEN-SYS-019, speed (reference value 100 Nm at 5 km/h): >= 5.0 km/h (unchanged); 1.0 km/h < v < 5.0 km/h (linear, 100 x (v - 1) / 4); <= 1.0 km/h (0 Nm). Boundaries 5.1 / 5.0 / 4.9 and 1.1 / 1.0 / 0.9 km/h.
+<<<
+
+[[SECTION]]
+TITLE: REGEN-SYS-004 high SOC
+
+[TEST_CASE]
+UID: REGEN-TC-001
+TITLE: Normal SOC
+METHOD: EquivalenceClass
+INPUT: >>>
+SOC = 50.0 %, both cell temperatures 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+
+[TEST_CASE]
+UID: REGEN-TC-002
+TITLE: Lowest SOC
+METHOD: BoundaryValue
+INPUT: >>>
+SOC = 0.0 %, both cell temperatures 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+
+[TEST_CASE]
+UID: REGEN-TC-003
+TITLE: SOC exactly 95.0 %
+METHOD: BoundaryValue
+INPUT: >>>
+SOC = 95.0 %, both cell temperatures 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm ("exceeds" excludes 95.0 %), at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+
+[TEST_CASE]
+UID: REGEN-TC-004
+TITLE: SOC just above 95 %
+METHOD: BoundaryValue
+INPUT: >>>
+SOC = 95.1 %, both cell temperatures 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+
+[TEST_CASE]
+UID: REGEN-TC-005
+TITLE: Highest SOC
+METHOD: BoundaryValue
+INPUT: >>>
+SOC = 100.0 %, both cell temperatures 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: REGEN-SYS-009 SOC rises during regeneration
+
+[TEST_CASE]
+UID: REGEN-TC-006
+TITLE: SOC crosses 95 %
+METHOD: BoundaryValue
+PRECONDITION: >>>
+Regeneration active: decelDemand = 100 Nm, availableRegenTorque = 100 Nm, SOC = 94.9 %.
+<<<
+INPUT: >>>
+SOC steps from 94.9 % to 95.1 %.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 0 Nm no later than 10 ms after the SOC step.
+<<<
+ENVIRONMENT: HiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-009
+
+[TEST_CASE]
+UID: REGEN-TC-007
+TITLE: SOC reaches 95.0 % only
+METHOD: BoundaryValue
+PRECONDITION: >>>
+Regeneration active: decelDemand = 100 Nm, availableRegenTorque = 100 Nm, SOC = 94.9 %.
+<<<
+INPUT: >>>
+SOC steps from 94.9 % to 95.0 %.
+<<<
+EXPECTED: >>>
+availableRegenTorque stays 100 Nm (95.0 % is not above 95 %).
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-009
+
+[TEST_CASE]
+UID: REGEN-TC-008
+TITLE: SOC jumps to 100 %
+METHOD: EquivalenceClass
+PRECONDITION: >>>
+Regeneration active: decelDemand = 100 Nm, availableRegenTorque = 100 Nm, SOC = 94.9 %.
+<<<
+INPUT: >>>
+SOC steps from 94.9 % to 100.0 %.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 0 Nm no later than 10 ms after the SOC step.
+<<<
+ENVIRONMENT: HiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-009
+
+[TEST_CASE]
+UID: REGEN-TC-009
+TITLE: Response time at the limit
+METHOD: BoundaryValue
+PRECONDITION: >>>
+Regeneration active: decelDemand = 100 Nm, availableRegenTorque = 100 Nm, SOC = 94.9 %.
+<<<
+INPUT: >>>
+SOC steps from 94.9 % to 95.1 % at t = 0 ms; availableRegenTorque is sampled every 1 ms.
+<<<
+EXPECTED: >>>
+Pass if availableRegenTorque = 0 Nm at t = 10 ms; fail if it is still above 0 Nm at t = 11 ms.
+<<<
+ENVIRONMENT: HiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-009
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: REGEN-SYS-017 low temperature derating
+
+[TEST_CASE]
+UID: REGEN-TC-010
+TITLE: Normal temperature
+METHOD: EquivalenceClass
+INPUT: >>>
+Minimum cell temperature = 25.0 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-011
+TITLE: Just above 5 degC
+METHOD: BoundaryValue
+INPUT: >>>
+Minimum cell temperature = 5.5 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-012
+TITLE: Exactly 5 degC
+METHOD: BoundaryValue
+INPUT: >>>
+Minimum cell temperature = 5.0 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-013
+TITLE: First value in range
+METHOD: BoundaryValue
+INPUT: >>>
+Minimum cell temperature = 4.5 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 145 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-014
+TITLE: Middle of range
+METHOD: EquivalenceClass
+INPUT: >>>
+Minimum cell temperature = -2.5 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 75 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-015
+TITLE: Just above end of range
+METHOD: BoundaryValue
+INPUT: >>>
+Minimum cell temperature = -9.5 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 5 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-016
+TITLE: Exactly -10 degC
+METHOD: BoundaryValue
+INPUT: >>>
+Minimum cell temperature = -10.0 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-017
+TITLE: Below range
+METHOD: BoundaryValue
+INPUT: >>>
+Minimum cell temperature = -10.5 degC, SOC = 50.0 %, maximum cell temperature 25 degC.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: REGEN-SYS-019 low-speed ramp
+
+[TEST_CASE]
+UID: REGEN-TC-018
+TITLE: Above ramp
+METHOD: EquivalenceClass
+INPUT: >>>
+Vehicle speed = 30.0 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 100 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-019
+TITLE: Just above 5 km/h
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 5.1 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 100 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-020
+TITLE: Exactly 5 km/h
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 5.0 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 100 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-021
+TITLE: First value in ramp
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 4.9 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 97.5 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-022
+TITLE: Middle of ramp
+METHOD: EquivalenceClass
+INPUT: >>>
+Vehicle speed = 3.0 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 50 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-023
+TITLE: Just above 1 km/h
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 1.1 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 2.5 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-024
+TITLE: Exactly 1 km/h
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 1.0 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-025
+TITLE: Below ramp
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 0.9 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-026
+TITLE: Standstill
+METHOD: BoundaryValue
+INPUT: >>>
+Vehicle speed = 0.0 km/h; availableRegenTorque at 5 km/h = 100 Nm.
+<<<
+EXPECTED: >>>
+availableRegenTorque = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: REGEN-SYS-006 stale or invalid battery data
+
+[TEST_CASE]
+UID: REGEN-TC-027
+TITLE: Cell temperature invalid for more than 100 ms
+METHOD: BoundaryValue
+PRECONDITION: >>>
+maxChargeTorque = 150 Nm (SOC = 50.0 %, both cell temperatures 25 degC, valid data updated every 20 ms).
+<<<
+INPUT: >>>
+The cell temperature signal is flagged invalid from t = 0 ms and stays invalid until t = 110 ms.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm at the first 10 ms calculation cycle after t = 100 ms.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-006
+
+[TEST_CASE]
+UID: REGEN-TC-028
+TITLE: Cell temperature invalid for less than 100 ms
+METHOD: BoundaryValue
+PRECONDITION: >>>
+maxChargeTorque = 150 Nm (SOC = 50.0 %, both cell temperatures 25 degC, valid data updated every 20 ms).
+<<<
+INPUT: >>>
+The cell temperature signal is flagged invalid from t = 0 ms and valid again at t = 90 ms.
+<<<
+EXPECTED: >>>
+maxChargeTorque stays 150 Nm.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-006
+
+[TEST_CASE]
+UID: REGEN-TC-029
+TITLE: Battery state data not updated for more than 100 ms
+METHOD: EquivalenceClass
+PRECONDITION: >>>
+maxChargeTorque = 150 Nm (SOC = 50.0 %, both cell temperatures 25 degC, valid data updated every 20 ms).
+<<<
+INPUT: >>>
+No battery state message is received from t = 0 ms until t = 110 ms.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm at the first 10 ms calculation cycle after t = 100 ms.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-006
+
+[[/SECTION]]
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Logical scenario: braking event on a battery in varying states
+
+[TEXT]
+STATEMENT: >>>
+A lift-off or braking event is evaluated through EstimateBatteryLimits (SYS-004, SYS-017), then ComputeRegenTorque (minimum of decelDemand and maxChargeTorque), then the low-speed ramp (SYS-019). Parameters and classes: SOC (normal 50 %, high 96 %); minimum cell temperature (below range -12 degC, in derating range -2.5 degC, normal 25 degC); vehicle speed (below ramp 0.5 km/h, in ramp 3 km/h, above ramp 30 km/h); decelDemand (below limit 40 Nm, above limit 100 Nm). All combinations: 36. Pairwise: 9 concrete scenarios. Expected final torque = ramp(min(decelDemand, maxChargeTorque)), with maxChargeTorque = 0 Nm when SOC > 95 %.
+<<<
+
+[TEST_CASE]
+UID: REGEN-TC-101
+TITLE: Pairwise: SOC 50 %, -12 degC, 0.5 km/h, demand 40 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 50 %; minimum cell temperature = -12 degC; vehicle speed = 0.5 km/h; decelDemand = 40 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm; final regenerative torque after the low-speed ramp = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-102
+TITLE: Pairwise: SOC 50 %, -12 degC, 3 km/h, demand 40 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 50 %; minimum cell temperature = -12 degC; vehicle speed = 3 km/h; decelDemand = 40 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm; final regenerative torque after the low-speed ramp = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-103
+TITLE: Pairwise: SOC 50 %, -2.5 degC, 3 km/h, demand 100 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 50 %; minimum cell temperature = -2.5 degC; vehicle speed = 3 km/h; decelDemand = 100 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 75 Nm; final regenerative torque after the low-speed ramp = 37.5 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-104
+TITLE: Pairwise: SOC 50 %, -2.5 degC, 30 km/h, demand 40 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 50 %; minimum cell temperature = -2.5 degC; vehicle speed = 30 km/h; decelDemand = 40 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 75 Nm; final regenerative torque after the low-speed ramp = 40 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-105
+TITLE: Pairwise: SOC 50 %, 25 degC, 0.5 km/h, demand 100 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 50 %; minimum cell temperature = 25 degC; vehicle speed = 0.5 km/h; decelDemand = 100 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm; final regenerative torque after the low-speed ramp = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-106
+TITLE: Pairwise: SOC 50 %, 25 degC, 30 km/h, demand 40 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 50 %; minimum cell temperature = 25 degC; vehicle speed = 30 km/h; decelDemand = 40 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 150 Nm; final regenerative torque after the low-speed ramp = 40 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[TEST_CASE]
+UID: REGEN-TC-107
+TITLE: Pairwise: SOC 96 %, -12 degC, 30 km/h, demand 100 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 96 %; minimum cell temperature = -12 degC; vehicle speed = 30 km/h; decelDemand = 100 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm; final regenerative torque after the low-speed ramp = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-108
+TITLE: Pairwise: SOC 96 %, -2.5 degC, 0.5 km/h, demand 40 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 96 %; minimum cell temperature = -2.5 degC; vehicle speed = 0.5 km/h; decelDemand = 40 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm; final regenerative torque after the low-speed ramp = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+- TYPE: Parent
+  VALUE: REGEN-SYS-017
+
+[TEST_CASE]
+UID: REGEN-TC-109
+TITLE: Pairwise: SOC 96 %, 25 degC, 3 km/h, demand 40 Nm
+METHOD: Pairwise
+INPUT: >>>
+SOC = 96 %; minimum cell temperature = 25 degC; vehicle speed = 3 km/h; decelDemand = 40 Nm.
+<<<
+EXPECTED: >>>
+maxChargeTorque = 0 Nm; final regenerative torque after the low-speed ramp = 0 Nm, at the end of one 10 ms calculation cycle.
+<<<
+ENVIRONMENT: SiL
+RELATIONS:
+- TYPE: Parent
+  VALUE: REGEN-SYS-004
+- TYPE: Parent
+  VALUE: REGEN-SYS-019
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Findings from test design
+
+[TEXT]
+STATEMENT: >>>
+F-1 (all four requirements): input value range and resolution were not stated. Resolved: recorded in the RATIONALE of REGEN-SYS-004, -017 and -019.
+
+F-2 (REGEN-SYS-009): "active regeneration" and the measurement points of "within 10 ms" were not defined. Resolved in the RATIONALE of REGEN-SYS-009. The overlap with REGEN-SYS-004 remains: REGEN-SYS-004 covers the steady state, REGEN-SYS-009 the transition.
+
+F-3 (REGEN-SYS-019): "its value at 5 km/h" was unclear. Resolved in the RATIONALE: the ramp scales the current availableRegenTorque by speed.
+
+F-4 (REGEN-SYS-017): the behaviour with an invalid temperature signal was not stated. Resolved: REGEN-SYS-006 now covers battery state data (SOC or cell temperature) that is not updated or is flagged invalid for more than 100 ms; tested in REGEN-TC-027 to 029.
+
+F-5 (REGEN-SYS-017, -019): no tolerance was given for torque values. Resolved: +/- 0.5 Nm in the RATIONALE of both requirements.
+<<<
+
+[[/SECTION]]

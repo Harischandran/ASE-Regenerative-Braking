@@ -10,6 +10,7 @@ links. This tool copies them into a Gaphor model:
 * every StrictDoc Parent link becomes a <<deriveReqt>> in the model;
 * requirements and <<deriveReqt>> links that exist only in the model are
   reported as warnings and never deleted.
+* test cases (TEST_CASE elements of the course grammar) are skipped.
 
 Nothing is written until you press "Apply Changes" (or pass --apply).
 Before writing, the model is backed up to sdoc2gaphor_backups/ next to it.
@@ -123,7 +124,9 @@ def read_strictdoc(docs_dir: str) -> list[SdocRequirement]:
     def walk(nodes, doc_title):
         for node in nodes or []:
             ntype = node.get("_NODE_TYPE", "")
-            if ntype not in ("SECTION", "TEXT", "DOCUMENT") and node.get("UID"):
+            # TEST_CASE nodes (Practical 5) stay in StrictDoc: their Parent link is a
+            # "verifies" link, not a <<deriveReqt>>.
+            if ntype not in ("SECTION", "TEXT", "DOCUMENT", "TEST_CASE") and node.get("UID"):
                 parents = [r["VALUE"] for r in node.get("RELATIONS", [])
                            if r.get("TYPE") == "Parent" and r.get("VALUE")]
                 reqs.append(SdocRequirement(
