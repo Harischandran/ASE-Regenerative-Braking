@@ -35,12 +35,13 @@
 - Hardware requirements: 7
 - Software requirements: 8
 - Unit requirements: 3
+- Test cases: 38, linked to REGEN-SYS-004, -006, -009, -017 and -019
 - All nine Practical 1 stakeholder groups covered.
 - All five logical blocks meet the minimum requirement count.
 - All five physical components meet the minimum requirement count.
 - StrictDoc 0.31.0 HTML export successful.
-- Gaphor synchronization of the latest additions pending.
-- Final engineering consistency review pending.
+- Gaphor model synchronized with StrictDoc (62 requirements).
+- Cross-review with the partner group: pending.
 
 ## Tests
 - `docs/regen_tests.sdoc`: 38 test cases (equivalence classes, boundary values, pairwise) linked to REGEN-SYS-004, -006, -009, -017 and -019.
